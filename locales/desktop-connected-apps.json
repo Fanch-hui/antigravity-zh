@@ -5,7 +5,7 @@
     "target": "安装文件夹“{0}”已被占用",
     "context": "插件安装冲突标题；保留文件夹名称",
     "scope": "generic",
-    "selector": "[role=\"dialog\"]:has([data-testid=\"plugin-install-conflict-modal\"]) .text-md.font-medium.text-foreground",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"plugin-install-conflict-modal\"]) :is(.text-md,.text-lg).font-medium.text-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -26,7 +26,7 @@
     "target": "替换会移除当前安装的插件，并安装新插件。",
     "context": "插件安装冲突说明",
     "scope": "generic",
-    "selector": "[data-testid=\"plugin-install-conflict-modal\"] > .text-secondary-foreground.text-sm.mb-4",
+    "selector": "[data-testid=\"plugin-install-conflict-modal\"] > .text-secondary-foreground.mb-4",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -43,7 +43,7 @@
     "target": "当前已安装",
     "context": "插件安装冲突操作",
     "scope": "generic",
-    "selector": "[data-testid=\"conflict-current-plugin\"] > .text-xs.font-medium.text-muted-foreground",
+    "selector": "[data-testid=\"conflict-current-plugin\"] > :is(.text-xs,.text-sm).font-medium.text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -60,7 +60,7 @@
     "target": "替换为",
     "context": "插件安装冲突操作",
     "scope": "generic",
-    "selector": "[data-testid=\"conflict-incoming-plugin\"] > .text-xs.font-medium.text-muted-foreground",
+    "selector": "[data-testid=\"conflict-incoming-plugin\"] > :is(.text-xs,.text-sm).font-medium.text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -164,7 +164,7 @@
     "target": "此插件代表你连接的服务。凭据保存在本机，仅发送至列出的域名。",
     "context": "插件账户的凭据使用说明",
     "scope": "generic",
-    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.text-xs.text-muted-foreground",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -181,7 +181,7 @@
     "target": "此插件代表你连接的服务。凭据保存在本机，仅发送至列出的域名。添加多个账户时，MCP 服务器使用标记为默认的账户。",
     "context": "插件账户的凭据使用及默认账户说明",
     "scope": "generic",
-    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.text-xs.text-muted-foreground",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -198,7 +198,7 @@
     "target": "启用此插件后才能管理其账户。",
     "context": "插件账户管理禁用说明",
     "scope": "generic",
-    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.mt-1.text-xs.text-muted-foreground",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.mt-1:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -313,7 +313,7 @@
     "target": "启用插件后才能登录。",
     "context": "插件账户与认证状态",
     "scope": "generic",
-    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p.text-xs.text-muted-foreground",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -381,7 +381,7 @@
     "target": "域名：",
     "context": "插件账户与认证状态",
     "scope": "generic",
-    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p.mt-1.truncate.text-xs.text-muted-foreground",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p.mt-1.truncate:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -398,7 +398,7 @@
     "target": "权限范围：",
     "context": "插件账户与认证状态",
     "scope": "generic",
-    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) div[class~=\"mt-0.5\"].text-xs.text-muted-foreground",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) div[class~=\"mt-0.5\"]:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -415,7 +415,7 @@
     "target": "正在等待你完成登录…",
     "context": "插件账户与认证状态",
     "scope": "generic",
-    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p.mt-1.text-xs.text-muted-foreground",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p.mt-1:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -523,7 +523,7 @@
     "target": "账户",
     "context": "云端应用账户列表标题",
     "scope": "generic",
-    "selector": "[data-testid=\"plugin-detail\"] .p-3.rounded-md.border.text-sm.text-foreground.flex.flex-col.gap-2 > .flex.items-center.justify-between.gap-3 > span.font-medium",
+    "selector": "[data-testid=\"plugin-detail\"] .p-3.rounded-md.border.text-foreground.flex.flex-col.gap-2 > .flex.items-center.justify-between.gap-3 > span.font-medium",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -540,7 +540,7 @@
     "target": "默认",
     "context": "云端应用默认账户标记",
     "scope": "generic",
-    "selector": "[data-testid=\"plugin-detail\"] .p-3.rounded-md.border.text-sm.text-foreground.flex.flex-col.gap-2 .flex.items-center.gap-2.min-w-0 > span.inline-flex.rounded-full",
+    "selector": "[data-testid=\"plugin-detail\"] .p-3.rounded-md.border.text-foreground.flex.flex-col.gap-2 .flex.items-center.gap-2.min-w-0 > span.inline-flex.rounded-full",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -557,7 +557,7 @@
     "target": "需要重新连接",
     "context": "云端应用账户状态",
     "scope": "generic",
-    "selector": "[data-testid=\"plugin-detail\"] .p-3.rounded-md.border.text-sm.text-foreground.flex.flex-col.gap-2 .flex.items-center.gap-2.min-w-0 > span.text-xs.text-muted-foreground",
+    "selector": "[data-testid=\"plugin-detail\"] .p-3.rounded-md.border.text-foreground.flex.flex-col.gap-2 .flex.items-center.gap-2.min-w-0 > span:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -660,7 +660,7 @@
     "target": "账户已连接。",
     "context": "应用账户状态提示",
     "scope": "generic",
-    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-sm.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -677,7 +677,7 @@
     "target": "连接账户，让智能体使用此应用。",
     "context": "应用账户状态提示",
     "scope": "generic",
-    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-sm.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -694,7 +694,7 @@
     "target": "需要登录。",
     "context": "应用账户状态提示",
     "scope": "generic",
-    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-sm.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -711,7 +711,7 @@
     "target": "前往账户",
     "context": "插件详情登录提示操作",
     "scope": "generic",
-    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-sm.text-foreground.flex.items-center.justify-between > button",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > button",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -813,7 +813,7 @@
     "target": "输入此 MCP 服务器所需的配置值。保存后服务器会使用新配置重启。",
     "context": "MCP 服务器配置说明",
     "scope": "generic",
-    "selector": "[data-testid=\"mcp-config-modal\"] > .text-secondary-foreground.text-xs.select-none",
+    "selector": "[data-testid=\"mcp-config-modal\"] > .text-secondary-foreground:is(.text-xs,.text-sm).select-none",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -917,7 +917,7 @@
     "target": "与账户连接的应用",
     "context": "已连接应用列表介绍标题",
     "scope": "generic",
-    "selector": ".max-w-4xl.w-full.mx-auto.px-8.py-6 > .flex.flex-col.gap-6 > .flex.gap-3.items-start.px-4.py-3.rounded-xl.border.border-border > .flex.flex-col.gap-1 > p.text-sm.font-medium",
+    "selector": ".max-w-4xl.w-full.mx-auto.px-8.py-6 > .flex.flex-col.gap-6 > .flex.gap-3.items-start.px-4.py-3.rounded-xl.border.border-border > .flex.flex-col.gap-1 > p.font-medium",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -934,7 +934,7 @@
     "target": "登录应用一次，智能体即可在任何设备上使用。打开应用可查看其使用的账户或断开连接。",
     "context": "已连接应用列表介绍",
     "scope": "generic",
-    "selector": ".max-w-4xl.w-full.mx-auto.px-8.py-6 > .flex.flex-col.gap-6 > .flex.gap-3.items-start.px-4.py-3.rounded-xl.border.border-border > .flex.flex-col.gap-1 > p.text-xs.text-muted-foreground",
+    "selector": ".max-w-4xl.w-full.mx-auto.px-8.py-6 > .flex.flex-col.gap-6 > .flex.gap-3.items-start.px-4.py-3.rounded-xl.border.border-border > .flex.flex-col.gap-1 > p:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [

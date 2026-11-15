@@ -78,7 +78,7 @@ const protectedSelectors = [
   '.inline-flex.items-center.gap-1.max-w-full.overflow-hidden.rounded-sm > span.truncate.min-w-0.text-muted-foreground',
   'span.text-xs.font-medium.truncate.flex-1.min-w-0',
   '[data-testid="terminal-tab-nux"] .xterm', '[data-testid="setup-script-output"]',
-  '.space-y-2 > .flex.flex-col.gap-1 > .text-xs.text-muted-foreground.leading-relaxed > span > strong',
+  '.space-y-2 > .flex.flex-col.gap-1 > :is(.text-xs, .text-sm).text-muted-foreground.leading-relaxed > span > strong',
   '.relative.flex.items-center.gap-3.p-3.rounded-xl > .flex-1.min-w-0.flex.flex-col[class~="gap-0.5"].pr-4 .font-medium.text-foreground.truncate',
   '.relative.flex.items-center.gap-3.p-3.rounded-xl > .flex-1.min-w-0.flex.flex-col[class~="gap-0.5"].pr-4 > .text-muted-foreground.truncate',
   '.relative.flex.items-center.gap-3.p-3.rounded-xl[class~="h-[72px]"] > .flex-1.min-w-0.flex.flex-col[class~="gap-0.5"] .font-medium.text-foreground.truncate',
@@ -90,9 +90,32 @@ const protectedSelectors = [
   'h1.font-medium.tracking-tight.leading-tight.text-foreground.truncate.min-w-0',
   'h1.text-2xl.font-bold.tracking-tight.leading-tight.text-foreground.truncate.min-w-0',
   '.mt-2:has(h1.text-2xl.font-bold.tracking-tight) > p.text-sm.text-muted-foreground.mt-3.leading-relaxed',
-  '.flex.flex-col.gap-3:has(h1.tracking-tight) > p.text-muted-foreground.leading-relaxed'
+  '.flex.flex-col.gap-3:has(h1.tracking-tight) > p.text-muted-foreground.leading-relaxed',
+  '[data-testid="selected-agent-chip"] > span.truncate',
+  'div.py-1.px-2.flex.items-center.gap-1.rounded-md.text-secondary-foreground:not([title="Subagent"]):not([title="子智能体"]) > span',
+  '[data-testid="featured-carousel"] .agy-spotlight-panel :is(h3, p)',
+  '[data-testid="ssh-connect-host-option"] > span.flex-col',
+  '[data-testid="ssh-host-project-item"] > span.truncate',
+  '[data-testid="branch-pill-trigger"] > span.truncate',
+  '[data-testid="branch-repo-label"] > span.truncate',
+  '[data-testid="csv-scroll-viewport"]',
+  '[data-testid="side-question-followup-user"]',
+  '[data-testid="conversation-navigator-card"] > span.line-clamp-2',
+  '[data-testid="conversation-navigator-card"] > span.line-clamp-3',
+  '[data-testid="conversation-navigator-group-card"] ul span.truncate.text-secondary-foreground',
+  '[data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"]',
+  '[data-testid="permission-app-header"]',
+  '[data-testid="permission-download-details"] dd',
+  '[data-testid="webview-device-chooser-option"]',
+  '[data-testid="webview-prompt-message"]',
+  '[data-testid="webview-prompt-input"]',
+  '[data-agy-window-label]',
+  '[data-testid="trigger-scope-status"].font-mono',
+  '[data-testid^="trigger-cel-token-"]',
+  '[data-testid^="trigger-cel-snippet-"]',
+  '[data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"])'
 ].join(',');
-const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button';
+const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"])';
 const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"]';
 const scopes = {
   settings: settingsSelector,
@@ -103,9 +126,9 @@ const scopes = {
   dialog: `[role="dialog"], [role="alertdialog"], .entrance-auth-panel, ${settingsSelector}`,
   notification: '[role="status"], [role="alert"], [data-testid="toast-notification"]',
   'work-feedback': [
-    '.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1.text-sm > span.truncate',
-    '.w-full[class~="my-0.5"] > .relative > button.group.flex.items-center.gap-1.w-full.text-left.text-sm.px-2.min-h-8.py-1.rounded-lg.tabular-nums.select-none[aria-expanded]',
-    '.w-full[class~="my-0.5"].px-2.min-h-8.py-1.flex.items-center.select-none.text-sm',
+    '.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate',
+    '.w-full[class~="my-0.5"] > .relative > button.group.flex.items-center.gap-1.w-full.text-left.px-2.min-h-8.py-1.rounded-lg.tabular-nums.select-none[aria-expanded]',
+    '.w-full[class~="my-0.5"].px-2.min-h-8.py-1.flex.items-center.select-none',
   ].join(','),
   quota: settingsSelector + ', .flex.flex-col.max-h-80.overflow-y-auto.custom-scrollbar.select-none.p-1, .flex.flex-col.min-h-0.select-none:has(> .flex.flex-col.gap-1.min-h-0.overflow-y-auto.custom-scrollbar), [data-tooltip-id^="quota-bucket-tooltip-"], [role="tooltip"]'
 };
@@ -126,7 +149,32 @@ const staticSurface = [
   '[data-testid="setup-script-status"]', '[data-testid="input-card-drag-highlight"]',
   '[data-testid="new-conversation-button"]', '[data-testid="plugins-tabs"]',
   '.sticky.top-0.z-20.bg-background.pt-8.pb-4 > .flex.items-start.rounded-lg.border.bg-card.select-none',
-  '[data-sidebar-section-drop-id] > span.select-none.opacity-30.h-8.flex.items-center.justify-start.truncate.whitespace-nowrap'
+  '[data-sidebar-section-drop-id] > span.select-none.opacity-30:is(.h-8, [class~="py-1.5"]).flex.items-center.justify-start.truncate.whitespace-nowrap',
+  '[data-testid="featured-carousel"]',
+  '[data-testid="ssh-connect-dialog"]',
+  '[data-testid="ssh-machine-switcher-status"]',
+  '[data-testid="computer-permissions-card"]',
+  '[data-testid="csv-file-viewer"]',
+  '[data-testid="conversation-navigator"]',
+  '[data-testid="conversation-navigator-card"]',
+  '[data-testid="conversation-navigator-group-card"]',
+  '[data-testid="running-selection-bar"]',
+  'div:has(> [data-testid="voice-picker-close"])',
+  '[data-testid="webview-agent-cursor-pill-label"]',
+  '[data-testid="webview-url-bar-draft-capsule"]',
+  '[data-testid="webview-device-chooser-bubble"]',
+  '[data-testid="webview-prompt-card"]',
+  '[data-testid="browser-loopback-unavailable-state"]',
+  '[data-testid="browser-cert-interstitial"]',
+  '[data-agy-agents-pane]',
+  '[data-testid="trigger-option-selector"]',
+  '[data-testid="trigger-scope-section"]',
+  '[data-testid="trigger-cel-section"]',
+  '[data-testid="delete-skill-modal"]',
+  '[data-testid="side-question-tool-status"]',
+  '[data-testid="side-question-waiting-status"]',
+  '[data-testid="file-tree-filter-error"]',
+  '[data-testid="file-tree-filter-empty"]'
 ].join(',');
 const controls = 'button, label, select, option, [role="button"], [role="tab"], [role="checkbox"], [role="switch"], [role="menuitem"], [role="option"]';
 const commandMenu = {
@@ -156,14 +204,18 @@ const contentBoundaries = [
   { owner: '[data-testid="url-security-summary"]', selector: '[data-testid="url-security-popover"] [data-testid="url-security-summary"]', kind: 'text' },
   { owner: '[data-testid="browser-cert-advanced-panel"] > p', selector: '[data-testid="browser-cert-advanced-panel"] > p', kind: 'text' },
   { owner: '[data-testid="url-security-popover"] > div.flex.flex-col.gap-2\\.5.px-3.py-2\\.5 > span.text-secondary-foreground.leading-relaxed', selector: '[data-testid="url-security-popover"] > div.flex.flex-col.gap-2\\.5.px-3.py-2\\.5 > span.text-secondary-foreground.leading-relaxed', kind: 'text' },
-  { owner: '[data-testid="url-security-popover"] > .flex.items-start.gap-3.px-3[class~="py-2.5"].text-xs > .flex.flex-col.gap-1.min-w-0 > span.text-error', selector: '[data-testid="url-security-popover"] > .flex.items-start.gap-3.px-3[class~="py-2.5"].text-xs > .flex.flex-col.gap-1.min-w-0 > span.text-error', kind: 'text' },
+  { owner: '[data-testid="url-security-popover"] > .flex.items-start.gap-3.px-3[class~="py-2.5"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-error', selector: '[data-testid="url-security-popover"] > .flex.items-start.gap-3.px-3[class~="py-2.5"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-error', kind: 'text' },
   { owner: '[data-testid="automation-next-run"]', selector: '[data-testid="automation-next-run"]', kind: 'text' },
+  { owner: '[data-testid="automation-next-run"]', selector: '[data-testid="automation-settings"] > [data-testid="automation-next-run"]', kind: 'text' },
   { owner: '[data-testid="automation-next-run"]', selector: '[data-testid="automation-settings"] > div > [data-testid="automation-next-run"]', kind: 'text' },
   { owner: '[data-testid="url-security-site-data-cleared"]', selector: '[data-testid="url-security-site-data-cleared"]', kind: 'text' },
   { owner: '[data-testid="url-security-popover"] > div.flex.flex-col.gap-2\\.5.px-3.py-2\\.5 > span.text-error', selector: '[data-testid="url-security-popover"] > div.flex.flex-col.gap-2\\.5.px-3.py-2\\.5 > span.text-error', kind: 'text' },
   { owner: '[data-testid="settings-error-messages-card"]', selector: '[data-testid="settings-error-messages-card"] > [data-testid="settings-error-messages-copy-button"]', kind: 'attribute', attributes: ['aria-label', 'title'] },
   { owner: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', selector: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', kind: 'text' },
   { owner: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', selector: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"] > [data-testid="automation-schedule-value"]', kind: 'text', equivalentTo: '[data-testid="automation-schedule-value"] span.text-sm.leading-5.text-foreground, button[data-testid="automation-schedule-value"]' },
+  { owner: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', selector: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"] > [data-testid="automation-schedule-value"]', kind: 'text', equivalentTo: '[data-testid="automation-schedule-value"] span.leading-5.text-foreground, button[data-testid="automation-schedule-value"]' },
+  { owner: '[data-testid="conversation-navigator-card"] > span.line-clamp-2', selector: '[data-testid="conversation-navigator-card"] > span.line-clamp-2 > span.text-muted-foreground', kind: 'text' },
+  { owner: '[data-testid="selected-agent-chip"] > span.truncate', selector: '[data-testid="selected-agent-chip"] > span.truncate > span.sr-only', kind: 'text' },
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

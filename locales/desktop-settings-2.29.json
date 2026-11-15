@@ -1114,7 +1114,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": ".font-medium.mb-4.text-base.text-center.select-none"
+    "selector": ".font-medium.mb-4:is(.text-base,.text-lg).text-center.select-none"
   },
   {
     "id": "v229.settings.billing-subscription",

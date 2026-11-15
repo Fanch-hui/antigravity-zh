@@ -193,7 +193,7 @@
     "target": "附加问题发送失败",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "generic",
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-side-question-error\"] .text-sm.font-medium.leading-normal",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-side-question-error\"] .font-medium.leading-normal",
     "reviewed": true
   },
   {
@@ -202,7 +202,7 @@
     "target": "附加问题启动失败",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "generic",
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"start-side-question-error\"] .text-sm.font-medium.leading-normal",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"start-side-question-error\"] .font-medium.leading-normal",
     "reviewed": true
   },
   {
@@ -211,7 +211,7 @@
     "target": "会话已取消归档",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "generic",
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"restore-conversation-\"] .text-sm.font-medium.leading-normal",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"restore-conversation-\"] .font-medium.leading-normal",
     "reviewed": true
   },
   {
@@ -370,7 +370,7 @@
     "target": "GitHub 仓库",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "menu",
-    "selector": ".text-xs.pb-1.text-muted-foreground.font-medium.select-none",
+    "selector": ":is(.text-xs,.text-sm).pb-1.text-muted-foreground.font-medium.select-none",
     "reviewed": true
   },
   {
@@ -388,7 +388,7 @@
     "target": "没有匹配的仓库",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "menu",
-    "selector": ".text-xs.px-2.py-2.text-muted-foreground",
+    "selector": ":is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground",
     "reviewed": true
   },
   {
@@ -397,7 +397,7 @@
     "target": "未找到仓库",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "menu",
-    "selector": ".text-xs.px-2.py-2.text-muted-foreground",
+    "selector": ":is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground",
     "reviewed": true
   },
   {
@@ -406,7 +406,7 @@
     "target": "远程项目",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "menu",
-    "selector": ".text-xs.pb-1.text-muted-foreground.font-medium.select-none",
+    "selector": ":is(.text-xs,.text-sm).pb-1.text-muted-foreground.font-medium.select-none",
     "reviewed": true
   },
   {
@@ -415,7 +415,7 @@
     "target": "创建远程项目失败",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "generic",
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-cloud-project-error\"] .text-sm.font-medium.leading-normal",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-cloud-project-error\"] .font-medium.leading-normal",
     "reviewed": true
   },
   {
@@ -516,7 +516,7 @@
     "target": "连接器",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "menu",
-    "selector": "div.flex.items-baseline.justify-between.gap-2.px-2.pt-1.pb-2 > div.text-sm.font-medium.text-foreground",
+    "selector": "div.flex.items-baseline.justify-between.gap-2.px-2.pt-1.pb-2 > div.font-medium.text-foreground",
     "selectorMode": "self",
     "reviewed": true
   },
@@ -546,7 +546,7 @@
     "target": "没有与“{0}”匹配的连接器",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "menu",
-    "selector": "div.px-2.py-3.text-xs.text-muted-foreground",
+    "selector": "div.px-2.py-3:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "template": true,
     "capturePatterns": [
@@ -560,7 +560,7 @@
     "target": "此项目中没有可用的连接器",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "menu",
-    "selector": "div.px-2.py-3.text-xs.text-muted-foreground",
+    "selector": "div.px-2.py-3:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true
   },
@@ -570,7 +570,7 @@
     "target": "正在加载连接器…",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "menu",
-    "selector": "div.px-2.py-3.text-xs.text-muted-foreground",
+    "selector": "div.px-2.py-3:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true
   },
@@ -740,7 +740,7 @@
     "target": "无法编辑排队中的消息",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "generic",
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"queued-edit-failed\"] .text-sm.font-medium.leading-normal",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"queued-edit-failed\"] .font-medium.leading-normal",
     "reviewed": true
   },
   {
@@ -749,7 +749,7 @@
     "target": "消息已发送，或无法从队列中移除。",
     "context": "Antigravity 2.29.0 会话、连接器及侧栏固定控件",
     "scope": "generic",
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"queued-edit-failed\"] .text-sm.text-secondary-foreground",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"queued-edit-failed\"] .text-secondary-foreground",
     "reviewed": true
   },
   {

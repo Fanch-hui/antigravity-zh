@@ -101,7 +101,7 @@
     "target": "问题报告",
     "context": "反馈表单的问题类型；Auth 指身份验证，包含登录相关问题",
     "scope": "generic",
-    "selector": "label.flex.items-center.gap-2.text-sm.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
+    "selector": "label.flex.items-center.gap-2.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
     "reviewed": true,
     "origins": [
       {
@@ -117,7 +117,7 @@
     "target": "功能建议",
     "context": "反馈表单的问题类型；Auth 指身份验证，包含登录相关问题",
     "scope": "generic",
-    "selector": "label.flex.items-center.gap-2.text-sm.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
+    "selector": "label.flex.items-center.gap-2.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
     "reviewed": true,
     "origins": [
       {
@@ -133,7 +133,7 @@
     "target": "身份验证与计费",
     "context": "反馈表单的问题类型；Auth 指身份验证，包含登录相关问题",
     "scope": "generic",
-    "selector": "label.flex.items-center.gap-2.text-sm.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
+    "selector": "label.flex.items-center.gap-2.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
     "reviewed": true,
     "origins": [
       {
@@ -149,7 +149,7 @@
     "target": "远程控制问题",
     "context": "反馈表单的问题类型；Auth 指身份验证，包含登录相关问题",
     "scope": "generic",
-    "selector": "label.flex.items-center.gap-2.text-sm.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
+    "selector": "label.flex.items-center.gap-2.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
     "reviewed": true,
     "origins": [
       {
@@ -165,7 +165,7 @@
     "target": "其他反馈",
     "context": "反馈表单的问题类型；Auth 指身份验证，包含登录相关问题",
     "scope": "generic",
-    "selector": "label.flex.items-center.gap-2.text-sm.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
+    "selector": "label.flex.items-center.gap-2.cursor-pointer:has(input[type=\"radio\"][name=\"feedbackType\"]) > span",
     "reviewed": true,
     "origins": [
       {

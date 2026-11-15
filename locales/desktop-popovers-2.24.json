@@ -149,7 +149,7 @@
     "target": "设置",
     "context": "侧栏设置入口提示，快捷键单独保留",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"], [role=\"tooltip\"] > div.text-xs > span:first-child",
+    "selector": "[role=\"tooltip\"], [role=\"tooltip\"] > div:is(.text-xs,.text-sm) > span:first-child",
     "kind": "text",
     "reviewed": true,
     "origins": [
@@ -203,7 +203,7 @@
     "target": "会话历史",
     "context": "侧栏会话历史入口提示，快捷键单独保留",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"], [role=\"tooltip\"] > div.text-xs > span:first-child",
+    "selector": "[role=\"tooltip\"], [role=\"tooltip\"] > div:is(.text-xs,.text-sm) > span:first-child",
     "kind": "text",
     "reviewed": true,
     "origins": [
@@ -221,7 +221,7 @@
     "target": "发送消息 {0}",
     "context": "发送按钮提示：直接发送消息，保留 Enter 或回车符号",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"], [role=\"tooltip\"] > .flex.flex-col.text-xs.text-left > div",
+    "selector": "[role=\"tooltip\"], [role=\"tooltip\"] > .flex.flex-col:is(.text-xs,.text-sm).text-left > div",
     "kind": "text",
     "reviewed": true,
     "origins": [
@@ -243,7 +243,7 @@
     "target": "发送消息",
     "context": "发送按钮提示或发送菜单固定操作",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"], [role=\"tooltip\"] > .flex.flex-col.text-xs.text-left > div",
+    "selector": "[role=\"tooltip\"], [role=\"tooltip\"] > .flex.flex-col:is(.text-xs,.text-sm).text-left > div",
     "kind": "text",
     "reviewed": true,
     "origins": [

@@ -438,3 +438,25 @@ test('system heading ownership validates event mappings and renderer step props 
     assert(checkUiCompatibility(source.replace(before, after)).missing.includes('system-heading-source'), before);
   }
 });
+
+test('2.32 bundle path routing without bundle cards and cloud-only plugin connections remain compatible', () => {
+  const withoutBundleCards = fixture({ bundles: false }) + ';const path="/customizations/marketplaces/a/bundles/b"';
+  assert.deepEqual(checkUiCompatibility(withoutBundleCards), { compatible: true, missing: [] });
+
+  const cloudOnly = element('div', 'flex items-center gap-2',
+    element('div', 'min-w-[10rem]',
+      element('div', 'truncate text-muted-foreground', 'identity', ',title:identity')),
+    ',"data-testid":"plugin-connection-cloud"');
+  const cloudSource = `${fixture()};${cloudOnly}`;
+  assert.deepEqual(checkUiCompatibility(cloudSource), { compatible: true, missing: [] });
+  assert(checkUiCompatibility(cloudSource.replace(',title:identity', ',title:"fixed"')).missing.includes('plugin-connection-content'));
+  assert(checkUiCompatibility(cloudSource.replace('truncate text-muted-foreground', 'text-muted-foreground')).missing.includes('plugin-connection-content'));
+  assert(checkUiCompatibility(cloudSource.replace('min-w-[10rem]', 'min-w-[8rem]')).missing.includes('plugin-connection-content'));
+
+  const bundleCardOnly = fixture({ bundles: false }) + ';'
+    + element('div', 'group', element('div', 'min-w-0 flex flex-col gap-2',
+      `${element('h3', 'font-medium text-sm text-foreground truncate', 'bundle.name')},`
+        + element('div', 'text-xs text-muted-foreground leading-relaxed', 'bundle.description')),
+    ',"data-testid":`bundle-card-${bundle.id}`');
+  assert(checkUiCompatibility(bundleCardOnly).missing.includes('bundle-shelf'));
+});

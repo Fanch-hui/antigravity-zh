@@ -303,7 +303,7 @@
     "target": "下载",
     "context": "Antigravity 2.29.0 浏览器、下载及侧面板固定控件；文件名、网址与页面内容保持原值",
     "scope": "generic",
-    "selector": "[data-testid=\"webview-url-bar-downloads\"], [data-testid=\"webview-download-drawer\"] > div > span.text-sm.font-medium",
+    "selector": "[data-testid=\"webview-url-bar-downloads\"], [data-testid=\"webview-download-drawer\"] > div > span:is(.text-sm,.text-base).font-medium",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [

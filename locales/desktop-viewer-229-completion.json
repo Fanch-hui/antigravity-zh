@@ -143,7 +143,7 @@
     "target": "证书无效",
     "context": "Antigravity 2.29.0 浏览器、媒体与 PDF 预览固定界面；文档、网址、文件名和动态详情保持原值",
     "scope": "generic",
-    "selector": "[data-testid=\"url-security-certificate-row\"] > span.flex-1, [data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"].text-xs > .flex.flex-col.gap-1.min-w-0 > span.text-foreground",
+    "selector": "[data-testid=\"url-security-certificate-row\"] > span.flex-1, [data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -160,7 +160,7 @@
     "target": "此网站无法提供安全连接。",
     "context": "Antigravity 2.29.0 浏览器、媒体与 PDF 预览固定界面；文档、网址、文件名和动态详情保持原值",
     "scope": "generic",
-    "selector": "[data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"].text-xs > .flex.flex-col.gap-1.min-w-0 > span.text-error",
+    "selector": "[data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-error",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -177,9 +177,9 @@
     "target": "此网站使用了不受支持的 TLS 协议或加密套件。",
     "context": "Antigravity 2.29.0 浏览器、媒体与 PDF 预览固定界面；文档、网址、文件名和动态详情保持原值",
     "scope": "generic",
-    "selector": "[data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"].text-xs > .flex.flex-col.gap-1.min-w-0 > span.text-error",
+    "selector": "[data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-error",
     "selectorMode": "self",
-    "contentBoundary": "[data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"].text-xs > .flex.flex-col.gap-1.min-w-0 > span.text-error",
+    "contentBoundary": "[data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-error",
     "reviewed": true,
     "origins": [
       {
@@ -195,7 +195,7 @@
     "target": "证书被拒绝（{0}）。",
     "context": "Antigravity 2.29.0 浏览器、媒体与 PDF 预览固定界面；文档、网址、文件名和动态详情保持原值",
     "scope": "generic",
-    "selector": "[data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"].text-xs > .flex.flex-col.gap-1.min-w-0 > span.text-error",
+    "selector": "[data-testid=\"url-security-popover\"] > .flex.items-start.gap-3.px-3[class~=\"py-2.5\"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-error",
     "selectorMode": "self",
     "reviewed": true,
     "kind": "text",

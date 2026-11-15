@@ -307,7 +307,7 @@
     "context": "Antigravity 2.29.0 设置、权限与账户固定界面文案；名称、数据和错误详情保持原值",
     "scope": "generic",
     "reviewed": true,
-    "selector": "[data-testid=\"settings-error-messages-card\"] > div.flex-1.flex.flex-col.gap-1.min-w-0 > span.text-sm.font-medium.text-foreground",
+    "selector": "[data-testid=\"settings-error-messages-card\"] > div.flex-1.flex.flex-col.gap-1.min-w-0 > span.font-medium.text-foreground",
     "selectorMode": "self",
     "contentBoundary": "[data-testid=\"settings-error-messages-card\"]",
     "kind": "text"
@@ -341,7 +341,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"cloud-permissions-preset-save-error\"] .text-sm.font-medium.leading-normal",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"cloud-permissions-preset-save-error\"] .font-medium.leading-normal",
     "selectorMode": "self",
     "template": true,
     "capturePatterns": {
@@ -518,7 +518,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "section:is([aria-label=\"Connections\"], [aria-label=\"连接\"]) > h2.text-sm.text-muted-foreground",
+    "selector": "section:is([aria-label=\"Connections\"], [aria-label=\"连接\"]) > h2.text-muted-foreground",
     "selectorMode": "self"
   },
   {
@@ -704,7 +704,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div.text-xs.mt-2.px-1",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div:is(.text-xs,.text-sm).mt-2.px-1",
     "selectorMode": "self"
   },
   {
@@ -720,7 +720,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div.text-xs.mt-2.px-1",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div:is(.text-xs,.text-sm).mt-2.px-1",
     "selectorMode": "self"
   },
   {
@@ -736,7 +736,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div.text-xs.mt-2.px-1",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div:is(.text-xs,.text-sm).mt-2.px-1",
     "selectorMode": "self"
   },
   {
@@ -752,7 +752,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div.text-xs.mt-2.px-1",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div:is(.text-xs,.text-sm).mt-2.px-1",
     "selectorMode": "self"
   },
   {
@@ -768,7 +768,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div.text-xs.mt-2.px-1",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm > div:is(.text-xs,.text-sm).mt-2.px-1",
     "selectorMode": "self"
   },
   {
@@ -808,7 +808,7 @@
     "context": "Antigravity 2.29.0 设置、权限与账户固定界面文案；名称、数据和错误详情保持原值",
     "scope": "generic",
     "reviewed": true,
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm div.text-xs",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm div:is(.text-xs,.text-sm)",
     "selectorMode": "self"
   },
   {
@@ -818,7 +818,7 @@
     "context": "Antigravity 2.29.0 设置、权限与账户固定界面文案；名称、数据和错误详情保持原值",
     "scope": "generic",
     "reviewed": true,
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm div.text-xs",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm div:is(.text-xs,.text-sm)",
     "selectorMode": "self"
   },
   {
@@ -828,7 +828,7 @@
     "context": "Antigravity 2.29.0 设置、权限与账户固定界面文案；名称、数据和错误详情保持原值",
     "scope": "generic",
     "reviewed": true,
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm div.text-xs",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm div:is(.text-xs,.text-sm)",
     "selectorMode": "self"
   },
   {
@@ -838,7 +838,7 @@
     "context": "Antigravity 2.29.0 设置、权限与账户固定界面文案；名称、数据和错误详情保持原值",
     "scope": "generic",
     "reviewed": true,
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm div.text-xs",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm div:is(.text-xs,.text-sm)",
     "selectorMode": "self"
   },
   {
@@ -900,7 +900,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm span.text-xs.text-red-500",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm span:is(.text-xs,.text-sm):is(.text-red-500,.text-error)",
     "selectorMode": "self"
   },
   {
@@ -916,7 +916,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm span.text-xs.text-red-500",
+    "selector": "div.p-8.font-sans.text-left.text-foreground.min-h-screen > div.flex.flex-col.gap-6 > div.border.border-border.p-6.rounded-lg.shadow-sm span:is(.text-xs,.text-sm):is(.text-red-500,.text-error)",
     "selectorMode": "self"
   },
   {
@@ -958,7 +958,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "body:has(button[aria-labelledby^=\"voice-engine-label-\"][aria-expanded=\"true\"]) [data-select-popup] [role=\"option\"] span.text-xs.text-muted-foreground",
+    "selector": "body:has(button[aria-labelledby^=\"voice-engine-label-\"][aria-expanded=\"true\"]) [data-select-popup] [role=\"option\"] span:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self"
   },
   {
@@ -974,7 +974,7 @@
         "kind": "static:2.29.0"
       }
     ],
-    "selector": "body:has(button[aria-labelledby^=\"voice-engine-label-\"][aria-expanded=\"true\"]) [data-select-popup] [role=\"option\"] span.text-xs.text-muted-foreground",
+    "selector": "body:has(button[aria-labelledby^=\"voice-engine-label-\"][aria-expanded=\"true\"]) [data-select-popup] [role=\"option\"] span:is(.text-xs,.text-sm).text-muted-foreground",
     "selectorMode": "self"
   }
 ]

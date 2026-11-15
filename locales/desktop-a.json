@@ -20262,7 +20262,7 @@
       }
     ],
     "template": true,
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-environment-error\"] .text-sm.font-medium.leading-normal > span",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-environment-error\"] .font-medium.leading-normal > span",
     "selectorMode": "self"
   },
   {

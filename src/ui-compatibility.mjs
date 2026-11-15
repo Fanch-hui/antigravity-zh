@@ -180,7 +180,7 @@ export function checkUiCompatibility(source) {
   requireRule('plugin-card-content', customizations.modernCard || customizations.legacyCard);
   const shelfHeaders = matching('div', 'flex flex-col gap-1 px-3');
   requireRule('marketplace-shelf-content', customizations.modernShelf || customizations.legacyShelf);
-  if (source.includes('/bundles/') || marker('bundle-card-', true).length) {
+  if (source.includes('"marketplace-bundles-shelf"') || marker('bundle-card-', true).length) {
     requireRule('bundle-shelf', marker('marketplace-bundles-shelf').some(section =>
       shelfHeaders.some(header => childOf(section, header))));
     requireRule('bundle-card-content', marker('bundle-card-', true).some(card =>

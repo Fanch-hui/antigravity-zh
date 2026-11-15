@@ -407,7 +407,7 @@
     "target": "发送消息 {0}",
     "context": "Antigravity 2.26.0 固定界面文案；限定实际组件并保留动态内容",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"] > .flex.flex-col.text-xs.text-left > div",
+    "selector": "[role=\"tooltip\"] > .flex.flex-col:is(.text-xs,.text-sm).text-left > div",
     "reviewed": true,
     "origins": [
       {
@@ -428,7 +428,7 @@
     "target": "将消息加入队列 {0}",
     "context": "Antigravity 2.26.0 固定界面文案；限定实际组件并保留动态内容",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"] > .flex.flex-col.text-xs.text-left > div",
+    "selector": "[role=\"tooltip\"] > .flex.flex-col:is(.text-xs,.text-sm).text-left > div",
     "reviewed": true,
     "origins": [
       {
@@ -449,7 +449,7 @@
     "target": "将消息加入队列（{0}）",
     "context": "Antigravity 2.26.0 固定界面文案；限定实际组件并保留动态内容",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"] > .flex.flex-col.text-xs.text-left > div",
+    "selector": "[role=\"tooltip\"] > .flex.flex-col:is(.text-xs,.text-sm).text-left > div",
     "reviewed": true,
     "origins": [
       {
@@ -470,7 +470,7 @@
     "target": "立即发送 {0}",
     "context": "Antigravity 2.26.0 固定界面文案；限定实际组件并保留动态内容",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"] > .flex.flex-col.text-xs.text-left > div",
+    "selector": "[role=\"tooltip\"] > .flex.flex-col:is(.text-xs,.text-sm).text-left > div",
     "reviewed": true,
     "origins": [
       {
@@ -491,7 +491,7 @@
     "target": "立即发送（{0}）",
     "context": "Antigravity 2.26.0 固定界面文案；限定实际组件并保留动态内容",
     "scope": "generic",
-    "selector": "[role=\"tooltip\"] > .flex.flex-col.text-xs.text-left > div",
+    "selector": "[role=\"tooltip\"] > .flex.flex-col:is(.text-xs,.text-sm).text-left > div",
     "reviewed": true,
     "origins": [
       {

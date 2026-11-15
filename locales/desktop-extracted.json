@@ -187,7 +187,7 @@
         "kind": "default:emptyMessage"
       }
     ],
-    "selector": ".flex.items-center.justify-center.py-4.px-2.text-xs.text-muted-foreground.select-none"
+    "selector": ".flex.items-center.justify-center.py-4.px-2:is(.text-xs,.text-sm).text-muted-foreground.select-none"
   },
   {
     "id": "151f4007e5ce",
@@ -242,7 +242,7 @@
         "kind": "default:emptyText"
       }
     ],
-    "selector": ".text-muted-foreground.text-xs.px-2"
+    "selector": ".text-muted-foreground:is(.text-xs,.text-sm).px-2"
   },
   {
     "id": "7ec934dcb160",
@@ -469,7 +469,7 @@
         "kind": "property:emptyText"
       }
     ],
-    "selector": ".text-muted-foreground.text-xs.px-2"
+    "selector": ".text-muted-foreground:is(.text-xs,.text-sm).px-2"
   },
   {
     "id": "6d155cf4d312",
@@ -490,7 +490,7 @@
         "kind": "property:emptyText"
       }
     ],
-    "selector": ".text-muted-foreground.text-xs.px-2"
+    "selector": ".text-muted-foreground:is(.text-xs,.text-sm).px-2"
   },
   {
     "id": "b749e205302c",
@@ -831,7 +831,7 @@
         "kind": "property:emptyText"
       }
     ],
-    "selector": ".text-muted-foreground.text-xs.px-2"
+    "selector": ".text-muted-foreground:is(.text-xs,.text-sm).px-2"
   },
   {
     "id": "a4aa4d9ed2a9",

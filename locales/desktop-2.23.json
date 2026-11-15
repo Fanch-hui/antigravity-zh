@@ -690,7 +690,7 @@
         "kind": "element:children"
       }
     ],
-    "selector": "p.mt-1.text-xs.text-muted-foreground"
+    "selector": "p.mt-1:is(.text-xs,.text-sm).text-muted-foreground"
   },
   {
     "id": "v223.6829099ead05",
@@ -865,7 +865,7 @@
         "kind": "element:children"
       }
     ],
-    "selector": ".select-none.opacity-30.h-8.flex.items-center.justify-start.truncate.whitespace-nowrap"
+    "selector": ".select-none.opacity-30:is(.h-8,[class~=\"py-1.5\"]).flex.items-center.justify-start.truncate.whitespace-nowrap"
   },
   {
     "id": "v223.61e8d44ad423",
@@ -1072,7 +1072,7 @@
         "kind": "element:children"
       }
     ],
-    "selector": ".font-medium.mb-8.text-base.text-center.select-none"
+    "selector": ".font-medium:is(.mb-8,.mb-4):is(.text-base,.text-lg).text-center.select-none"
   },
   {
     "id": "v223.1369f28c9acb",
@@ -1827,7 +1827,7 @@
     "context": "初次使用功能介绍标题",
     "scope": "generic",
     "reviewed": true,
-    "selector": "h2.text-lg.font-medium.text-center",
+    "selector": "h2:is(.text-lg,.text-xl).font-medium.text-center",
     "origins": [
       {
         "kind": "derived:display",
@@ -1843,7 +1843,7 @@
     "context": "文件夹附件压缩状态",
     "scope": "generic",
     "reviewed": true,
-    "selector": "[data-testid=\"agent-input-box\"] [role=\"status\"].text-xs.text-muted-foreground",
+    "selector": "[data-testid=\"agent-input-box\"] [role=\"status\"]:is(.text-xs,.text-sm).text-muted-foreground",
     "origins": [
       {
         "kind": "derived:display",

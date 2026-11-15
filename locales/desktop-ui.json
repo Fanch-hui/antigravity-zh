@@ -79,7 +79,7 @@
         "kind": "property:aria-label"
       }
     ],
-    "selector": "[data-testid=\"settings-button\"], .h-full.w-full.flex.flex-col.bg-sidebar > .flex-1.flex.flex-col.gap-1.py-3.overflow-y-auto > .px-4 > h1.m-0.text-xs.font-medium.text-muted-foreground.select-none"
+    "selector": "[data-testid=\"settings-button\"], .h-full.w-full.flex.flex-col.bg-sidebar > .flex-1.flex.flex-col.gap-1.py-3.overflow-y-auto > .px-4 > h1.m-0:is(.text-xs,.text-sm).font-medium.text-muted-foreground.select-none"
   },
   {
     "id": "ui.cd5404740839",
@@ -515,7 +515,7 @@
         "kind": "element:children"
       }
     ],
-    "selector": ".text-muted-foreground.text-xs.px-2"
+    "selector": ".text-muted-foreground:is(.text-xs,.text-sm).px-2"
   },
   {
     "id": "ui.de329dbb14f2",
@@ -536,7 +536,7 @@
         "kind": "element:children"
       }
     ],
-    "selector": ".text-muted-foreground.text-xs.px-2"
+    "selector": ".text-muted-foreground:is(.text-xs,.text-sm).px-2"
   },
   {
     "id": "ui.74ffd312d5a0",
@@ -711,7 +711,7 @@
         "kind": "element:children"
       }
     ],
-    "selector": ".space-y-2 > .flex.flex-col.gap-1 > .text-xs.text-muted-foreground.leading-relaxed > span",
+    "selector": ".space-y-2 > .flex.flex-col.gap-1 > :is(.text-xs,.text-sm).text-muted-foreground.leading-relaxed > span",
     "selectorMode": "self",
     "kind": "text",
     "allowEmpty": true
@@ -730,7 +730,7 @@
         "kind": "element:children"
       }
     ],
-    "selector": ".space-y-2 > .flex.flex-col.gap-1 > .text-xs.text-muted-foreground.leading-relaxed > span",
+    "selector": ".space-y-2 > .flex.flex-col.gap-1 > :is(.text-xs,.text-sm).text-muted-foreground.leading-relaxed > span",
     "selectorMode": "self",
     "kind": "text",
     "allowEmpty": true
@@ -750,7 +750,7 @@
         "component": "pZb / rZb"
       }
     ],
-    "selector": ".flex.items-center.gap-1.min-w-0.w-full > span.text-xs.text-muted-foreground.shrink-0",
+    "selector": ".flex.items-center.gap-1.min-w-0.w-full > span:is(.text-xs,.text-sm).text-muted-foreground.shrink-0",
     "template": true
   }
 ]

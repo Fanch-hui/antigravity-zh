@@ -5,7 +5,7 @@
     "target": "提供反馈",
     "context": "设置侧栏、反馈页面标题及面包屑的固定名称",
     "scope": "generic",
-    "selector": "[data-testid=\"settings-nav-item-Provide Feedback\"] > span, .max-w-2xl.mx-auto:has(input[name=\"feedbackType\"]) > .flex.flex-col.gap-2.w-full.mb-2 h2.m-0.font-medium.truncate, body:has(.max-w-2xl.mx-auto input[name=\"feedbackType\"]) .h-12.w-full.bg-background > .flex.items-center.gap-1\\.5.select-none > span.text-xs.font-medium.text-muted-foreground",
+    "selector": "[data-testid=\"settings-nav-item-Provide Feedback\"] > span, .max-w-2xl.mx-auto:has(input[name=\"feedbackType\"]) > .flex.flex-col.gap-2.w-full.mb-2 h2.m-0.font-medium.truncate, body:has(.max-w-2xl.mx-auto input[name=\"feedbackType\"]) .h-12.w-full.bg-background > .flex.items-center.gap-1\\.5.select-none > span:is(.text-xs,.text-sm).font-medium.text-muted-foreground",
     "selectorMode": "self",
     "reviewed": true,
     "kind": "text",

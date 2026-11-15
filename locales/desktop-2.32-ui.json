@@ -1,0 +1,2486 @@
+[
+  {
+    "id": "v232.accounts.intro-local",
+    "source": "Services this plugin connects to on your behalf. Credentials stay on this machine and are only sent to the domains listed.",
+    "target": "此插件将代表您连接以下服务。凭据仅保留在本机，并只发送至所列域名。",
+    "context": "Antigravity 2.32.1 插件账户区本地凭据说明",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v232.accounts.intro-local-multi",
+    "source": "Services this plugin connects to on your behalf. Credentials stay on this machine and are only sent to the domains listed. If you add multiple accounts, MCP servers use the one marked Default.",
+    "target": "此插件将代表您连接以下服务。凭据仅保留在本机，并只发送至所列域名。如果您添加了多个账户，MCP 服务器将使用标记为默认的账户。",
+    "context": "Antigravity 2.32.1 插件账户区本地多账户凭据说明",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v232.accounts.intro-cloud",
+    "source": "Services this plugin connects to on your behalf. Sign-ins to {0} are kept in the cloud with your account. Credentials are only sent to the domains listed.",
+    "target": "此插件将代表您连接以下服务。{0} 的登录状态会随您的账户保存在云端。凭据仅发送至所列域名。",
+    "context": "Antigravity 2.32.1 插件账户区云端凭据说明",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.accounts.intro-cloud-multi",
+    "source": "Services this plugin connects to on your behalf. Sign-ins to {0} are kept in the cloud with your account. Credentials are only sent to the domains listed. If you add multiple accounts, MCP servers use the one marked Default.",
+    "target": "此插件将代表您连接以下服务。{0} 的登录状态会随您的账户保存在云端。凭据仅发送至所列域名。如果您添加了多个账户，MCP 服务器将使用标记为默认的账户。",
+    "context": "Antigravity 2.32.1 插件账户区云端多账户凭据说明",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.accounts.intro-hybrid",
+    "source": "Services this plugin connects to on your behalf. Sign-ins to {0} are kept in the cloud with your account. Other credentials stay on this machine. Credentials are only sent to the domains listed.",
+    "target": "此插件将代表您连接以下服务。{0} 的登录状态会随您的账户保存在云端，其他凭据保留在本机。凭据仅发送至所列域名。",
+    "context": "Antigravity 2.32.1 插件账户区混合凭据说明",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.accounts.intro-hybrid-multi",
+    "source": "Services this plugin connects to on your behalf. Sign-ins to {0} are kept in the cloud with your account. Other credentials stay on this machine. Credentials are only sent to the domains listed. If you add multiple accounts, MCP servers use the one marked Default.",
+    "target": "此插件将代表您连接以下服务。{0} 的登录状态会随您的账户保存在云端，其他凭据保留在本机。凭据仅发送至所列域名。如果您添加了多个账户，MCP 服务器将使用标记为默认的账户。",
+    "context": "Antigravity 2.32.1 插件账户区混合多账户凭据说明",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) > p.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.accounts.signed-in",
+    "source": "Signed in",
+    "target": "已登录",
+    "context": "Antigravity 2.32.1 插件连接状态文案",
+    "selector": "[data-testid=\"plugin-connection-cloud\"] span, section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.accounts.not-connected",
+    "source": "Not connected",
+    "target": "未连接",
+    "context": "Antigravity 2.32.1 插件连接状态文案",
+    "selector": "[data-testid=\"plugin-connection-cloud\"] span, section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.accounts.sign-out-server",
+    "source": "Sign out of this server?",
+    "target": "确定要退出登录此服务器吗？",
+    "context": "Antigravity 2.32.1 退出登录 MCP/远程服务器确认对话框",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.error-badge",
+    "source": "MCP error",
+    "target": "MCP 错误",
+    "context": "Antigravity 2.32.1 插件详情页 MCP 错误徽标",
+    "selector": "[data-testid=\"plugin-detail-root\"] span, .agy-badge",
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.app-badge",
+    "source": "MCP App",
+    "target": "MCP 应用",
+    "context": "Antigravity 2.32.1 MCP 应用标签页/徽标",
+    "selector": "span, button, [role=\"tab\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.view-servers",
+    "source": "View MCP servers",
+    "target": "查看 MCP 服务器",
+    "context": "Antigravity 2.32.1 插件详情页跳转查看 MCP 服务器按钮",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.server-error-dot",
+    "source": "MCP server error",
+    "target": "MCP 服务器错误",
+    "context": "Antigravity 2.32.1 插件标签页红点状态 title 提示",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": "#plugin-detail-tab-mcp span[title], [role=\"tab\"] span[title]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.failed-one",
+    "source": "1 MCP server failed to start",
+    "target": "1 个 MCP 服务器启动失败",
+    "context": "Antigravity 2.32.1 单个 MCP 服务器启动失败状态提示",
+    "selector": "span, p, div.text-error, div.text-destructive, [role=\"alert\"], [role=\"status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.failed-many",
+    "source": "{0} MCP servers failed to start",
+    "target": "{0} 个 MCP 服务器启动失败",
+    "context": "Antigravity 2.32.1 多个 MCP 服务器启动失败状态提示",
+    "selector": "span, p, div.text-error, div.text-destructive, [role=\"alert\"], [role=\"status\"]",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.empty-browse",
+    "source": "No MCP servers yet. Use Add to browse the store.",
+    "target": "尚无 MCP 服务器。请使用“添加”浏览商店。",
+    "context": "Antigravity 2.32.1 MCP 服务器空列表提示",
+    "selector": "span.text-muted-foreground, p.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.install-config-required",
+    "source": "Enter the required configuration values to install this MCP server.",
+    "target": "请输入所需的配置值以安装此 MCP 服务器。",
+    "context": "Antigravity 2.32.1 安装 MCP 服务器配置弹窗提示",
+    "selector": "[role=\"dialog\"] p, p.text-muted-foreground, span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.mcp.start-config-required",
+    "source": "Configuration parameters are required before this server can be started",
+    "target": "启动此服务器前需要先填写配置参数",
+    "context": "Antigravity 2.32.1 MCP 服务器缺少配置参数时的错误提示",
+    "selector": "span, p, div.text-error, div.text-destructive, [role=\"alert\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.plugin.set-up",
+    "source": "Set up",
+    "target": "配置",
+    "context": "Antigravity 2.32.1 插件或功能初始化配置按钮",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.plugin.log-in",
+    "source": "Log in",
+    "target": "登录",
+    "context": "Antigravity 2.32.1 插件登录按钮",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.plugin.remove-all",
+    "source": "Remove All",
+    "target": "全部移除",
+    "context": "Antigravity 2.32.1 组合包全部移除按钮",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.plugin.add-all",
+    "source": "Add All",
+    "target": "全部添加",
+    "context": "Antigravity 2.32.1 组合包全部添加按钮前置文本",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.plugin.add-all-aria-one",
+    "source": "Add {0} plugin from {1}",
+    "target": "从 {1} 添加 {0} 个插件",
+    "context": "Antigravity 2.32.1 组合包全部添加单数插件无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "button",
+    "template": true,
+    "capturePatterns": ["\\d+", "[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.plugin.add-all-aria-many",
+    "source": "Add {0} plugins from {1}",
+    "target": "从 {1} 添加 {0} 个插件",
+    "context": "Antigravity 2.32.1 组合包全部添加复数插件无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "button",
+    "template": true,
+    "capturePatterns": ["\\d+", "[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.carousel.plugins-in",
+    "source": "Plugins in {0}",
+    "target": "{0}中的插件",
+    "context": "Antigravity 2.32.1 市场精选轮播标签无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"featured-carousel-stage\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.carousel.adding-item",
+    "source": "Adding {0}",
+    "target": "正在添加 {0}",
+    "context": "Antigravity 2.32.1 市场精选轮播正在添加按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"featured-carousel-actions\"] button",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.carousel.blocked-item",
+    "source": "Blocked: {0}",
+    "target": "已阻止：{0}",
+    "context": "Antigravity 2.32.1 市场精选轮播被策略阻止按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"featured-carousel-actions\"] button",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.delete-skill.confirm",
+    "source": "Delete ? This removes it from your config directory.",
+    "target": "确定删除此技能吗？这会将其从配置目录中移除：",
+    "context": "Antigravity 2.32.1 删除技能确认弹窗混合节点提示",
+    "scope": "dialog",
+    "selector": "[data-testid=\"delete-skill-modal\"] > div.text-secondary-foreground.mb-3",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.welcome",
+    "source": "Welcome to {0}!",
+    "target": "欢迎使用 {0}！",
+    "context": "Antigravity 2.32.1 引导页欢迎标题",
+    "selector": ".entrance-title",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.hey-there",
+    "source": "Hey there!",
+    "target": "你好！",
+    "context": "Antigravity 2.32.1 引导页角色选择通用问候语",
+    "selector": "p.entrance-step",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.hey-user",
+    "source": "Hey {0}!",
+    "target": "你好，{0}！",
+    "context": "Antigravity 2.32.1 引导页角色选择用户名问候语",
+    "selector": "p.entrance-step",
+    "template": true,
+    "capturePatterns": ["[^!\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.tailor-work",
+    "source": "Let's tailor the experience for you. What best describes your work?",
+    "target": "让我们为您定制使用体验。哪项最符合您的工作内容？",
+    "context": "Antigravity 2.32.1 引导页角色选择提示",
+    "selector": "p.entrance-step",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.summary-title",
+    "source": "One last thing before getting started…",
+    "target": "开始前还有最后一项确认…",
+    "context": "Antigravity 2.32.1 引导摘要页标题",
+    "selector": "h2",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.summary-subtitle",
+    "source": "A few things to know, and a couple settings to review.",
+    "target": "这里有几项说明需要了解，以及几项设置可供检查。",
+    "context": "Antigravity 2.32.1 引导摘要页副标题",
+    "selector": "p.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.optimized-title",
+    "source": "Optimized for you",
+    "target": "为您量身优化",
+    "context": "Antigravity 2.32.1 引导摘要页隐私说明小标题",
+    "selector": "li span, li div, h3",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.optimized-body",
+    "source": "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won’t show you ads or let advertisers influence what {0} says.",
+    "target": "可在设置与插件市场中自定义智能体、插件及产品体验。我们不会向您展示广告，也不会让广告主影响 {0} 的回复内容。",
+    "context": "Antigravity 2.32.1 引导摘要页无广告承诺说明",
+    "selector": "li p, li span, li div",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.safeguards-title",
+    "source": "Built to help, not hurt",
+    "target": "安全护航，助您高效开发",
+    "context": "Antigravity 2.32.1 引导摘要页安全保障小标题",
+    "selector": "li span, li div, h3",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.control-title",
+    "source": "You are in control",
+    "target": "一切由您掌控",
+    "context": "Antigravity 2.32.1 引导摘要页用户控制权小标题",
+    "selector": "li span, li div, h3",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.control-body",
+    "source": "{0}’s agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.",
+    "target": "{0} 的智能体功能强大，可帮助您更快更出色地完成更多任务，但仍请务必核实智能体执行的操作。",
+    "context": "Antigravity 2.32.1 引导摘要页用户核实提醒",
+    "selector": "li p, li span, li div",
+    "template": true,
+    "capturePatterns": ["[^’\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.telemetry-summary",
+    "source": "For {0}, {1} does not collect any of your prompts, content, or model responses but will still collect general usage patterns (e.g., feature adoption, active user counts).",
+    "target": "对于 {0}，{1} 不会收集您的任何提示、内容或模型回复，但仍会收集常规使用模式（例如功能采用情况、活跃用户数）。",
+    "context": "Antigravity 2.32.1 引导摘要页遥测说明",
+    "selector": "p.text-sm.text-muted-foreground.leading-normal",
+    "template": true,
+    "capturePatterns": ["[^,\\n]+", "[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.stay-up-to-date",
+    "source": "Stay up to date.",
+    "target": "及时获取更新。",
+    "context": "Antigravity 2.32.1 引导页更新开关标题",
+    "selector": "span, p, label",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.continue-sso",
+    "source": "Continue with SSO",
+    "target": "使用 SSO 继续",
+    "context": "Antigravity 2.32.1 SSO 登录按钮",
+    "selector": "button, span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.account.project-id",
+    "source": "Project ID: {0}",
+    "target": "项目 ID：{0}",
+    "context": "Antigravity 2.32.1 账户设置项目 ID 说明",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.account.google-one-referral",
+    "source": "Google One Referral",
+    "target": "Google One 推荐",
+    "context": "Antigravity 2.32.1 账户设置推荐卡片标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v232.account.invite-friend",
+    "source": "Invite a Friend",
+    "target": "邀请好友",
+    "context": "Antigravity 2.32.1 账户设置邀请好友按钮",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v232.account.submit-appeal",
+    "source": "Submit Appeal",
+    "target": "提交申诉",
+    "context": "Antigravity 2.32.1 账户资格受限申诉按钮",
+    "selector": "button, a, span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.tabs.search-tabs-files",
+    "source": "Search tabs, files and more",
+    "target": "搜索标签页、文件及更多内容",
+    "context": "Antigravity 2.32.1 新建标签页搜索输入框占位符",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "selector": "[data-testid=\"new-tab-search-input\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.tabs.search-or-url",
+    "source": "Search or enter a URL",
+    "target": "搜索或输入网址",
+    "context": "Antigravity 2.32.1 新建标签页搜索/网址输入框占位符",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "selector": "[data-testid=\"new-tab-search-input\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.tabs.open-in-tab-aria",
+    "source": "Open in tab",
+    "target": "在标签页中打开",
+    "context": "Antigravity 2.32.1 嵌入预览卡片在标签页打开按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"agent-embed-open-button\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.tabs.open-in-tab-tooltip",
+    "source": "Open in tab",
+    "target": "在标签页中打开",
+    "context": "Antigravity 2.32.1 嵌入预览卡片在标签页打开悬浮提示",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.permissions-ready",
+    "source": "macOS Permissions Ready",
+    "target": "macOS 权限已就绪",
+    "context": "Antigravity 2.32.1 macOS 电脑操作权限卡片就绪标题",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.enable-permissions",
+    "source": "Enable macOS Permissions",
+    "target": "启用 macOS 权限",
+    "context": "Antigravity 2.32.1 macOS 电脑操作权限卡片待授权标题",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.accessibility",
+    "source": "1. Accessibility",
+    "target": "1. 辅助功能",
+    "context": "Antigravity 2.32.1 macOS 辅助功能权限步骤标签",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.screen-recording",
+    "source": "2. Screen Recording",
+    "target": "2. 屏幕录制",
+    "context": "Antigravity 2.32.1 macOS 屏幕录制权限步骤标签",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.relaunch-screen-recording",
+    "source": "Relaunch the app once to activate Screen Recording.",
+    "target": "请重新启动一次应用以激活屏幕录制权限。",
+    "context": "Antigravity 2.32.1 macOS 屏幕录制权限生效重启提示",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.permissions-granted",
+    "source": "✓ macOS permissions granted",
+    "target": "✓ 已授予 macOS 权限",
+    "context": "Antigravity 2.32.1 macOS 权限已授予状态文案",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.click-open-privacy",
+    "source": "Click  to open macOS Privacy & Security.",
+    "target": "要打开 macOS“隐私与安全性”，请点击 ",
+    "context": "Antigravity 2.32.1 macOS 权限引导混合文本节点",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.open-arrow",
+    "source": "Open ↗",
+    "target": "打开 ↗",
+    "context": "Antigravity 2.32.1 macOS 权限跳转系统设置按钮",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.settings-arrow",
+    "source": "Settings ↗",
+    "target": "系统设置 ↗",
+    "context": "Antigravity 2.32.1 macOS 权限打开设置按钮",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.relaunch-arrow",
+    "source": "Relaunch ↻",
+    "target": "重新启动 ↻",
+    "context": "Antigravity 2.32.1 macOS 权限卡片重启应用按钮",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.macos.continue-task-arrow",
+    "source": "Continue Task →",
+    "target": "继续任务 →",
+    "context": "Antigravity 2.32.1 macOS 权限就绪后继续任务按钮",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.connect-intro",
+    "source": "Enter [user@]host[:port], or pick a host from your SSH config.",
+    "target": "请输入 [user@]host[:port]，或从您的 SSH 配置中选择主机。",
+    "context": "Antigravity 2.32.1 SSH 连接弹窗引导文案",
+    "selector": "[data-testid=\"ssh-connect-dialog\"] p.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.connect-intro-new-project",
+    "source": "Enter [user@]host[:port], or pick a host from your SSH config. Then create the project in its window.",
+    "target": "请输入 [user@]host[:port]，或从您的 SSH 配置中选择主机，然后在该主机的窗口中创建项目。",
+    "context": "Antigravity 2.32.1 新建远程项目时 SSH 连接弹窗引导文案",
+    "selector": "[data-testid=\"ssh-connect-dialog\"] p.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.host-aria",
+    "source": "SSH host",
+    "target": "SSH 主机",
+    "context": "Antigravity 2.32.1 SSH 主机输入框无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"ssh-connect-dialog\"] input",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.couldnt-connect",
+    "source": "Couldn't connect to {0}",
+    "target": "无法连接到 {0}",
+    "context": "Antigravity 2.32.1 SSH 连接失败错误提示",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.hidden-host-one",
+    "source": "1 hidden host",
+    "target": "1 个已隐藏的主机",
+    "context": "Antigravity 2.32.1 SSH 隐藏主机单数折叠按钮",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.hidden-host-many",
+    "source": "{0} hidden hosts",
+    "target": "{0} 个已隐藏的主机",
+    "context": "Antigravity 2.32.1 SSH 隐藏主机复数折叠按钮",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.hidden-hosts-group",
+    "source": "Hidden hosts",
+    "target": "已隐藏的主机",
+    "context": "Antigravity 2.32.1 SSH 隐藏主机列表无障碍分组名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"ssh-connect-dialog\"] [role=\"group\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.loading-hosts-lower",
+    "source": "Loading hosts…",
+    "target": "正在加载主机…",
+    "context": "Antigravity 2.32.1 SSH 弹窗加载主机列表状态",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.loading-hosts-title",
+    "source": "Loading Hosts…",
+    "target": "正在加载主机…",
+    "context": "Antigravity 2.32.1 项目选择器加载 SSH 主机列表状态",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.load-failed-type",
+    "source": "Couldn't load your SSH hosts. You can still type one.",
+    "target": "无法加载您的 SSH 主机列表。您仍可手动输入主机地址。",
+    "context": "Antigravity 2.32.1 SSH 弹窗加载主机列表失败提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.load-failed",
+    "source": "Couldn't load your SSH hosts",
+    "target": "无法加载您的 SSH 主机列表",
+    "context": "Antigravity 2.32.1 项目选择器加载 SSH 主机列表失败提示",
+    "selector": "span, div, p",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.no-hosts-in-file",
+    "source": "No hosts in {0} yet. Type one above.",
+    "target": "{0} 中暂无主机。请在上方输入主机地址。",
+    "context": "Antigravity 2.32.1 指定 SSH 配置文件无主机时的空状态提示",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.config-prefix",
+    "source": "SSH config:",
+    "target": "SSH 配置：",
+    "context": "Antigravity 2.32.1 SSH 配置文件路径前置标签",
+    "selector": "[data-testid=\"ssh-connect-dialog\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.default-config-suffix",
+    "source": "~/.ssh/config (default)",
+    "target": "~/.ssh/config（默认）",
+    "context": "Antigravity 2.32.1 默认 SSH 配置文件路径显示",
+    "selector": "[data-testid=\"ssh-connect-dialog\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.choose-file",
+    "source": "Choose File…",
+    "target": "选择文件…",
+    "context": "Antigravity 2.32.1 选择自定义 SSH 配置文件按钮",
+    "selector": "[data-testid=\"ssh-connect-dialog\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.use-default",
+    "source": "Use Default",
+    "target": "使用默认配置",
+    "context": "Antigravity 2.32.1 恢复默认 SSH 配置文件按钮",
+    "selector": "[data-testid=\"ssh-connect-dialog\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.group-recent",
+    "source": "Recent",
+    "target": "最近连接",
+    "context": "Antigravity 2.32.1 SSH 连接弹窗最近连接分组标题",
+    "selector": "[data-testid=\"ssh-connect-host-group-label\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.group-config",
+    "source": "SSH Config",
+    "target": "SSH 配置",
+    "context": "Antigravity 2.32.1 SSH 主机列表配置分组标题",
+    "selector": "[data-testid=\"ssh-connect-host-group-label\"], [data-testid=\"project-selector-list\"] :is(.text-xs,.text-sm).text-muted-foreground.font-medium.select-none",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.group-config-named",
+    "source": "SSH Config ({0})",
+    "target": "SSH 配置（{0}）",
+    "context": "Antigravity 2.32.1 SSH 连接弹窗指定文件名配置分组标题",
+    "selector": "[data-testid=\"ssh-connect-host-group-label\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.remove-recent",
+    "source": "Remove from Recent",
+    "target": "从最近连接中移除",
+    "context": "Antigravity 2.32.1 SSH 最近连接移除操作提示与无障碍名称",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.remove-recent-aria",
+    "source": "Remove from Recent",
+    "target": "从最近连接中移除",
+    "context": "Antigravity 2.32.1 SSH 最近连接移除按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"ssh-connect-dialog\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.no-matching-hosts",
+    "source": "No matching hosts",
+    "target": "没有匹配的主机",
+    "context": "Antigravity 2.32.1 SSH 主机搜索无匹配结果文案",
+    "selector": "div.text-muted-foreground, span.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.no-default-hosts",
+    "source": "No hosts in ~/.ssh/config yet",
+    "target": "~/.ssh/config 中暂无主机",
+    "context": "Antigravity 2.32.1 项目选择器默认 SSH 配置无主机文案",
+    "selector": "div.text-muted-foreground, span.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.no-spaces",
+    "source": "A host can't contain spaces.",
+    "target": "主机地址不能包含空格。",
+    "context": "Antigravity 2.32.1 SSH 主机格式校验错误提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.failed-unarchive-local",
+    "source": "Failed to unarchive local project",
+    "target": "取消归档本地项目失败",
+    "context": "Antigravity 2.32.1 本地项目取消归档错误提示",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.failed-clone-local",
+    "source": "Failed to clone project locally",
+    "target": "本地克隆项目失败",
+    "context": "Antigravity 2.32.1 本地克隆项目错误提示",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.github-remote-only",
+    "source": "Only GitHub repos are included in Remote",
+    "target": "“远程”中仅包含 GitHub 仓库",
+    "context": "Antigravity 2.32.1 远程项目筛选提示",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.switch-to",
+    "source": "Switch To",
+    "target": "切换到",
+    "context": "Antigravity 2.32.1 机器切换器菜单分组标题",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.connected-to",
+    "source": "Connected to {0}",
+    "target": "已连接到 {0}",
+    "context": "Antigravity 2.32.1 机器切换器已连接主机状态",
+    "selector": "span, div, [role=\"menuitem\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.connect-to-host",
+    "source": "Connect to SSH Host…",
+    "target": "连接到 SSH 主机…",
+    "context": "Antigravity 2.32.1 机器切换器或菜单连接 SSH 主机操作",
+    "selector": "button, [role=\"menuitem\"], span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.stop-server",
+    "source": "Stop SSH Server…",
+    "target": "停止 SSH 服务器…",
+    "context": "Antigravity 2.32.1 机器切换器停止远程 SSH 服务操作",
+    "selector": "button, [role=\"menuitem\"], span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.switch-local",
+    "source": "Switch to This Computer",
+    "target": "切换到此计算机",
+    "context": "Antigravity 2.32.1 机器切换器切回本机操作",
+    "selector": "button, [role=\"menuitem\"], span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.waiting-finish",
+    "source": "Waiting for the SSH connection to finish",
+    "target": "正在等待 SSH 连接完成",
+    "context": "Antigravity 2.32.1 机器切换器连接等待提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.waiting-finish-tooltip",
+    "source": "Waiting for the SSH connection to finish",
+    "target": "正在等待 SSH 连接完成",
+    "context": "Antigravity 2.32.1 机器切换器连接等待属性提示",
+    "kind": "attribute",
+    "attribute": "data-tooltip",
+    "selector": "[data-testid=\"ssh-machine-switcher-wsl-distro\"][data-tooltip]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.relaunches-app",
+    "source": "Relaunches the app",
+    "target": "将会重启应用",
+    "context": "Antigravity 2.32.1 WSL 切换重启提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.ssh.relaunches-app-tooltip",
+    "source": "Relaunches the app",
+    "target": "将会重启应用",
+    "context": "Antigravity 2.32.1 WSL 切换重启属性提示",
+    "kind": "attribute",
+    "attribute": "data-tooltip",
+    "selector": "[data-testid=\"ssh-machine-switcher-wsl-distro\"][data-tooltip]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.empty-table",
+    "source": "Empty table",
+    "target": "空表格",
+    "context": "Antigravity 2.32.1 CSV 表格查看器空表状态",
+    "selector": "[data-testid=\"csv-file-viewer\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.filter-rows-placeholder",
+    "source": "Filter rows...",
+    "target": "筛选行...",
+    "context": "Antigravity 2.32.1 CSV 表格行筛选输入框占位符",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "selector": "[data-testid=\"csv-file-viewer\"] input",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.filter-rows-aria",
+    "source": "Filter rows",
+    "target": "筛选行",
+    "context": "Antigravity 2.32.1 CSV 表格行筛选输入框无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"csv-file-viewer\"] input",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.clear-row-filter",
+    "source": "Clear row filter",
+    "target": "清除行筛选",
+    "context": "Antigravity 2.32.1 CSV 表格清除行筛选按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"csv-file-viewer\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.csv-limit",
+    "source": "File exceeds 512 KB table preview limit.",
+    "target": "文件超过 512 KB 表格预览上限。",
+    "context": "Antigravity 2.32.1 CSV 文件体积超限提示",
+    "selector": "[data-testid=\"csv-file-viewer\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.row-count",
+    "source": "{0} rows",
+    "target": "共 {0} 行",
+    "context": "Antigravity 2.32.1 CSV 表格行数统计",
+    "selector": "[data-testid=\"csv-file-viewer\"]",
+    "template": true,
+    "capturePatterns": ["[\\d,]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.filtered-row-count",
+    "source": "{0} / {1} rows",
+    "target": "{0} / {1} 行",
+    "context": "Antigravity 2.32.1 CSV 表格筛选后行数统计",
+    "selector": "[data-testid=\"csv-file-viewer\"]",
+    "template": true,
+    "capturePatterns": ["[\\d,]+", "[\\d,]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.filter-files-placeholder",
+    "source": "Filter files...",
+    "target": "筛选文件...",
+    "context": "Antigravity 2.32.1 文件树筛选输入框占位符",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "selector": "[data-testid=\"file-tree-filter-input\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.filter-files-aria",
+    "source": "Filter files",
+    "target": "筛选文件",
+    "context": "Antigravity 2.32.1 文件树筛选输入框无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"file-tree-filter-input\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.clear-file-filter",
+    "source": "Clear file filter",
+    "target": "清除文件筛选",
+    "context": "Antigravity 2.32.1 文件树清除筛选按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.couldnt-search",
+    "source": "Couldn't search files",
+    "target": "无法搜索文件",
+    "context": "Antigravity 2.32.1 文件树搜索失败提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.files.no-matching-files",
+    "source": "No matching files",
+    "target": "没有匹配的文件",
+    "context": "Antigravity 2.32.1 文件树无匹配文件提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.vcs.open-blame-codesearch",
+    "source": "Open Blame in Code Search",
+    "target": "在 Code Search 中打开 Blame",
+    "context": "Antigravity 2.32.1 差异视图在 Code Search 中查看追溯按钮",
+    "reviewed": true
+  },
+  {
+    "id": "v232.lsp.find-references",
+    "source": "Find References",
+    "target": "查找引用",
+    "context": "Antigravity 2.32.1 代码编辑器右键查找引用菜单项",
+    "reviewed": true
+  },
+  {
+    "id": "v232.lsp.references",
+    "source": "References",
+    "target": "引用",
+    "context": "Antigravity 2.32.1 引用预览面板标题",
+    "selector": "[data-testid=\"lsp-peek-references-panel\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.lsp.refs-showing-first",
+    "source": "— Showing first {0} references",
+    "target": "— 仅显示前 {0} 处引用",
+    "context": "Antigravity 2.32.1 引用预览面板截断数量说明",
+    "selector": "[data-testid=\"lsp-peek-references-panel\"] > div > span.truncate",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.lsp.refs-one",
+    "source": "— {0} reference",
+    "target": "— {0} 处引用",
+    "context": "Antigravity 2.32.1 引用预览面板单数计数",
+    "selector": "[data-testid=\"lsp-peek-references-panel\"] > div > span.truncate",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.lsp.refs-many",
+    "source": "— {0} references",
+    "target": "— {0} 处引用",
+    "context": "Antigravity 2.32.1 引用预览面板复数计数",
+    "selector": "[data-testid=\"lsp-peek-references-panel\"] > div > span.truncate",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.nav.couldnt-load-message",
+    "source": "Couldn't load message",
+    "target": "无法加载消息",
+    "context": "Antigravity 2.32.1 对话导航器卡片加载失败占位文本",
+    "kind": "text",
+    "selector": "[data-testid=\"conversation-navigator-card\"] > span.line-clamp-2 > span.text-muted-foreground",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"conversation-navigator-card\"] > span.line-clamp-2",
+    "reviewed": true
+  },
+  {
+    "id": "v232.nav.no-message-text",
+    "source": "No message text",
+    "target": "无消息文本",
+    "context": "Antigravity 2.32.1 对话导航器卡片空消息占位文本",
+    "kind": "text",
+    "selector": "[data-testid=\"conversation-navigator-card\"] > span.line-clamp-2 > span.text-muted-foreground",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"conversation-navigator-card\"] > span.line-clamp-2",
+    "reviewed": true
+  },
+  {
+    "id": "v232.nav.turn-label",
+    "source": "Turn {0}",
+    "target": "第 {0} 轮",
+    "context": "Antigravity 2.32.1 对话导航器或轮次计数器标签",
+    "selector": "[data-testid=\"conversation-navigator-card\"] > span, [data-testid=\"conversation-navigator-turn\"] span, [data-testid=\"conversation-navigator-panel\"] span",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.nav.turn-count-one",
+    "source": "{0} turn",
+    "target": "{0} 轮对话",
+    "context": "Antigravity 2.32.1 对话导航器单数轮次计数",
+    "selector": "[data-testid=\"conversation-navigator-panel\"] span, [data-testid=\"conversation-navigator\"] span",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.nav.turn-count-many",
+    "source": "{0} turns",
+    "target": "{0} 轮对话",
+    "context": "Antigravity 2.32.1 对话导航器复数轮次计数",
+    "selector": "[data-testid=\"conversation-navigator-panel\"] span, [data-testid=\"conversation-navigator\"] span",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.open-full",
+    "source": "Open in full conversation",
+    "target": "在完整对话中打开",
+    "context": "Antigravity 2.32.1 侧边提问在完整对话中打开按钮提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.open-full-aria",
+    "source": "Open in full conversation",
+    "target": "在完整对话中打开",
+    "context": "Antigravity 2.32.1 侧边提问在完整对话中打开按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.open-full-title",
+    "source": "Open in full conversation",
+    "target": "在完整对话中打开",
+    "context": "Antigravity 2.32.1 侧边提问在完整对话中打开按钮悬停标题",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.inspecting-docs",
+    "source": "Inspecting documentation, config, or issues...",
+    "target": "正在检查文档、配置或问题...",
+    "context": "Antigravity 2.32.1 侧边提问工具执行中状态文案",
+    "selector": "[data-testid=\"side-question-tool-status\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.waiting-permission",
+    "source": "Waiting for tool permission approval — click Open in full conversation (↗) to approve",
+    "target": "正在等待工具权限批准 — 点击“在完整对话中打开 (↗)”进行批准",
+    "context": "Antigravity 2.32.1 侧边提问等待工具权限批准状态文案",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.waiting-esc",
+    "source": "Waiting for response... (Esc to minimize)",
+    "target": "正在等待回复...（按 Esc 最小化）",
+    "context": "Antigravity 2.32.1 侧边提问输入框等待回复占位符",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "selector": "input, textarea",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.reply-help-esc",
+    "source": "Reply to /help... (Esc to minimize)",
+    "target": "回复 /help...（按 Esc 最小化）",
+    "context": "Antigravity 2.32.1 侧边 /help 对话输入框占位符",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "selector": "input, textarea",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.reply-help",
+    "source": "Reply to /help",
+    "target": "回复 /help",
+    "context": "Antigravity 2.32.1 侧边 /help 对话输入框标签",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "selector": "input, textarea",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.send-reply",
+    "source": "Send reply",
+    "target": "发送回复",
+    "context": "Antigravity 2.32.1 侧边提问发送回复按钮提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.send-reply-aria",
+    "source": "Send reply",
+    "target": "发送回复",
+    "context": "Antigravity 2.32.1 侧边提问发送回复按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.ask-btw",
+    "source": "Ask /btw",
+    "target": "使用 /btw 提问",
+    "context": "Antigravity 2.32.1 侧边顺便一问引导标签",
+    "reviewed": true
+  },
+  {
+    "id": "v232.side-question.edit-title-aria",
+    "source": "Edit side question title: {0}",
+    "target": "编辑侧边提问标题：{0}",
+    "context": "Antigravity 2.32.1 侧边提问标签头双击重命名无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"side-question-tab-header-name\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.worktree.switch-branch",
+    "source": "Switch branch",
+    "target": "切换分支",
+    "context": "Antigravity 2.32.1 分支选择弹窗标题",
+    "selector": "div, span, button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.worktree.base-branch",
+    "source": "Base branch for new worktree",
+    "target": "新建工作树的基础分支",
+    "context": "Antigravity 2.32.1 新建工作树分支选择器提示",
+    "selector": "div, span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.worktree.worktree-branch",
+    "source": "Worktree branch",
+    "target": "工作树分支",
+    "context": "Antigravity 2.32.1 分支列表中的工作树分支徽标",
+    "selector": "span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.worktree.remote-branch",
+    "source": "Remote branch",
+    "target": "远程分支",
+    "context": "Antigravity 2.32.1 分支列表中的远程分支徽标",
+    "selector": "span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.worktree.select-count",
+    "source": "Select Worktree ({0})",
+    "target": "选择工作树（{0}）",
+    "context": "Antigravity 2.32.1 带数量的工作树选择器分组标题",
+    "selector": "[data-testid=\"project-selector-list\"] :is(.text-xs,.text-sm).text-muted-foreground.font-medium.select-none, span, div",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.worktree.unknown-worktree",
+    "source": "Unknown Worktree",
+    "target": "未知工作树",
+    "context": "Antigravity 2.32.1 未知工作树回退显示名称",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.worktree.unknown-env",
+    "source": "Unknown Environment",
+    "target": "未知环境",
+    "context": "Antigravity 2.32.1 未知环境回退显示名称",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.worktree.work-in",
+    "source": "Work in {0}",
+    "target": "在 {0} 中工作",
+    "context": "Antigravity 2.32.1 切换或打开指定工作空间/环境的按钮文案",
+    "selector": "button, span, div",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.agent.chip-prefix",
+    "source": "Agent:",
+    "target": "智能体：",
+    "context": "Antigravity 2.32.1 输入框所选智能体徽标屏幕阅读器前缀",
+    "kind": "text",
+    "selector": "[data-testid=\"selected-agent-chip\"] > span.truncate > span.sr-only",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"selected-agent-chip\"] > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agent.chip-tooltip",
+    "source": "Agent: {0}. Change it in the model menu.",
+    "target": "智能体：{0}。可在模型菜单中切换。",
+    "context": "Antigravity 2.32.1 所选智能体徽标悬浮说明",
+    "selector": "[role=\"tooltip\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.agent.main-agent",
+    "source": "Main Agent",
+    "target": "主智能体",
+    "context": "Antigravity 2.32.1 模型/智能体选择器中的默认主智能体名称",
+    "selector": "[data-testid=\"agent-selector-label\"], [data-testid=\"agent-selector-option\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agent.main-agent-title",
+    "source": "Main Agent",
+    "target": "主智能体",
+    "context": "Antigravity 2.32.1 模型/智能体选择器选项 title 提示",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": "[data-testid=\"agent-selector-option\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.sidebar.coordinators",
+    "source": "Coordinators",
+    "target": "协调者",
+    "context": "Antigravity 2.32.1 侧边栏协调者分区标题",
+    "selector": "span, h2, h3, button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.nav.environments",
+    "source": "Environments",
+    "target": "环境",
+    "context": "Antigravity 2.32.1 顶部环境分区切换标签",
+    "selector": "button, a, span[role=\"tab\"], [role=\"tab\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.running.and-more",
+    "source": "and {0} more",
+    "target": "以及另外 {0} 项",
+    "context": "Antigravity 2.32.1 运行中任务确认停止弹窗折叠数量说明",
+    "scope": "dialog",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.running.select-all-in",
+    "source": "Select all in {0}",
+    "target": "全选 {0} 中的运行项",
+    "context": "Antigravity 2.32.1 运行中任务列表按组全选无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "button, [role=\"checkbox\"], input",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.running.select-item",
+    "source": "Select",
+    "target": "选择",
+    "context": "Antigravity 2.32.1 运行中任务单项选择复选框前缀文案",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"running-row\"] [role=\"checkbox\"], [data-testid=\"running-row\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.running.pid",
+    "source": "pid {0}",
+    "target": "PID {0}",
+    "context": "Antigravity 2.32.1 运行中进程 PID 标识",
+    "selector": "[data-testid=\"running-row\"] span",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.voice.allow-mic",
+    "source": "Allow microphone access to start Voice",
+    "target": "请允许访问麦克风以启动语音功能",
+    "context": "Antigravity 2.32.1 语音启动缺少麦克风权限提示",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.voice.reauth-required",
+    "source": "Your sign-in needs an update. Sign in again to use Voice.",
+    "target": "您的登录状态需要更新，请重新登录后使用语音功能。",
+    "context": "Antigravity 2.32.1 语音功能需重新登录提示",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.voice.mic-blocked",
+    "source": "Microphone blocked",
+    "target": "麦克风权限已被阻止",
+    "context": "Antigravity 2.32.1 语音麦克风被阻止提示",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.remote-workspace-stopped",
+    "source": "The remote workspace is not running",
+    "target": "远程工作空间未在运行",
+    "context": "Antigravity 2.32.1 浏览器回环端口不可用面板远程工作空间停止标题",
+    "selector": "[data-testid=\"browser-loopback-unavailable-state\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.nothing-on-port",
+    "source": "Nothing is running on port {0}",
+    "target": "端口 {0} 上当前没有正在运行的服务",
+    "context": "Antigravity 2.32.1 浏览器回环端口无监听服务标题",
+    "selector": "[data-testid=\"browser-loopback-unavailable-state\"]",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.resume-remote-server",
+    "source": "Resume the conversation to start its workspace again, then start the server on port {0} and retry.",
+    "target": "请恢复对话以重新启动其工作空间，然后在端口 {0} 上启动服务器后重试。",
+    "context": "Antigravity 2.32.1 远程工作空间未运行恢复建议说明",
+    "selector": "[data-testid=\"browser-loopback-unavailable-state\"]",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.no-server-listening",
+    "source": "No server is listening on port {0} inside the remote workspace. Start it, or ask the agent to, then retry.",
+    "target": "远程工作空间内的端口 {0} 上没有服务器在监听。请自行启动或让智能体启动后重试。",
+    "context": "Antigravity 2.32.1 远程工作空间端口未监听建议说明",
+    "selector": "[data-testid=\"browser-loopback-unavailable-state\"]",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.embed-blocked-desc",
+    "source": "This page is taking longer than expected to load, or it may be blocking embedded views (via X-Frame-Options or CSP).",
+    "target": "此页面加载时间超出预期，或者可能禁止了嵌入视图（通过 X-Frame-Options 或 CSP）。",
+    "context": "Antigravity 2.32.1 不可嵌入网页回退状态说明第一句",
+    "selector": "[data-testid=\"browser-unembeddable-state\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.embed-open-tab",
+    "source": "We'll keep waiting, or you can open it directly in a new tab.",
+    "target": "我们会继续等待，您也可以直接在新标签页中打开。",
+    "context": "Antigravity 2.32.1 不可嵌入网页回退状态说明第二句",
+    "selector": "[data-testid=\"browser-unembeddable-state\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.cert-title",
+    "source": "Your connection is not private",
+    "target": "您的连接不是私密连接",
+    "context": "Antigravity 2.32.1 浏览器证书错误拦截页标题",
+    "selector": "[data-testid=\"browser-cert-interstitial\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.cert-attackers",
+    "source": "Attackers might be trying to steal your information from  (for example, passwords, messages, or credit cards).",
+    "target": "攻击者可能正试图从以下网站窃取您的信息（例如密码、消息或信用卡信息）：",
+    "context": "Antigravity 2.32.1 浏览器证书错误拦截页混合节点风险说明",
+    "selector": "[data-testid=\"browser-cert-interstitial\"] p.text-secondary-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.cert-hide-advanced",
+    "source": "Hide advanced",
+    "target": "隐藏高级信息",
+    "context": "Antigravity 2.32.1 浏览器证书错误拦截页收起高级详情按钮",
+    "selector": "[data-testid=\"browser-cert-interstitial\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.cert-advanced-explanation",
+    "source": "{0} normally uses encryption to protect your information. When the browser tried to connect to {1} this time, the website sent back unusual and incorrect credentials. {2}",
+    "target": "{0} 通常会使用加密技术保护您的信息。但本次浏览器尝试连接 {1} 时，该网站发回了异常且不正确的凭据。{2}",
+    "context": "Antigravity 2.32.1 浏览器证书错误拦截页高级面板解释文案",
+    "kind": "text",
+    "selector": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "template": true,
+    "capturePatterns": ["[^\\n]+", "[^\\n]+", "[\\s\\S]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.cert-advanced-explanation-bare",
+    "source": "{0} normally uses encryption to protect your information. When the browser tried to connect to {1} this time, the website sent back unusual and incorrect credentials.",
+    "target": "{0} 通常会使用加密技术保护您的信息。但本次浏览器尝试连接 {1} 时，该网站发回了异常且不正确的凭据。",
+    "context": "Antigravity 2.32.1 浏览器证书错误拦截页高级面板基础解释文案",
+    "kind": "text",
+    "selector": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "template": true,
+    "capturePatterns": ["[^\\n]+", "[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.cert-proceed",
+    "source": "Proceed to {0} (unsafe)",
+    "target": "继续前往 {0}（不安全）",
+    "context": "Antigravity 2.32.1 浏览器证书错误继续访问按钮",
+    "selector": "[data-testid=\"browser-cert-proceed-button\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.no-devices",
+    "source": "No compatible devices found.",
+    "target": "未找到兼容设备。",
+    "context": "Antigravity 2.32.1 网页设备选择器空列表提示",
+    "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.embed-wants-connect",
+    "source": "An embedded page at {0} wants to connect to {1}",
+    "target": "位于 {0} 的嵌入页面请求连接到 {1}",
+    "context": "Antigravity 2.32.1 嵌入网页请求连接设备权限标题",
+    "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+", "[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.site-wants-connect",
+    "source": "{0} wants to connect to {1}",
+    "target": "{0} 请求连接到 {1}",
+    "context": "Antigravity 2.32.1 网页请求连接设备权限标题",
+    "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+", "[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.this-embed-wants-connect",
+    "source": "An embedded page on this page wants to connect to {0}",
+    "target": "此页面中的嵌入页面请求连接到 {0}",
+    "context": "Antigravity 2.32.1 当前页面内嵌视图请求连接设备权限标题",
+    "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.this-wants-connect",
+    "source": "This page wants to connect to {0}",
+    "target": "此页面请求连接到 {0}",
+    "context": "Antigravity 2.32.1 当前页面请求连接设备权限标题",
+    "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.embed-at-says",
+    "source": "An embedded page at {0} says",
+    "target": "位于 {0} 的嵌入页面提示",
+    "context": "Antigravity 2.32.1 嵌入网页弹窗提示来源标题",
+    "selector": "[data-testid=\"webview-prompt-card\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.site-says",
+    "source": "{0} says",
+    "target": "{0} 提示",
+    "context": "Antigravity 2.32.1 网页弹窗提示来源标题",
+    "selector": "[data-testid=\"webview-prompt-card\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.embed-this-says",
+    "source": "An embedded page on this page says",
+    "target": "此页面中的嵌入页面提示",
+    "context": "Antigravity 2.32.1 当前页面嵌入视图弹窗提示来源标题",
+    "selector": "[data-testid=\"webview-prompt-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.this-says",
+    "source": "This page says",
+    "target": "此页面提示",
+    "context": "Antigravity 2.32.1 当前网页弹窗提示来源标题",
+    "selector": "[data-testid=\"webview-prompt-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.resume-one-draft",
+    "source": "Resume 1 comment draft",
+    "target": "恢复 1 条批注草稿",
+    "context": "Antigravity 2.32.1 浏览器地址栏恢复单条批注草稿提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.resume-draft",
+    "source": "Resume comment draft",
+    "target": "恢复批注草稿",
+    "context": "Antigravity 2.32.1 浏览器地址栏恢复批注草稿提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.one-draft",
+    "source": "1 Draft",
+    "target": "1 份草稿",
+    "context": "Antigravity 2.32.1 浏览器地址栏草稿胶囊文案",
+    "selector": "[data-testid=\"webview-url-bar-draft-capsule\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.discard-draft-aria",
+    "source": "Discard comment draft",
+    "target": "丢弃批注草稿",
+    "context": "Antigravity 2.32.1 浏览器地址栏丢弃草稿按钮无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.inspect-element",
+    "source": "Inspect element to comment",
+    "target": "选择页面元素以添加批注",
+    "context": "Antigravity 2.32.1 浏览器批注模式选择元素按钮提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.browser.exit-inspect",
+    "source": "Exit inspect element mode (Esc)",
+    "target": "退出元素选择模式 (Esc)",
+    "context": "Antigravity 2.32.1 浏览器退出元素选择模式按钮提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.downloads.blocked-format",
+    "source": "Blocked: file type not allowed",
+    "target": "已阻止：不允许的文件类型",
+    "context": "Antigravity 2.32.1 下载条目被文件类型策略拦截状态",
+    "selector": "[data-testid^=\"webview-download-\"] span, span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.layout",
+    "source": "Layout",
+    "target": "布局",
+    "context": "Antigravity 2.32.1 智能体实时监视窗格布局切换栏名称",
+    "selector": "[data-agy-agents-pane] [aria-label]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.stage",
+    "source": "Stage",
+    "target": "舞台模式",
+    "context": "Antigravity 2.32.1 智能体窗格舞台布局选项",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.desktop",
+    "source": "Desktop",
+    "target": "桌面模式",
+    "context": "Antigravity 2.32.1 智能体窗格桌面布局选项",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.grid",
+    "source": "Grid",
+    "target": "网格模式",
+    "context": "Antigravity 2.32.1 智能体窗格网格布局选项",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.pause",
+    "source": "Pause",
+    "target": "暂停",
+    "context": "Antigravity 2.32.1 智能体窗格暂停智能体按钮",
+    "selector": "[data-agy-agents-pane] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.resume",
+    "source": "Resume",
+    "target": "继续",
+    "context": "Antigravity 2.32.1 智能体窗格继续智能体按钮",
+    "selector": "[data-agy-agents-pane] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.pause-tooltip",
+    "source": "Pause this agent; it keeps its place and streams. Resume to continue.",
+    "target": "暂停此智能体；它将保持当前状态和流传输，点击“继续”即可恢复。",
+    "context": "Antigravity 2.32.1 智能体窗格暂停按钮悬浮提示",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": "[data-agy-agents-pane] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.resume-tooltip",
+    "source": "Resume this agent where it paused",
+    "target": "从暂停位置恢复此智能体",
+    "context": "Antigravity 2.32.1 智能体窗格继续按钮悬浮提示",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": "[data-agy-agents-pane] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.stop-tooltip",
+    "source": "Stop this agent",
+    "target": "停止此智能体",
+    "context": "Antigravity 2.32.1 智能体窗格停止按钮悬浮提示",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": "[data-agy-agents-pane] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.back-to-all",
+    "source": "Back to all agents",
+    "target": "返回全部智能体",
+    "context": "Antigravity 2.32.1 智能体窗格返回全部视图提示",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.back-to-all-aria",
+    "source": "Back to all agents",
+    "target": "返回全部智能体",
+    "context": "Antigravity 2.32.1 智能体窗格返回全部视图无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-agy-agents-pane] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.focus-tile",
+    "source": "Focus this tile",
+    "target": "聚焦此视图卡片",
+    "context": "Antigravity 2.32.1 智能体窗格放大聚焦卡片无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-agy-agents-pane] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.filter-agents-aria",
+    "source": "Filter agents",
+    "target": "筛选智能体",
+    "context": "Antigravity 2.32.1 智能体窗格筛选下拉框无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.all-agents",
+    "source": "All agents",
+    "target": "全部智能体",
+    "context": "Antigravity 2.32.1 智能体窗格全部智能体筛选选项",
+    "selector": "[data-agy-agents-pane] span, button, [role=\"option\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.stop-all-agents",
+    "source": "Stop all agents",
+    "target": "停止全部智能体",
+    "context": "Antigravity 2.32.1 智能体窗格停止全部按钮",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.none-working",
+    "source": "No agent is working right now.",
+    "target": "当前没有智能体正在工作。",
+    "context": "Antigravity 2.32.1 智能体窗格空闲空状态文案",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.waiting-windows",
+    "source": "Waiting for the agents’ windows…",
+    "target": "正在等待智能体窗口就绪…",
+    "context": "Antigravity 2.32.1 智能体窗格等待窗口文案",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.minimized",
+    "source": "Minimized",
+    "target": "已最小化",
+    "context": "Antigravity 2.32.1 智能体窗格卡片已最小化状态",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.hidden-by-policy",
+    "source": "Hidden by policy",
+    "target": "已由策略隐藏",
+    "context": "Antigravity 2.32.1 智能体预览卡片隐私策略屏蔽状态",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.starting-preview",
+    "source": "Starting preview…",
+    "target": "正在启动预览…",
+    "context": "Antigravity 2.32.1 智能体预览加载中文案",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.stream-ended",
+    "source": "Stream ended",
+    "target": "画面流已结束",
+    "context": "Antigravity 2.32.1 智能体预览画面流结束状态",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.waiting-video",
+    "source": "Waiting for video…",
+    "target": "正在等待视频画面…",
+    "context": "Antigravity 2.32.1 智能体预览等待视频流状态",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.password-field-screen",
+    "source": "A password or secure field is on screen.",
+    "target": "屏幕上包含密码或安全输入字段。",
+    "context": "Antigravity 2.32.1 智能体预览安全遮罩原因说明",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.app-not-allowed",
+    "source": "This app is not allowed in previews.",
+    "target": "此应用不允许在预览中显示。",
+    "context": "Antigravity 2.32.1 智能体预览应用受限说明",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.page-not-allowed",
+    "source": "This page is not allowed in previews.",
+    "target": "此页面不允许在预览中显示。",
+    "context": "Antigravity 2.32.1 智能体预览页面受限说明",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.title-privacy-rule",
+    "source": "The window title matches a privacy rule.",
+    "target": "窗口标题匹配隐私保护规则。",
+    "context": "Antigravity 2.32.1 智能体预览窗口标题触发隐私规则说明",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.agents-pane.hidden-preview-policy",
+    "source": "Hidden by the preview policy.",
+    "target": "已由预览策略隐藏。",
+    "context": "Antigravity 2.32.1 智能体预览策略默认隐藏说明",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.scope",
+    "source": "Scope",
+    "target": "作用范围",
+    "context": "Antigravity 2.32.1 触发器 CEL 作用域分区标签",
+    "selector": "[data-testid=\"trigger-cel-section\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.set-scope-filter",
+    "source": "Set at least one scope filter",
+    "target": "请至少设置一个范围筛选条件",
+    "context": "Antigravity 2.32.1 触发器 CEL 范围状态未设置提示",
+    "selector": "[data-testid=\"trigger-scope-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.match-condition",
+    "source": "Match Condition (CEL)",
+    "target": "匹配条件 (CEL)",
+    "context": "Antigravity 2.32.1 触发器 CEL 表达式标签",
+    "selector": "[data-testid=\"trigger-cel-section\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.needs-target",
+    "source": "Needs Target",
+    "target": "缺少目标条件",
+    "context": "Antigravity 2.32.1 触发器 CEL 缺少锚点目标状态徽标",
+    "selector": "[data-testid=\"trigger-cel-section\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.invalid-cel",
+    "source": "Invalid CEL",
+    "target": "CEL 语法无效",
+    "context": "Antigravity 2.32.1 触发器 CEL 校验错误状态徽标",
+    "selector": "[data-testid=\"trigger-cel-section\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.valid-cel",
+    "source": "Valid CEL",
+    "target": "CEL 语法有效",
+    "context": "Antigravity 2.32.1 触发器 CEL 校验通过状态徽标",
+    "selector": "[data-testid=\"trigger-cel-section\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.optional-filter-tooltip",
+    "source": "Optional boolean filter",
+    "target": "可选布尔过滤条件",
+    "context": "Antigravity 2.32.1 触发器 CEL 可选筛选提示",
+    "selector": "[data-testid=\"trigger-cel-section\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.expression-ref",
+    "source": "CEL Expression Reference",
+    "target": "CEL 表达式参考",
+    "context": "Antigravity 2.32.1 触发器 CEL 参考弹出层标题",
+    "selector": "[data-testid=\"trigger-cel-section\"] span, [role=\"tooltip\"] span, div > span.font-medium",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.ref-button",
+    "source": "CEL Reference",
+    "target": "CEL 参考",
+    "context": "Antigravity 2.32.1 触发器 CEL 参考切换按钮",
+    "selector": "[data-testid=\"trigger-cel-reference-toggle\"], [data-testid=\"trigger-cel-section\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.anchor-clause",
+    "source": "Include at least one positive  anchor clause on .",
+    "target": "请包含至少一个正向条件：",
+    "context": "Antigravity 2.32.1 CEL 参考中带行内代码的锚点说明",
+    "selector": "span.text-secondary-foreground.leading-snug",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.equality-eg",
+    "source": "Equality and list membership (e.g. )",
+    "target": "相等性与列表成员判断，例如：",
+    "context": "Antigravity 2.32.1 CEL 参考相等性示例混合文本",
+    "selector": ".grid > span.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.boolean-ops",
+    "source": "Boolean AND, OR, and negation",
+    "target": "布尔与、或、非逻辑运算",
+    "context": "Antigravity 2.32.1 CEL 参考布尔运算符说明",
+    "selector": "[data-testid=\"trigger-cel-section\"] .grid > span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.contains-eg",
+    "source": "Substring or list check (e.g. )",
+    "target": "子串或列表包含判断，例如：",
+    "context": "Antigravity 2.32.1 CEL 参考 contains 示例混合文本",
+    "selector": ".grid > span.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.tokens-aria",
+    "source": "Available CEL field tokens and helpers",
+    "target": "可用的 CEL 字段与辅助函数",
+    "context": "Antigravity 2.32.1 CEL 字段目录区域无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"trigger-cel-tokens\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.target-set",
+    "source": "✓ Target set",
+    "target": "✓ 已设置目标",
+    "context": "Antigravity 2.32.1 CEL 目录目标已就绪标记",
+    "selector": "[data-testid=\"trigger-cel-indexed-section\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.target-specify",
+    "source": "— specify at least one user, team, component, or resource (joined with )",
+    "target": "— 请至少指定一个用户、团队、组件或资源（使用以下运算符连接）：",
+    "context": "Antigravity 2.32.1 CEL 目录目标说明混合文本",
+    "selector": "[data-testid=\"trigger-cel-indexed-section\"] span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.indexed-helpers-aria",
+    "source": "Indexed CEL helper functions",
+    "target": "已建索引的 CEL 辅助函数",
+    "context": "Antigravity 2.32.1 CEL 已建索引辅助函数分组无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"trigger-cel-indexed-section\"] [role=\"group\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.optional",
+    "source": "Optional",
+    "target": "可选",
+    "context": "Antigravity 2.32.1 CEL 可选条件分组徽标",
+    "selector": "[data-testid=\"trigger-cel-optional-section\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.conditions",
+    "source": "Conditions",
+    "target": "附加条件",
+    "context": "Antigravity 2.32.1 CEL 可选附加条件分组标题",
+    "selector": "[data-testid=\"trigger-cel-optional-section\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.narrow-events",
+    "source": "— narrow matched events by status, priority, or event details",
+    "target": "— 按状态、优先级或事件详情进一步过滤",
+    "context": "Antigravity 2.32.1 CEL 附加条件说明",
+    "selector": "[data-testid=\"trigger-cel-optional-section\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.event-type",
+    "source": "Event type",
+    "target": "事件类型",
+    "context": "Antigravity 2.32.1 CEL 事件类型条件标签",
+    "selector": "[data-testid=\"trigger-cel-optional-section\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.values-aria",
+    "source": "{0} CEL values",
+    "target": "{0} CEL 可选值",
+    "context": "Antigravity 2.32.1 CEL 字段可选值列表无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"trigger-cel-tokens\"] [role=\"group\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.helpers",
+    "source": "Helpers",
+    "target": "辅助函数",
+    "context": "Antigravity 2.32.1 CEL 辅助函数列标签",
+    "selector": "[data-testid=\"trigger-cel-tokens\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.helpers-aria",
+    "source": "Available CEL helper functions",
+    "target": "可用的 CEL 辅助函数",
+    "context": "Antigravity 2.32.1 CEL 可选辅助函数分组无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"trigger-cel-optional-section\"] [role=\"group\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.fields",
+    "source": "Fields",
+    "target": "字段",
+    "context": "Antigravity 2.32.1 CEL 字段列标签",
+    "selector": "[data-testid=\"trigger-cel-tokens\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.cel.variables",
+    "source": "Variables",
+    "target": "变量",
+    "context": "Antigravity 2.32.1 CEL 变量分组标签",
+    "selector": "[data-testid=\"trigger-cel-tokens\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.create-kind",
+    "source": "Create {0}",
+    "target": "创建{0}",
+    "context": "Antigravity 2.32.1 新建自动化任务弹窗主标题与提交按钮",
+    "selector": "[data-testid=\"new-sidecar-modal\"]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.local-desc",
+    "source": "Uses your local files and tools. Schedules only.",
+    "target": "使用您的本地文件和工具。仅支持定时触发。",
+    "context": "Antigravity 2.32.1 新建自动化任务本地运行选项说明",
+    "selector": "[data-testid=\"new-sidecar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.remote-desc",
+    "source": "Runs even when your computer is off. Schedules and events.",
+    "target": "即使计算机关机也能运行。支持定时与事件触发。",
+    "context": "Antigravity 2.32.1 新建自动化任务云端运行选项说明",
+    "selector": "[data-testid=\"new-sidecar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.remote-sched-only",
+    "source": "Runs even when your computer is off. Schedules only.",
+    "target": "即使计算机关机也能运行。仅支持定时触发。",
+    "context": "Antigravity 2.32.1 新建自动化任务云端仅定时选项说明",
+    "selector": "[data-testid=\"new-sidecar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.refreshing-creds",
+    "source": "Refreshing credentials...",
+    "target": "正在刷新凭据...",
+    "context": "Antigravity 2.32.1 自动化任务列表刷新凭据中状态",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.always-on",
+    "source": "Always on",
+    "target": "始终运行",
+    "context": "Antigravity 2.32.1 自动化任务常驻运行标签",
+    "selector": "[data-testid^=\"automation-\"] span, [data-testid^=\"sidecar-\"] span, span.rounded",
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.runs-a-command",
+    "source": "Runs a command",
+    "target": "运行一条命令",
+    "context": "Antigravity 2.32.1 自动化运行命令概要标签",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.could-not-start",
+    "source": "Could not start.",
+    "target": "未能启动。",
+    "context": "Antigravity 2.32.1 自动化任务未能启动状态文案",
+    "selector": "span, p, div.text-error, div.text-destructive",
+    "reviewed": true
+  },
+  {
+    "id": "v232.automation.paused",
+    "source": "Paused.",
+    "target": "已暂停。",
+    "context": "Antigravity 2.32.1 自动化任务已暂停状态文案",
+    "selector": "span, p",
+    "reviewed": true
+  },
+  {
+    "id": "v232.image.generating",
+    "source": "Generating with {0} 🍌",
+    "target": "正在使用 {0} 生成 🍌",
+    "context": "Antigravity 2.32.1 图像生成步骤进行中标题",
+    "selector": ".flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.image.generating-title",
+    "source": "Generating with {0} 🍌",
+    "target": "正在使用 {0} 生成 🍌",
+    "context": "Antigravity 2.32.1 图像生成步骤进行中标题 title 提示",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": ".flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground > span.truncate[title]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.image.generated",
+    "source": "Generated with {0} 🍌",
+    "target": "已使用 {0} 生成 🍌",
+    "context": "Antigravity 2.32.1 图像生成步骤已完成标题",
+    "selector": ".flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.image.generated-title",
+    "source": "Generated with {0} 🍌",
+    "target": "已使用 {0} 生成 🍌",
+    "context": "Antigravity 2.32.1 图像生成步骤已完成标题 title 提示",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": ".flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground > span.truncate[title]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.image.generate",
+    "source": "Generate with {0} 🍌",
+    "target": "使用 {0} 生成 🍌",
+    "context": "Antigravity 2.32.1 图像生成步骤待开始/默认标题",
+    "selector": ".flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.image.generate-title",
+    "source": "Generate with {0} 🍌",
+    "target": "使用 {0} 生成 🍌",
+    "context": "Antigravity 2.32.1 图像生成步骤待开始/默认标题 title 提示",
+    "kind": "attribute",
+    "attribute": "title",
+    "selector": ".flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground > span.truncate[title]",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.fork.shared-workspace-desc",
+    "source": "Shares this repository, with a working copy of its own. Uncommitted changes stay behind.",
+    "target": "共享此仓库并创建独立的工作副本。未提交的更改保留在原处。",
+    "context": "Antigravity 2.32.1 派生对话共享工作空间模式说明",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v232.fork.snapshot-desc",
+    "source": "A copy of the workspace snapshot recorded at this step.",
+    "target": "使用此步骤记录的工作空间快照副本。",
+    "context": "Antigravity 2.32.1 派生对话工作空间快照模式说明",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v232.fork.full-copy-desc",
+    "source": "A full copy of this workspace, uncommitted changes included.",
+    "target": "此工作空间的完整副本，包含未提交的更改。",
+    "context": "Antigravity 2.32.1 派生对话完整工作空间副本模式说明",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v232.fork.rewind-only-desc",
+    "source": "Rewinds the conversation only. Files in this workspace stay as they are now.",
+    "target": "仅回退对话内容。此工作空间中的文件保持当前状态不变。",
+    "context": "Antigravity 2.32.1 派生对话仅回退对话选项说明",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v232.fork.keep-current-desc",
+    "source": "Keeps working in this workspace. Nothing is copied.",
+    "target": "继续在当前工作空间中操作，不复制任何文件。",
+    "context": "Antigravity 2.32.1 派生对话保持当前工作空间选项说明",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v232.fork.creating-worktree",
+    "source": "Creating worktree for the forked conversation...",
+    "target": "正在为派生对话创建工作树...",
+    "context": "Antigravity 2.32.1 派生对话创建工作树进度提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.fork.creating-workspace",
+    "source": "Creating workspace for the forked conversation...",
+    "target": "正在为派生对话创建工作空间...",
+    "context": "Antigravity 2.32.1 派生对话创建工作空间进度提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.fork.creating-conversation",
+    "source": "Creating the forked conversation...",
+    "target": "正在创建派生对话...",
+    "context": "Antigravity 2.32.1 派生对话创建进度提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.telemetry.off-all",
+    "source": "Telemetry is off for all conversations.",
+    "target": "所有对话均已关闭遥测。",
+    "context": "Antigravity 2.32.1 全局遥测已关闭提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.telemetry.off-this",
+    "source": "Telemetry is off for this conversation.",
+    "target": "当前对话已关闭遥测。",
+    "context": "Antigravity 2.32.1 单对话遥测已关闭提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.telemetry.off-in-settings",
+    "source": "Telemetry is turned off in settings",
+    "target": "设置中已关闭遥测",
+    "context": "Antigravity 2.32.1 对话遥测在设置中被禁用提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.telemetry.enable-click",
+    "source": "Telemetry will be enabled for this conversation; click to disable.",
+    "target": "此对话将启用遥测；点击可关闭。",
+    "context": "Antigravity 2.32.1 新对话待发送遥测开启开关提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.telemetry.disable-click",
+    "source": "Telemetry will be disabled for this conversation; click to enable.",
+    "target": "此对话将关闭遥测；点击可开启。",
+    "context": "Antigravity 2.32.1 新对话待发送遥测关闭开关提示",
+    "reviewed": true
+  },
+  {
+    "id": "v232.terminal.password-blocked-title",
+    "source": "Password Prompt Blocked",
+    "target": "已拦截密码提示",
+    "context": "Antigravity 2.32.1 网页终端公司密码拦截横幅标题",
+    "reviewed": true
+  },
+  {
+    "id": "v232.terminal.password-blocked-body",
+    "source": "Entering your corp password in the web terminal triggers a Chrome Password Alert (Watchword) forced password reset, so this prompt was automatically cancelled.",
+    "target": "在网页终端中输入公司密码会触发 Chrome Password Alert (Watchword) 强制重置密码，因此系统已自动取消本次提示。",
+    "context": "Antigravity 2.32.1 网页终端公司密码拦截横幅说明",
+    "reviewed": true
+  },
+  {
+    "id": "v232.terminal.allow-non-corp",
+    "source": "Allow Next Non-Corp Prompt",
+    "target": "允许下次非公司密码提示",
+    "context": "Antigravity 2.32.1 网页终端允许下次非公司密码按钮",
+    "selector": "[data-testid=\"terminal-allow-non-corp-password\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.git.amend-staged",
+    "source": "Amend staged changes into the current commit",
+    "target": "将已暂存更改追加到当前提交",
+    "context": "Antigravity 2.32.1 Git 变更操作追加暂存更改菜单项",
+    "selector": "button, [role=\"menuitem\"], span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.git.stage-and-amend",
+    "source": "Stage and amend all changes into the current commit",
+    "target": "暂存所有更改并追加到当前提交",
+    "context": "Antigravity 2.32.1 Git 变更操作全部暂存并追加菜单项",
+    "selector": "button, [role=\"menuitem\"], span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.remote.open-another-device",
+    "source": "Open on another device",
+    "target": "在其他设备上打开",
+    "context": "Antigravity 2.32.1 远程对话二维码弹窗标题",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v232.remote.pick-up-conversation",
+    "source": "Pick up this remote conversation on your phone or in any browser. Scan the QR code or open the link below.",
+    "target": "在手机或任意浏览器中继续此远程对话。扫描二维码或打开下方链接。",
+    "context": "Antigravity 2.32.1 远程对话二维码弹窗引导文案",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v232.remote.conversation-link-qr",
+    "source": "Conversation link",
+    "target": "对话链接",
+    "context": "Antigravity 2.32.1 远程对话二维码无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[role=\"dialog\"] [aria-label]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.notifications.choose-notify",
+    "source": "Choose whether to be notified when the agent needs your attention or completes a task.",
+    "target": "选择是否在智能体需要您确认或完成任务时发送通知。",
+    "context": "Antigravity 2.32.1 首次请求通知权限提示正文",
+    "scope": "notifications",
+    "reviewed": true
+  },
+  {
+    "id": "v232.notifications.allow-gemini-notify",
+    "source": "Allow Gemini to notify you when the agent needs your attention or completes a task.",
+    "target": "允许 Gemini 在智能体需要您确认或完成任务时向您发送通知。",
+    "context": "Antigravity 2.32.1 首次请求 Gemini 通知权限提示正文",
+    "scope": "notifications",
+    "reviewed": true
+  },
+  {
+    "id": "v232.chat.coordinator-start-error",
+    "source": "Couldn't start the coordinator: {0}",
+    "target": "无法启动协调者：{0}",
+    "context": "Antigravity 2.32.1 待启动协调者失败提示",
+    "kind": "text",
+    "selector": "[data-testid=\"pending-coordinator-error\"] > span.min-w-0",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"pending-coordinator-error\"]",
+    "template": true,
+    "capturePatterns": ["[\\s\\S]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.chat.subagent-messaging-remote",
+    "source": "Messaging subagents isn't supported in remote conversations yet.",
+    "target": "远程对话暂不支持向子智能体发送消息。",
+    "context": "Antigravity 2.32.1 远程对话不支持向子智能体发消息禁用提示",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.chat.removing-queued",
+    "source": "Removing the message from the queue…",
+    "target": "正在从队列中移除消息…",
+    "context": "Antigravity 2.32.1 聊天队列中编辑/撤回排队消息的提示状态",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.artifacts.no-uri",
+    "source": "Error: No artifact URI provided in URL parameters.",
+    "target": "错误：URL 参数中未提供产物 URI。",
+    "context": "Antigravity 2.32.1 产物窗口缺少 URI 参数错误提示",
+    "selector": "div.text-error, span.text-error",
+    "reviewed": true
+  },
+  {
+    "id": "v232.artifacts.remote-unavailable",
+    "source": "Error: Artifacts from remote conversations are not available here.",
+    "target": "错误：此处无法访问远程对话的产物。",
+    "context": "Antigravity 2.32.1 远程对话产物不可用错误提示",
+    "selector": "div.text-error, span.text-error",
+    "reviewed": true
+  },
+  {
+    "id": "v232.pr.not-signed-in",
+    "source": "Not signed in",
+    "target": "未登录",
+    "context": "Antigravity 2.32.1 GitHub Pull Request 未登录状态标题",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.pr.github-not-signed-in",
+    "source": "GitHub: not signed in",
+    "target": "GitHub：未登录",
+    "context": "Antigravity 2.32.1 GitHub Pull Request 未登录无障碍状态标签",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[aria-label^=\"GitHub\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.pr.token-rejected",
+    "source": "Token rejected",
+    "target": "令牌被拒绝",
+    "context": "Antigravity 2.32.1 GitHub Pull Request 令牌无效状态标题",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.pr.repo-access-required",
+    "source": "Repository access required",
+    "target": "需要仓库访问权限",
+    "context": "Antigravity 2.32.1 GitHub Pull Request 缺少仓库权限状态标题",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.pr.auth-required",
+    "source": "Authentication required",
+    "target": "需要身份验证",
+    "context": "Antigravity 2.32.1 GitHub Pull Request 需身份验证状态标题",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.pr.rate-limited",
+    "source": "Rate limited",
+    "target": "已达速率限制",
+    "context": "Antigravity 2.32.1 GitHub Pull Request API 速率限制状态标题",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.pr.request-failed",
+    "source": "Request failed",
+    "target": "请求失败",
+    "context": "Antigravity 2.32.1 GitHub Pull Request 请求失败状态标题",
+    "selector": "span, div",
+    "reviewed": true
+  },
+  {
+    "id": "v232.pr.pull-requests",
+    "source": "Pull Requests",
+    "target": "拉取请求",
+    "context": "Antigravity 2.32.1 对话装饰选项与概览面板 Pull Requests 标题",
+    "selector": "span, div, label, button",
+    "reviewed": true
+  }
+]

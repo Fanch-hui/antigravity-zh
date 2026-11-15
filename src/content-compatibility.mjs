@@ -264,17 +264,27 @@ export function checkAdditionalContentCompatibility(source, queries, closing) {
     requireRule('location-content', local && cloud);
   }
 
-  if (source.includes('"plugin-connection-local"')) {
-    const calls = matching(null, '').filter(node => /\btestId\s*:\s*["']plugin-connection-(?:local|cloud)["']/.test(node.props));
-    const names = calls.map(node => source.slice(node.open + 1).match(/^\s*([\w$]+)/)?.[1]);
-    const declaration = names[0] && new RegExp(`function\\s+${escape(names[0])}\\s*\\(\\s*\\{[^}]*\\bsubtitle\\s*:\\s*([\\w$]+)[^}]*\\btestId\\s*:\\s*([\\w$]+)[^}]*\\}\\s*\\)`).exec(source);
-    const valid = calls.length >= 2 && names.every(name => name === names[0]) && declaration
-      && matching('div', 'flex flex-wrap items-center gap-3 p-3').some(owner =>
-        new RegExp(`["']data-testid["']\\s*:\\s*${escape(declaration[2])}(?=\\s*[,}])`).test(owner.props)
-        && matching('div', 'min-w-[10rem]').some(body => childOf(owner, body)
-          && matching('div', 'truncate text-muted-foreground').some(node => childOf(body, node)
-            && new RegExp(`\\btitle\\s*:\\s*${escape(declaration[1])}(?=\\s*[,}])`).test(node.props)
-            && new RegExp(`^,\\s*${escape(declaration[1])}\\s*$`).test(content(node)))));
+  if (source.includes('"plugin-connection-local"') || marker('plugin-connection-cloud').length) {
+    let valid = false;
+    if (source.includes('"plugin-connection-local"')) {
+      const calls = matching(null, '').filter(node => /\btestId\s*:\s*["']plugin-connection-(?:local|cloud)["']/.test(node.props));
+      const names = calls.map(node => source.slice(node.open + 1).match(/^\s*([\w$]+)/)?.[1]);
+      const declaration = names[0] && new RegExp(`function\\s+${escape(names[0])}\\s*\\(\\s*\\{[^}]*\\bsubtitle\\s*:\\s*([\\w$]+)[^}]*\\btestId\\s*:\\s*([\\w$]+)[^}]*\\}\\s*\\)`).exec(source);
+      valid = calls.length >= 2 && names.every(name => name === names[0]) && declaration
+        && matching('div', 'flex flex-wrap items-center gap-3 p-3').some(owner =>
+          new RegExp(`["']data-testid["']\\s*:\\s*${escape(declaration[2])}(?=\\s*[,}])`).test(owner.props)
+          && matching('div', 'min-w-[10rem]').some(body => childOf(owner, body)
+            && matching('div', 'truncate text-muted-foreground').some(node => childOf(body, node)
+              && new RegExp(`\\btitle\\s*:\\s*${escape(declaration[1])}(?=\\s*[,}])`).test(node.props)
+              && new RegExp(`^,\\s*${escape(declaration[1])}\\s*$`).test(content(node)))));
+    } else {
+      valid = marker('plugin-connection-cloud').some(owner =>
+        owner.classes.has('flex') && matching('div', 'min-w-[10rem]').some(body => childOf(owner, body)
+          && matching('div', 'truncate text-muted-foreground').some(node => {
+            const titleVar = childOf(body, node) && node.props.match(/\btitle\s*:\s*([\w$]+)(?=\s*[,}])/)?.[1];
+            return Boolean(titleVar && new RegExp(`^,\\s*${escape(titleVar)}\\s*$`).test(content(node)));
+          })));
+    }
     requireRule('plugin-connection-content', Boolean(valid));
   }
 

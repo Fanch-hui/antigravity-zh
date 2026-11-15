@@ -9,7 +9,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 7658129, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7658129,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.project-wizard.add-resource",
@@ -21,7 +26,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 4994410, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 4994410,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.project-wizard.add-folder",
@@ -33,7 +43,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 4994425, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 4994425,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.project-wizard.set-project-name",
@@ -41,7 +56,7 @@
     "target": "设置项目名称",
     "context": "项目创建流程的命名步骤标题",
     "scope": "generic",
-    "selector": "[role=\"dialog\"].agy-dialog:has(form input:is([placeholder=\"Enter project name...\"], [placeholder=\"输入项目名称...\"])) > div.flex.items-center.mb-4 > .text-md.font-medium.text-foreground",
+    "selector": "[role=\"dialog\"].agy-dialog:has(form input:is([placeholder=\"Enter project name...\"], [placeholder=\"输入项目名称...\"])) > div.flex.items-center.mb-4 > :is(.text-md,.text-lg).font-medium.text-foreground",
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true
@@ -52,10 +67,15 @@
     "target": "项目名称",
     "context": "项目创建流程的命名输入框标签，输入值保持原样",
     "scope": "generic",
-    "selector": "[role=\"dialog\"].agy-dialog form.w-full.flex.flex-col.gap-2 > div.flex.flex-col.w-full.text-left:has(> input:is([placeholder=\"Enter project name...\"], [placeholder=\"输入项目名称...\"])) > div.text-xs.text-secondary-foreground",
+    "selector": "[role=\"dialog\"].agy-dialog form.w-full.flex.flex-col.gap-2 > div.flex.flex-col.w-full.text-left:has(> input:is([placeholder=\"Enter project name...\"], [placeholder=\"输入项目名称...\"])) > div:is(.text-xs,.text-sm).text-secondary-foreground",
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 8349981, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 8349981,
+        "kind": "static:2.29.0"
+      }
+    ]
   }
 ]

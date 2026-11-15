@@ -211,7 +211,7 @@
     "target": "选择资源",
     "context": "Antigravity 2.28.2 环境、扩展、语音及授权固定控件；动态内容保持原样",
     "scope": "generic",
-    "selector": "[data-testid=\"project-folder-selection-step\"] > div.text-sm",
+    "selector": "[data-testid=\"project-folder-selection-step\"] > div:is(.text-sm, .text-secondary-foreground)",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [

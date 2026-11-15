@@ -9,7 +9,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 7679504, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7679504,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.project-remote",
@@ -21,7 +26,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 7680324, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7680324,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.project-search-main",
@@ -33,7 +43,12 @@
     "selectorMode": "self",
     "kind": "attribute",
     "reviewed": true,
-    "origins": [{ "start": 7672011, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7672011,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.workspace-search-main",
@@ -45,7 +60,12 @@
     "selectorMode": "self",
     "kind": "attribute",
     "reviewed": true,
-    "origins": [{ "start": 7671984, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7671984,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.project-search-machine",
@@ -112,7 +132,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 7762057, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7762057,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.project-settings",
@@ -124,7 +149,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 7762077, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7762077,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.workspace-settings",
@@ -136,7 +166,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 7762077, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7762077,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.voice-start",
@@ -147,7 +182,12 @@
     "selector": "[data-testid=\"voice-start-button\"], .compact-tooltip[role=\"tooltip\"]",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7856056, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7856056,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.voice-end",
@@ -158,7 +198,12 @@
     "selector": "[data-testid=\"voice-end-button\"], [data-testid=\"voice-call-end\"], [data-testid=\"voice-dock-end\"], .compact-tooltip[role=\"tooltip\"]",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7856095, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7856095,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.live-start",
@@ -169,7 +214,12 @@
     "selector": "[data-testid=\"voice-start-button\"], .compact-tooltip[role=\"tooltip\"]",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7856038, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7856038,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.live-end",
@@ -180,7 +230,12 @@
     "selector": "[data-testid=\"voice-end-button\"], [data-testid=\"voice-call-end\"], [data-testid=\"voice-dock-end\"], .compact-tooltip[role=\"tooltip\"]",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7856079, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7856079,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.mute-mic",
@@ -191,7 +246,12 @@
     "selector": "[data-testid=\"voice-mute-button\"], .compact-tooltip[role=\"tooltip\"]",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7860760, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7860760,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.unmute-mic",
@@ -202,7 +262,12 @@
     "selector": "[data-testid=\"voice-mute-button\"], .compact-tooltip[role=\"tooltip\"]",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7860746, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7860746,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.mute-mic-shortcut",
@@ -214,9 +279,16 @@
     "selectorMode": "self",
     "kind": "text",
     "template": true,
-    "capturePatterns": { "0": "[^()\\r\\n]{1,40}" },
+    "capturePatterns": {
+      "0": "[^()\\r\\n]{1,40}"
+    },
     "reviewed": true,
-    "origins": [{ "start": 7860760, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7860760,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.unmute-mic-shortcut",
@@ -228,9 +300,16 @@
     "selectorMode": "self",
     "kind": "text",
     "template": true,
-    "capturePatterns": { "0": "[^()\\r\\n]{1,40}" },
+    "capturePatterns": {
+      "0": "[^()\\r\\n]{1,40}"
+    },
     "reviewed": true,
-    "origins": [{ "start": 7860746, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7860746,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.task-not-found",
@@ -238,11 +317,16 @@
     "target": "未找到任务",
     "context": "后台任务输出面板的空状态",
     "scope": "generic",
-    "selector": ".browser-hole-ancestor div.flex.items-center.justify-center.text-sm.w-full.h-full.text-secondary-foreground, div.w-full.h-full.relative.min-h-0.min-w-0 > div.w-full.h-full.min-h-0.min-w-0 > div.flex.items-center.justify-center.text-sm.w-full.h-full.text-secondary-foreground",
+    "selector": ".browser-hole-ancestor div.flex.items-center.justify-center.w-full.h-full.text-secondary-foreground, div.w-full.h-full.relative.min-h-0.min-w-0 > div.w-full.h-full.min-h-0.min-w-0 > div.flex.items-center.justify-center.w-full.h-full.text-secondary-foreground",
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 7256395, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7256395,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.user-message-relative-time",
@@ -255,9 +339,16 @@
     "kind": "text",
     "contentBoundary": "[data-testid=\"user-input-step\"]",
     "template": true,
-    "capturePatterns": { "0": "\\d+(?:mo|[mhdwy])" },
+    "capturePatterns": {
+      "0": "\\d+(?:mo|[mhdwy])"
+    },
     "reviewed": true,
-    "origins": [{ "start": 2530632, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 2530632,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.user-message-just-now",
@@ -270,7 +361,12 @@
     "kind": "text",
     "contentBoundary": "[data-testid=\"user-input-step\"]",
     "reviewed": true,
-    "origins": [{ "start": 2530621, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 2530621,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.permission-conversation-hint",
@@ -281,7 +377,12 @@
     "selector": "[data-testid=\"permissions-override-info-icon\"], .compact-tooltip[role=\"tooltip\"] > span.max-w-\\[240px\\].block.whitespace-normal",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7761926, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7761926,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.permission-project-hint",
@@ -292,7 +393,12 @@
     "selector": "[data-testid=\"permissions-override-info-icon\"], .compact-tooltip[role=\"tooltip\"] > span.max-w-\\[240px\\].block.whitespace-normal",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7761970, "kind": "static-template:2.29.0" }]
+    "origins": [
+      {
+        "start": 7761970,
+        "kind": "static-template:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.permission-workspace-hint",
@@ -303,7 +409,12 @@
     "selector": "[data-testid=\"permissions-override-info-icon\"], .compact-tooltip[role=\"tooltip\"] > span.max-w-\\[240px\\].block.whitespace-normal",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7761970, "kind": "static-template:2.29.0" }]
+    "origins": [
+      {
+        "start": 7761970,
+        "kind": "static-template:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.mic-no-audio",
@@ -315,7 +426,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 7847681, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7847681,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.mic-device-no-audio",
@@ -327,9 +443,16 @@
     "selectorMode": "self",
     "kind": "text",
     "template": true,
-    "capturePatterns": { "0": "[^\\r\\n]{1,200}" },
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
     "reviewed": true,
-    "origins": [{ "start": 7847660, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7847660,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.mic-no-audio-switch",
@@ -342,7 +465,12 @@
     "kind": "attribute",
     "attribute": "aria-label",
     "reviewed": true,
-    "origins": [{ "start": 7847681, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7847681,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.mic-device-no-audio-switch",
@@ -355,9 +483,16 @@
     "kind": "attribute",
     "attribute": "aria-label",
     "template": true,
-    "capturePatterns": { "0": "[^\\r\\n]{1,200}" },
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
     "reviewed": true,
-    "origins": [{ "start": 7847660, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7847660,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.task-collapse-command",
@@ -368,7 +503,12 @@
     "selector": "[data-testid=\"background-task-command-expand-toggle\"], .compact-tooltip[role=\"tooltip\"]",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7250207, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7250207,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.task-expand-command",
@@ -379,7 +519,12 @@
     "selector": "[data-testid=\"background-task-command-expand-toggle\"], .compact-tooltip[role=\"tooltip\"]",
     "selectorMode": "self",
     "reviewed": true,
-    "origins": [{ "start": 7250226, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 7250226,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.feedback-description-hint",
@@ -391,7 +536,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 4665863, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 4665863,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.feedback-steps-hint",
@@ -403,7 +553,12 @@
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 4666003, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 4666003,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.voice-chat-started",
@@ -415,9 +570,16 @@
     "selectorMode": "self",
     "kind": "text",
     "template": true,
-    "capturePatterns": { "0": "[^\\r\\n]{1,80}" },
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,80}"
+    },
     "reviewed": true,
-    "origins": [{ "start": 5102294, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 5102294,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.voice-chat-summary",
@@ -429,9 +591,17 @@
     "selectorMode": "self",
     "kind": "text",
     "template": true,
-    "capturePatterns": { "0": "[^\\r\\n]{1,80}", "1": "(?:\\d+m \\d{2}s|\\d+s)" },
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,80}",
+      "1": "(?:\\d+m \\d{2}s|\\d+s)"
+    },
     "reviewed": true,
-    "origins": [{ "start": 5102343, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 5102343,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.voice-chat-stopped",
@@ -443,9 +613,16 @@
     "selectorMode": "self",
     "kind": "text",
     "template": true,
-    "capturePatterns": { "0": "(?:\\d+m \\d{2}s|\\d+s)" },
+    "capturePatterns": {
+      "0": "(?:\\d+m \\d{2}s|\\d+s)"
+    },
     "reviewed": true,
-    "origins": [{ "start": 5102390, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 5102390,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.voice-transcript",
@@ -453,11 +630,16 @@
     "target": "语音转录",
     "context": "语音聊天结束后的转录卡片标题",
     "scope": "generic",
-    "selector": "[data-testid=\"voice-transcript-card\"] > span.flex.min-w-0.flex-1.flex-col > span.truncate.text-sm.font-medium.text-foreground",
+    "selector": "[data-testid=\"voice-transcript-card\"] > span.flex.min-w-0.flex-1.flex-col > span.truncate.font-medium.text-foreground",
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 5102812, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 5102812,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.live-transcript",
@@ -465,11 +647,16 @@
     "target": "实时转录",
     "context": "实时聊天结束后的转录卡片标题",
     "scope": "generic",
-    "selector": "[data-testid=\"voice-transcript-card\"] > span.flex.min-w-0.flex-1.flex-col > span.truncate.text-sm.font-medium.text-foreground",
+    "selector": "[data-testid=\"voice-transcript-card\"] > span.flex.min-w-0.flex-1.flex-col > span.truncate.font-medium.text-foreground",
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,
-    "origins": [{ "start": 5102794, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 5102794,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.open-voice-transcript",
@@ -482,9 +669,16 @@
     "kind": "attribute",
     "attribute": "aria-label",
     "template": true,
-    "capturePatterns": { "0": "[^\\r\\n]{1,100}" },
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,100}"
+    },
     "reviewed": true,
-    "origins": [{ "start": 5103274, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 5103274,
+        "kind": "static:2.29.0"
+      }
+    ]
   },
   {
     "id": "v229.conversation.open-live-transcript",
@@ -497,8 +691,15 @@
     "kind": "attribute",
     "attribute": "aria-label",
     "template": true,
-    "capturePatterns": { "0": "[^\\r\\n]{1,100}" },
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,100}"
+    },
     "reviewed": true,
-    "origins": [{ "start": 5103274, "kind": "static:2.29.0" }]
+    "origins": [
+      {
+        "start": 5103274,
+        "kind": "static:2.29.0"
+      }
+    ]
   }
 ]

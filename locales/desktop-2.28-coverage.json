@@ -5,7 +5,7 @@
     "target": "Jetski 使用的语音。",
     "context": "语音设置的固定说明",
     "scope": "settings",
-    "selector": "div.flex-1.flex.flex-col[class~=\"gap-0.5\"] > span.text-xs.text-muted-foreground.whitespace-pre-wrap",
+    "selector": "div.flex-1.flex.flex-col[class~=\"gap-0.5\"] > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-pre-wrap",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -22,7 +22,7 @@
     "target": "语音模式使用的输入设备。",
     "context": "语音设置的固定说明",
     "scope": "settings",
-    "selector": "div.flex-1.flex.flex-col[class~=\"gap-0.5\"] > span.text-xs.text-muted-foreground.whitespace-pre-wrap",
+    "selector": "div.flex-1.flex.flex-col[class~=\"gap-0.5\"] > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-pre-wrap",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -39,7 +39,7 @@
     "target": "Jetski 语音的音量。",
     "context": "语音设置的固定说明",
     "scope": "settings",
-    "selector": "div.flex-1.flex.flex-col[class~=\"gap-0.5\"] > span.text-xs.text-muted-foreground.whitespace-pre-wrap",
+    "selector": "div.flex-1.flex.flex-col[class~=\"gap-0.5\"] > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-pre-wrap",
     "selectorMode": "self",
     "reviewed": true,
     "origins": [
@@ -118,7 +118,7 @@
         "kind": "property:title"
       }
     ],
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"error\"] .text-sm.font-medium.leading-normal > span",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"error\"] .font-medium.leading-normal > span",
     "selectorMode": "self"
   },
   {
@@ -135,7 +135,7 @@
         "kind": "property:title"
       }
     ],
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"cog-pseudo-project-create-error\"] .text-sm.font-medium.leading-normal > span",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"cog-pseudo-project-create-error\"] .font-medium.leading-normal > span",
     "selectorMode": "self"
   },
   {
@@ -152,7 +152,7 @@
         "kind": "property:title"
       }
     ],
-    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-cloud-project-error\"] .text-sm.font-medium.leading-normal > span",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-cloud-project-error\"] .font-medium.leading-normal > span",
     "selectorMode": "self"
   },
   {

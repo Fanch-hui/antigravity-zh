@@ -362,6 +362,11 @@
     "selector": "p.text-sm.text-muted-foreground.leading-normal",
     "template": true,
     "capturePatterns": ["[^,\\n]+", "[^\\n]+"],
+    "captureMappings": {
+      "0": {
+        "your plan": "您的方案"
+      }
+    },
     "reviewed": true
   },
   {
@@ -2481,6 +2486,469 @@
     "target": "拉取请求",
     "context": "Antigravity 2.32.1 对话装饰选项与概览面板 Pull Requests 标题",
     "selector": "span, div, label, button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.newtab.side-questions-section",
+    "source": "Side Questions",
+    "target": "附加问题",
+    "context": "Antigravity 2.32.1 概览与新标签页分区及自定义分区菜单项",
+    "selector": "[role=\"menuitemcheckbox\"], [data-testid=\"overview-panel\"] span.agy-hover-label, [data-testid=\"side-panel-new-tab-view\"] span.agy-hover-label, [data-testid=\"new-tab-group-Side Questions\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.newtab.side-question-card",
+    "source": "Side Question",
+    "target": "附加问题",
+    "context": "Antigravity 2.32.1 新标签页快捷卡片与搜索动作项",
+    "selector": "[data-testid=\"new-tab-card-side-question\"], [data-testid=\"new-tab-card-side-question\"] span, [data-testid=\"new-tab-result-action__side-question\"], [data-testid=\"new-tab-result-action__side-question\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.newtab.side-question-disabled-hint",
+    "source": "Send a message in the main conversation first to start a side question",
+    "target": "请先在主对话中发送一条消息，然后再发起附加问题",
+    "context": "Antigravity 2.32.1 新标签页附加问题禁用提示与校验提示",
+    "selector": "[role=\"tooltip\"], [role=\"alert\"], [role=\"status\"], [data-testid=\"toast-notification\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.newtab.extensions",
+    "source": "Extensions",
+    "target": "扩展",
+    "context": "Antigravity 2.32.1 新标签页扩展入口、菜单与分组标题",
+    "selector": "[data-testid=\"new-tab-card-extensions\"], [data-testid=\"new-tab-card-extensions\"] span, [data-testid=\"plugins-section-header\"], [data-testid=\"new-tab-group-Extensions\"], [role=\"menu\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.newtab.group-open-tabs",
+    "source": "Open Tabs",
+    "target": "打开的标签页",
+    "context": "Antigravity 2.32.1 新标签页搜索分组标题",
+    "selector": "[data-testid=\"new-tab-group-Open Tabs\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.newtab.group-web",
+    "source": "Web",
+    "target": "网页",
+    "context": "Antigravity 2.32.1 新标签页搜索网页分组标题",
+    "selector": "[data-testid=\"new-tab-group-Web\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.sidebar.time-now",
+    "source": "now",
+    "target": "刚刚",
+    "context": "Antigravity 2.32.1 对话列表相对时间显示",
+    "selector": "span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v232.sidebar.time-minutes",
+    "source": "{0}m",
+    "target": "{0} 分钟",
+    "context": "Antigravity 2.32.1 对话列表相对分钟数显示",
+    "selector": "span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.sidebar.time-hours",
+    "source": "{0}h",
+    "target": "{0} 小时",
+    "context": "Antigravity 2.32.1 对话列表相对小时数显示",
+    "selector": "span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.sidebar.time-days",
+    "source": "{0}d",
+    "target": "{0} 天",
+    "context": "Antigravity 2.32.1 对话列表相对天数显示",
+    "selector": "span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.sidebar.time-weeks",
+    "source": "{0}w",
+    "target": "{0} 周",
+    "context": "Antigravity 2.32.1 对话列表相对周数显示",
+    "selector": "span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.sidebar.time-months",
+    "source": "{0}mo",
+    "target": "{0} 个月",
+    "context": "Antigravity 2.32.1 对话列表相对月数显示",
+    "selector": "span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.sidebar.time-years",
+    "source": "{0}y",
+    "target": "{0} 年",
+    "context": "Antigravity 2.32.1 对话列表相对年数显示",
+    "selector": "span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.logo-caption",
+    "source": "On {0}",
+    "target": "在 {0} 上",
+    "context": "Antigravity 2.32.1 登录与引导页顶部宿主副标题",
+    "selector": "[data-testid=\"onboarding-logo-caption\"] span, [data-testid=\"onboarding-logo-caption\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.auth-code-rejected",
+    "source": "Authorization code was rejected. Paste a fresh code and try again.",
+    "target": "授权码已被拒绝。请粘贴新的授权码后重试。",
+    "context": "Antigravity 2.32.1 登录前授权码错误提示",
+    "selector": "[data-testid=\"onboarding-brand-shell\"], .entrance-auth-panel, [role=\"alert\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.auth-code-unavailable",
+    "source": "Authorization code sign-in is unavailable in this version.",
+    "target": "此版本暂不支持通过授权码登录。",
+    "context": "Antigravity 2.32.1 登录前授权码登录不可用提示",
+    "selector": "[data-testid=\"onboarding-brand-shell\"], .entrance-auth-panel, [role=\"alert\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.setup-unexpected-issue",
+    "source": "There was an unexpected issue setting up your account.",
+    "target": "设置您的账号时出现意外问题。",
+    "context": "Antigravity 2.32.1 登录配置失败标题",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] div.font-medium.mb-1",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.further-action-required",
+    "source": "Further action is required to use {0}",
+    "target": "需要进一步操作才能使用 {0}",
+    "context": "Antigravity 2.32.1 登录验证提示标题",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] div.font-medium.mb-2",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.account-ineligible",
+    "source": "Sorry, this account is ineligible to use {0}",
+    "target": "抱歉，此账号不符合使用 {0} 的条件",
+    "context": "Antigravity 2.32.1 账号资格受限标题",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] div.font-medium.mb-2, [data-testid=\"onboarding-brand-shell\"] div.font-medium.mb-1",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.verify-account-faq-prefix",
+    "source": "Please verify your account, then sign in again to continue. Learn more by visiting our",
+    "target": "请先验证您的账号，然后重新登录以继续。如需了解更多信息，请访问我们的",
+    "context": "Antigravity 2.32.1 账号验证说明及 FAQ 链接前缀",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p.mb-4.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.learn-more-faq-prefix",
+    "source": "Learn more by visiting our",
+    "target": "如需了解更多信息，请访问我们的",
+    "context": "Antigravity 2.32.1 账号受限说明的 FAQ 链接固定前缀",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p.mb-4.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.reason-learn-more-faq-prefix",
+    "source": "{0}. Learn more by visiting our",
+    "target": "{0}。如需了解更多信息，请访问我们的",
+    "context": "Antigravity 2.32.1 带服务端原因的账号受限 FAQ 链接前缀；原因原文保留",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p.mb-4.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.faq-link",
+    "source": "FAQ",
+    "target": "常见问题",
+    "context": "Antigravity 2.32.1 登录与验证说明页面 FAQ 链接",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] a",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.verify-button",
+    "source": "Verify",
+    "target": "验证",
+    "context": "Antigravity 2.32.1 账号验证页操作按钮",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] a, [data-testid=\"onboarding-brand-shell\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.sign-in-again",
+    "source": "Sign in again",
+    "target": "重新登录",
+    "context": "Antigravity 2.32.1 引导壳层中的重新登录按钮",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.gcp-unsupported-project",
+    "source": "This Google Cloud project is not supported. Input a different project, or sign in with another account.",
+    "target": "不支持此 Google Cloud 项目。请输入其他项目，或使用其他账号登录。",
+    "context": "Antigravity 2.32.1 Google Cloud 项目不支持错误提示",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] [role=\"alert\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.license-location",
+    "source": "Location: {0}",
+    "target": "位置：{0}",
+    "context": "Antigravity 2.32.1 许可证列表区域位置标签；区域名称保留，Global 译为全球",
+    "contentBoundary": "[role=\"radiogroup\"][aria-label=\"Available licenses\"]",
+    "selector": "[role=\"radiogroup\"][aria-label=\"Available licenses\"] span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "captureMappings": {
+      "0": {
+        "Global": "全球"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.license-available-project",
+    "source": "Available for {0} project",
+    "target": "可用于 {0} 项目",
+    "context": "Antigravity 2.32.1 单许可证项目归属说明；项目名原值保留",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] span.text-sm.text-muted-foreground, [role=\"radiogroup\"] span.text-sm.text-muted-foreground, .max-w-2xl span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.license-inspect-failed",
+    "source": "Failed to inspect license for this project",
+    "target": "无法检查此项目的许可证",
+    "context": "Antigravity 2.32.1 检查 Google Cloud 项目许可证失败提示",
+    "selector": "[data-testid=\"onboarding-brand-shell\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.persona-other",
+    "source": "Other",
+    "target": "其他",
+    "context": "Antigravity 2.32.1 引导页自定义角色选项",
+    "selector": "[data-testid=\"persona-option-custom\"] span, [data-testid=\"persona-option-custom\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.theme-light",
+    "source": "Light",
+    "target": "浅色",
+    "context": "Antigravity 2.32.1 引导页主题选择选项",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] button, [data-testid=\"onboarding-brand-shell\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.theme-dark",
+    "source": "Dark",
+    "target": "深色",
+    "context": "Antigravity 2.32.1 引导页主题选择选项",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] button, [data-testid=\"onboarding-brand-shell\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.plugins-intro-with-editor",
+    "source": "Plugins are packaged collections of skills and MCPs to help the Agent in {0} work with Google developer products. You can always change your choices in Settings.",
+    "target": "插件是技能与 MCP 的打包合集，可帮助 {0} 中的智能体配合 Google 开发者产品协同工作。您随时可以在设置中更改选择。",
+    "context": "Antigravity 2.32.1 引导页插件选择说明（含编辑器名）",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.plugins-intro",
+    "source": "Plugins are packaged collections of skills and MCPs to help the Agent work with Google developer products. You can always change your choices in Settings.",
+    "target": "插件是技能与 MCP 的打包合集，可帮助智能体配合 Google 开发者产品协同工作。您随时可以在设置中更改选择。",
+    "context": "Antigravity 2.32.1 引导页插件选择说明",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.safeguards-body",
+    "source": "Automated safeguards help to protect your conversations from insecure or unsafe content. That being said, users should be aware of potential agentic risks, including data exfiltration.",
+    "target": "自动化安全防护机制有助于保护您的对话免受不安全或存在风险的内容影响。尽管如此，用户仍应留意智能体操作可能带来的潜在风险，包括数据外泄等。",
+    "context": "Antigravity 2.32.1 引导摘要页安全防护说明",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.gcp-telemetry-body",
+    "source": "{0} does not collect any of your prompts, content, or model responses but does collect general usage patterns such as feature adoption and active user counts (“product analytics”). Telemetry data will be handled in accordance with the Google Privacy Policy.",
+    "target": "{0} 不会收集您的任何提示、内容或模型回复，但会收集常规使用模式，例如功能采用情况和活跃用户数（“产品分析”）。遥测数据将依据 Google 隐私权政策进行处理。",
+    "context": "Antigravity 2.32.1 Google Cloud 用户遥测与数据使用说明",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p, [role=\"dialog\"] p",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.gcp-privacy-notice-link",
+    "source": "Privacy Notice",
+    "target": "隐私声明",
+    "context": "Antigravity 2.32.1 条款页 Google Cloud 隐私声明链接",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] li a, [role=\"dialog\"] li a",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.help-improve-title",
+    "source": "Help us improve {0}.",
+    "target": "帮助我们改进 {0}。",
+    "context": "Antigravity 2.32.1 引导摘要页数据改进开关标题",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] span.font-medium.text-secondary-foreground, [role=\"dialog\"] span.font-medium.text-secondary-foreground",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.interactions-consent-prefix",
+    "source": "Allow Google to collect and use your Interactions data, subject to the",
+    "target": "允许 Google 根据",
+    "context": "Antigravity 2.32.1 引导摘要页交互数据同意说明前缀",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] span.text-sm.leading-normal.text-muted-foreground, [role=\"dialog\"] span.text-sm.leading-normal.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.interactions-google-terms-link",
+    "source": "Google {0} Terms of Service",
+    "target": "Google {0} 服务条款",
+    "context": "Antigravity 2.32.1 引导摘要页服务条款链接",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] span.text-sm.leading-normal.text-muted-foreground a, [role=\"dialog\"] span.text-sm.leading-normal.text-muted-foreground a",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.interactions-consent-and",
+    "source": "and",
+    "target": "和",
+    "context": "Antigravity 2.32.1 引导摘要页条款链接连接词",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] span.text-sm.leading-normal.text-muted-foreground, [role=\"dialog\"] span.text-sm.leading-normal.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.interactions-consent-suffix",
+    "source": ". You can control this from your settings at any point.",
+    "target": "收集并使用您的交互数据。您随时可以在设置中更改此项设置。",
+    "context": "Antigravity 2.32.1 引导摘要页交互数据同意说明后缀",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] span.text-sm.leading-normal.text-muted-foreground, [role=\"dialog\"] span.text-sm.leading-normal.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.onboarding.newsletter-consent",
+    "source": "Sign up for newsletters, tips and tricks, and other notifications about {0}.",
+    "target": "订阅有关 {0} 的新闻资讯、实用技巧及其他通知。",
+    "context": "Antigravity 2.32.1 引导摘要页邮件订阅说明",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] span.text-sm.leading-normal.text-muted-foreground, [role=\"dialog\"] span.text-sm.leading-normal.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.account.open-panel",
+    "source": "Open {0} panel",
+    "target": "打开 {0} 面板",
+    "context": "Antigravity 2.32.1 账号设置页未登录时打开主面板按钮",
+    "selector": ".max-w-2xl button",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.account.sign-in-from-panel",
+    "source": "Sign in from the {0} panel.",
+    "target": "请从 {0} 面板登录。",
+    "context": "Antigravity 2.32.1 账号设置页未登录说明",
+    "selector": ".max-w-2xl [id^=\"dropdown-description-\"], .max-w-2xl div, .max-w-2xl p",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v232.account.agree-terms-prefix",
+    "source": "By using this app, you agree to its",
+    "target": "使用此应用，即表示您同意其",
+    "context": "Antigravity 2.32.1 账号设置页底部服务条款前缀",
+    "selector": ".max-w-2xl div.text-sm.text-muted-foreground.mt-auto.pt-4",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.banner.auth-error-login",
+    "source": "There was an error with your authentication. To log in, click",
+    "target": "身份验证出错。要登录，请点击",
+    "context": "Antigravity 2.32.1 聊天区域未登录身份验证错误横幅前缀",
+    "selector": "[data-testid=\"feature-banner\"] > div.min-w-0.flex-1.text-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v232.banner.agent-login",
+    "source": "To use the agent, please login",
+    "target": "要使用智能体，请登录",
+    "context": "Antigravity 2.32.1 聊天区域未登录提示横幅前缀",
+    "selector": "[data-testid=\"feature-banner\"] > div.min-w-0.flex-1.text-foreground",
+    "selectorMode": "self",
     "reviewed": true
   }
 ]

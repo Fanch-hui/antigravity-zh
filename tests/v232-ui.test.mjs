@@ -224,3 +224,208 @@ test('2.32 navigator, agent chip, voice, browser interstitial, agents pane and C
   assert.equal(genSpan.getAttribute('title'), '正在使用 Gemini 生成 🍌');
   dom.window.close();
 });
+
+test('2.32 overview, new-tab, sidebar timestamps and pre-login onboarding translate with real multi-text nodes', async () => {
+  const dom = mount(`
+    <div role="menu">
+      <div role="menuitemcheckbox">Subagents</div>
+      <div role="menuitemcheckbox">Side Questions</div>
+      <div role="menuitemcheckbox">Extensions</div>
+    </div>
+    <div data-testid="overview-panel">
+      <div><span class="agy-hover-label text-sm opacity-50 font-medium select-none">Overview</span></div>
+      <button type="button"><span class="agy-hover-label text-sm opacity-50 font-medium select-none">Side Questions</span></button>
+      <div class="p-1"><div class="text-muted-foreground text-sm px-2">No subagents</div></div>
+      <div data-testid="overview-panel-row-item"><span class="truncate">Side Questions notes.md</span></div>
+    </div>
+    <div data-testid="side-panel-new-tab-view">
+      <div><span class="agy-hover-label text-sm opacity-50 font-medium select-none">Side Questions</span></div>
+      <div class="p-1"><div class="text-muted-foreground text-sm px-2">No artifacts generated</div></div>
+      <div class="p-1"><div class="text-muted-foreground text-sm px-2">No uploads</div></div>
+      <button type="button" data-testid="new-tab-card-side-question"><span>Side Question</span></button>
+      <button type="button" data-testid="new-tab-card-extensions"><span class="flex-1 truncate">Extensions</span></button>
+      <div data-testid="plugins-section-header">Extensions</div>
+      <div data-testid="plugins-submenu-empty">No extensions available</div>
+      <div data-testid="new-tab-group-Actions">Actions</div>
+      <div data-testid="new-tab-group-Open Tabs">Open Tabs</div>
+      <div data-testid="new-tab-group-Files">Files</div>
+      <div data-testid="new-tab-group-Extensions">Extensions</div>
+      <div data-testid="new-tab-group-Side Questions">Side Questions</div>
+      <div data-testid="new-tab-group-Web">Web</div>
+      <button type="button" data-testid="new-tab-result-action__side-question"><span>Side Question</span></button>
+      <div data-testid="new-tab-result-file__1"><span>Side Question.md</span></div>
+      <div class="flex-grow"><div class="text-muted-foreground px-3">No results</div></div>
+    </div>
+    <div role="tooltip">Send a message in the main conversation first to start a side question</div>
+    <div data-testid="conversation-row-sidebar">
+      <span class="truncate" data-testid="sidebar-conv-title">now</span>
+      <span data-screenshot-volatile="true" class="text-sm text-foreground opacity-60 min-w-4 shrink-0 text-right tabular-nums">now</span>
+    </div>
+    <div data-testid="conversation-row-history">
+      <span class="truncate" data-testid="history-conv-title">fix 4d bug</span>
+      <span data-screenshot-volatile="true" class="text-sm text-foreground opacity-60 min-w-4 shrink-0 text-right tabular-nums">12h</span>
+      <span data-screenshot-volatile="true" class="text-sm text-foreground opacity-60 min-w-4 shrink-0 text-right tabular-nums">4d</span>
+      <span data-screenshot-volatile="true" class="text-sm text-foreground opacity-60 min-w-4 shrink-0 text-right tabular-nums">3mo</span>
+      <span data-screenshot-volatile="true" class="text-sm text-foreground opacity-60 min-w-4 shrink-0 text-right tabular-nums">1y</span>
+    </div>
+  `);
+  const doc = dom.window.document;
+
+  const add = (parent, ...children) => {
+    for (const child of children) {
+      parent.appendChild(typeof child === 'string' ? doc.createTextNode(child) : child);
+    }
+    return parent;
+  };
+  const el = (tag, attrs = {}, ...children) => {
+    const node = doc.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      node.setAttribute(k, v);
+    }
+    return add(node, ...children);
+  };
+
+  const shell = el('div', { 'data-testid': 'onboarding-brand-shell' });
+  shell.append(
+    el('div', { 'data-testid': 'onboarding-logo-caption' }, el('span', {}, 'On ', 'Antigravity')),
+    el('div', { role: 'alert' }, 'Authorization code was rejected. Paste a fresh code and try again.'),
+    el('div', { role: 'alert' }, 'Authorization code sign-in is unavailable in this version.'),
+    el('div', { class: 'text-xl font-medium mb-1' }, 'There was an unexpected issue setting up your account.'),
+    el('button', { type: 'button' }, 'Continue with different account'),
+    el('button', { type: 'button' }, 'Having trouble signing in?'),
+    el('div', { class: 'text-xl font-medium mb-2' }, 'Further action is required to use ', 'Antigravity'),
+    el('div', { class: 'text-xl font-medium mb-1', 'data-testid': 'ineligible-heading' }, 'Sorry, this account is ineligible to use ', 'Antigravity'),
+    el('p', { class: 'mb-4 text-muted-foreground', 'data-testid': 'verify-faq' }, 'Please verify your account, then sign in again to continue. Learn more by visiting our', ' ', el('a', { href: 'https://antigravity.google/docs/faq' }, 'FAQ'), '.'),
+    el('p', { class: 'mb-4 text-muted-foreground', 'data-testid': 'reason-faq' }, 'Org policy blocked', '. ', 'Learn more by visiting our', ' ', el('a', { href: 'https://antigravity.google/docs/faq' }, 'FAQ'), '.'),
+    el('a', { href: '#verify', 'data-testid': 'verify-btn' }, 'Verify'),
+    el('button', { type: 'button', 'data-testid': 'signin-again-btn' }, 'Sign in again'),
+    el('button', { type: 'button', 'data-testid': 'appeal-btn' }, 'Submit Appeal'),
+    el('div', { role: 'alert', class: 'mt-2 text-error', 'data-testid': 'gcp-alert' }, 'This Google Cloud project is not supported. Input a different project, or sign in with another account.', ' ', el('a', { href: '#learn' }, 'Learn more')),
+    el('div', { role: 'radiogroup', 'aria-label': 'Available licenses' },
+      el('span', { class: 'text-base', 'data-testid': 'license-tier' }, 'Gemini Code Assist - proj-123'),
+      el('span', { class: 'text-sm text-muted-foreground mt-0.5 leading-normal', 'data-testid': 'license-loc' }, 'Location: ', 'Global'),
+      el('span', { class: 'text-sm text-muted-foreground mt-0.5 leading-normal', 'data-testid': 'license-loc-region' }, 'Location: ', 'us-central1')
+    ),
+    el('div', {},
+      el('span', { class: 'text-sm text-muted-foreground mt-0.5 leading-normal', 'data-testid': 'license-proj' }, 'Available for ', 'my-gcp-project', ' project')
+    ),
+    el('div', { 'data-testid': 'license-err' }, 'Failed to inspect license for this project'),
+    el('button', { type: 'button', 'data-testid': 'persona-option-custom' }, el('span', {}, 'Other')),
+    el('div', { 'data-testid': 'persona-description' }, 'Backend APIs and Light scripts'),
+    el('div', { class: 'font-medium mb-8 text-xl' }, 'Select Antigravity Theme'),
+    el('button', { type: 'button', 'data-testid': 'theme-light' }, 'Light'),
+    el('button', { type: 'button', 'data-testid': 'theme-dark' }, 'Dark'),
+    el('button', { type: 'button', 'data-testid': 'theme-system' }, 'System'),
+    el('span', { 'data-testid': 'theme-import' }, 'Use theme to be imported with settings'),
+    el('p', { class: 'mb-8 px-4 text-muted-foreground max-w-[468px] text-center', 'data-testid': 'plugins-intro-editor' }, 'Plugins are packaged collections of skills and MCPs to help the Agent', ' ', 'in VS Code ', 'work with Google developer products. You can always change your choices in Settings.'),
+    el('p', { class: 'mb-8 px-4 text-muted-foreground max-w-[468px] text-center', 'data-testid': 'plugins-intro-plain' }, 'Plugins are packaged collections of skills and MCPs to help the Agent', ' ', '', 'work with Google developer products. You can always change your choices in Settings.'),
+    el('p', { 'data-testid': 'safeguards-body' }, 'Automated safeguards help to protect your conversations from insecure or unsafe content. That being said, users should be aware of potential agentic risks, including data exfiltration.'),
+    el('p', { 'data-testid': 'gcp-telemetry' }, 'Antigravity', ' does not collect any of your prompts, content, or model responses but does collect general usage patterns such as feature adoption and active user counts (“product analytics”). Telemetry data will be handled in accordance with the Google Privacy Policy.'),
+    el('ul', {}, el('li', {}, el('a', { href: '#privacy', 'data-testid': 'gcp-privacy-link' }, 'Privacy Notice', ' '), '(excluding product analytics data)')),
+    el('p', { class: 'text-sm text-muted-foreground leading-normal', 'data-testid': 'summary-telemetry' }, 'For ', 'your plan', ', ', 'Antigravity', ' does not collect any of your prompts, content, or model responses but will still collect general usage patterns (e.g., feature adoption, active user counts).'),
+    el('span', { class: 'text-sm leading-normal text-muted-foreground', 'data-testid': 'ruc-interactions' },
+      el('span', { class: 'font-medium text-secondary-foreground' }, 'Help us improve ', 'Antigravity', '.'),
+      ' ',
+      'Allow Google to collect and use your Interactions data, subject to the',
+      ' ',
+      el('a', { href: 'https://antigravity.google/terms' }, 'Google ', 'Antigravity', ' Terms of Service'),
+      ' ',
+      'and',
+      ' ',
+      el('a', { href: 'https://policies.google.com/privacy' }, 'Google Privacy Policy'),
+      '. You can control this from your settings at any point.'
+    ),
+    el('span', { class: 'text-sm leading-normal text-muted-foreground', 'data-testid': 'ruc-newsletter' },
+      el('span', { class: 'font-medium text-secondary-foreground' }, 'Stay up to date.'),
+      ' ',
+      'Sign up for newsletters, tips and tricks, and other notifications about ',
+      'Antigravity',
+      '.'
+    )
+  );
+
+  const accountSettings = el('div', { class: 'max-w-2xl mx-auto flex-col gap-4' },
+    el('div', { id: 'dropdown-description-account' }, 'Sign in from the Antigravity panel.'),
+    el('button', { type: 'button', 'data-testid': 'open-panel-btn' }, 'Open ', 'Antigravity', ' panel'),
+    el('div', { class: 'text-sm text-muted-foreground mt-auto pt-4', 'data-testid': 'account-terms' }, 'By using this app, you agree to its', ' ', el('a', { href: '#tos' }, 'Terms of Service'))
+  );
+
+  const authErrBanner = el('div', { 'data-testid': 'feature-banner' },
+    el('div', { class: 'min-w-0 flex-1 text-foreground', 'data-testid': 'banner-auth-err' }, 'There was an error with your authentication. To log in, click', ' ', el('button', { type: 'button' }, 'here'))
+  );
+  const loginBanner = el('div', { 'data-testid': 'feature-banner' },
+    el('div', { class: 'min-w-0 flex-1 text-foreground', 'data-testid': 'banner-login' }, 'To use the agent, please login', ' ', el('button', { type: 'button' }, 'here'))
+  );
+
+  doc.body.append(shell, accountSettings, authErrBanner, loginBanner);
+  await new Promise((resolve) => setTimeout(resolve, 40));
+
+  const menuChecks = [...doc.querySelectorAll('[role="menuitemcheckbox"]')].map((n) => n.textContent);
+  assert.deepEqual(menuChecks, ['子智能体', '附加问题', '扩展']);
+  assert.equal(doc.querySelector('[data-testid="overview-panel"] span.agy-hover-label').textContent, '概览');
+  assert.equal(doc.querySelector('[data-testid="overview-panel"] button span.agy-hover-label').textContent, '附加问题');
+  assert.equal(doc.querySelector('[data-testid="overview-panel"] .text-muted-foreground').textContent, '没有子智能体');
+  assert.equal(doc.querySelector('[data-testid="overview-panel-row-item"] span').textContent, 'Side Questions notes.md');
+
+  assert.equal(doc.querySelector('[data-testid="side-panel-new-tab-view"] span.agy-hover-label').textContent, '附加问题');
+  assert.deepEqual([...doc.querySelectorAll('[data-testid="side-panel-new-tab-view"] .p-1 .text-muted-foreground')].map((n) => n.textContent), ['尚未生成产物', '暂无上传文件']);
+  assert.equal(doc.querySelector('[data-testid="new-tab-card-side-question"] span').textContent, '附加问题');
+  assert.equal(doc.querySelector('[data-testid="new-tab-card-extensions"] span').textContent, '扩展');
+  assert.equal(doc.querySelector('[data-testid="plugins-section-header"]').textContent, '扩展');
+  assert.equal(doc.querySelector('[data-testid="plugins-submenu-empty"]').textContent, '暂无可用扩展');
+  assert.equal(doc.querySelector('[data-testid="new-tab-group-Open Tabs"]').textContent, '打开的标签页');
+  assert.equal(doc.querySelector('[data-testid="new-tab-group-Side Questions"]').textContent, '附加问题');
+  assert.equal(doc.querySelector('[data-testid="new-tab-group-Web"]').textContent, '网页');
+  assert.equal(doc.querySelector('[data-testid="new-tab-result-action__side-question"] span').textContent, '附加问题');
+  assert.equal(doc.querySelector('[data-testid="new-tab-result-file__1"] span').textContent, 'Side Question.md');
+  assert.equal(doc.querySelector('[data-testid="side-panel-new-tab-view"] .flex-grow .text-muted-foreground').textContent, '无结果');
+  assert.equal(doc.querySelector('[role="tooltip"]').textContent, '请先在主对话中发送一条消息，然后再发起附加问题');
+
+  assert.equal(doc.querySelector('[data-testid="sidebar-conv-title"]').textContent, 'now');
+  assert.equal(doc.querySelector('[data-testid="history-conv-title"]').textContent, 'fix 4d bug');
+  assert.deepEqual([...doc.querySelectorAll('span[data-screenshot-volatile]')].map((n) => n.textContent), ['刚刚', '12 小时', '4 天', '3 个月', '1 年']);
+
+  assert.equal(doc.querySelector('[data-testid="onboarding-logo-caption"]').textContent, '在 Antigravity 上');
+  assert.deepEqual([...shell.querySelectorAll('[role="alert"]')].map((n) => n.textContent), [
+    '授权码已被拒绝。请粘贴新的授权码后重试。',
+    '此版本暂不支持通过授权码登录。',
+    '不支持此 Google Cloud 项目。请输入其他项目，或使用其他账号登录。 了解更多'
+  ]);
+  assert.equal(shell.querySelector('.text-xl.font-medium.mb-1').textContent, '设置您的账号时出现意外问题。');
+  assert.equal(shell.querySelector('.text-xl.font-medium.mb-2').textContent, '需要进一步操作才能使用 Antigravity');
+  assert.equal(shell.querySelector('[data-testid="ineligible-heading"]').textContent, '抱歉，此账号不符合使用 Antigravity 的条件');
+  assert.equal(shell.querySelector('[data-testid="verify-faq"]').textContent, '请先验证您的账号，然后重新登录以继续。如需了解更多信息，请访问我们的 常见问题.');
+  assert.equal(shell.querySelector('[data-testid="verify-faq"] a').textContent, '常见问题');
+  assert.equal(shell.querySelector('[data-testid="reason-faq"]').textContent, 'Org policy blocked。如需了解更多信息，请访问我们的 常见问题.');
+  assert.equal(shell.querySelector('[data-testid="verify-btn"]').textContent, '验证');
+  assert.equal(shell.querySelector('[data-testid="signin-again-btn"]').textContent, '重新登录');
+  assert.equal(shell.querySelector('[data-testid="appeal-btn"]').textContent, '提交申诉');
+  assert.equal(shell.querySelector('[data-testid="license-tier"]').textContent, 'Gemini Code Assist - proj-123');
+  assert.equal(shell.querySelector('[data-testid="license-loc"]').textContent, '位置：全球');
+  assert.equal(shell.querySelector('[data-testid="license-loc-region"]').textContent, '位置：us-central1');
+  assert.equal(shell.querySelector('[data-testid="license-proj"]').textContent, '可用于 my-gcp-project 项目');
+  assert.equal(shell.querySelector('[data-testid="license-err"]').textContent, '无法检查此项目的许可证');
+  assert.equal(shell.querySelector('[data-testid="persona-option-custom"] span').textContent, '其他');
+  assert.equal(shell.querySelector('[data-testid="persona-description"]').textContent, 'Backend APIs and Light scripts');
+  assert.equal(shell.querySelector('[data-testid="theme-light"]').textContent, '浅色');
+  assert.equal(shell.querySelector('[data-testid="theme-dark"]').textContent, '深色');
+  assert.equal(shell.querySelector('[data-testid="theme-system"]').textContent, '系统');
+  assert.equal(shell.querySelector('[data-testid="theme-import"]').textContent, '使用随设置一起导入的主题');
+  assert.equal(shell.querySelector('[data-testid="plugins-intro-editor"]').textContent, '插件是技能与 MCP 的打包合集，可帮助 VS Code 中的智能体配合 Google 开发者产品协同工作。您随时可以在设置中更改选择。');
+  assert.equal(shell.querySelector('[data-testid="plugins-intro-plain"]').textContent, '插件是技能与 MCP 的打包合集，可帮助智能体配合 Google 开发者产品协同工作。您随时可以在设置中更改选择。');
+  assert.equal(shell.querySelector('[data-testid="safeguards-body"]').textContent, '自动化安全防护机制有助于保护您的对话免受不安全或存在风险的内容影响。尽管如此，用户仍应留意智能体操作可能带来的潜在风险，包括数据外泄等。');
+  assert.equal(shell.querySelector('[data-testid="gcp-telemetry"]').textContent, 'Antigravity 不会收集您的任何提示、内容或模型回复，但会收集常规使用模式，例如功能采用情况和活跃用户数（“产品分析”）。遥测数据将依据 Google 隐私权政策进行处理。');
+  assert.equal(shell.querySelector('[data-testid="gcp-privacy-link"]').textContent, '隐私声明 ');
+  assert.equal(shell.querySelector('[data-testid="summary-telemetry"]').textContent, '对于 您的方案，Antigravity 不会收集您的任何提示、内容或模型回复，但仍会收集常规使用模式（例如功能采用情况、活跃用户数）。');
+  assert.deepEqual([...shell.querySelectorAll('[data-testid="ruc-interactions"] a')].map((n) => n.textContent), ['Google Antigravity 服务条款', 'Google 隐私权政策']);
+  assert.equal(shell.querySelector('[data-testid="ruc-interactions"]').textContent, '帮助我们改进 Antigravity。 允许 Google 根据 Google Antigravity 服务条款 和 Google 隐私权政策收集并使用您的交互数据。您随时可以在设置中更改此项设置。');
+  assert.equal(shell.querySelector('[data-testid="ruc-newsletter"]').textContent, '及时获取更新。 订阅有关 Antigravity 的新闻资讯、实用技巧及其他通知。');
+
+  assert.equal(accountSettings.querySelector('#dropdown-description-account').textContent, '请从 Antigravity 面板登录。');
+  assert.equal(accountSettings.querySelector('[data-testid="open-panel-btn"]').textContent, '打开 Antigravity 面板');
+  assert.equal(accountSettings.querySelector('[data-testid="account-terms"]').textContent, '使用此应用，即表示您同意其 服务条款');
+  assert.equal(accountSettings.querySelector('[data-testid="account-terms"] a').textContent, '服务条款');
+  assert.equal(doc.querySelector('[data-testid="banner-auth-err"]').textContent, '身份验证出错。要登录，请点击 这里');
+  assert.equal(doc.querySelector('[data-testid="banner-login"]').textContent, '要使用智能体，请登录 这里');
+  dom.window.close();
+});

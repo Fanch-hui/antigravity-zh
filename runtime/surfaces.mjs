@@ -113,7 +113,9 @@ const protectedSelectors = [
   '[data-testid="trigger-scope-status"].font-mono',
   '[data-testid^="trigger-cel-token-"]',
   '[data-testid^="trigger-cel-snippet-"]',
-  '[data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"])'
+  '[data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"])',
+  '[role="radiogroup"][aria-label="Available licenses"]',
+  '[data-testid="persona-description"]'
 ].join(',');
 const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"])';
 const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"]';
@@ -123,7 +125,7 @@ const scopes = {
   permission: '[data-testid^="permissions-"], [data-testid="declared-permissions-modal"], [data-testid="autonomous-mode-row"], [data-testid="unauthenticated-standalone-overlay"], .border-l-orange-500 p.font-medium, .border-l-orange-500 button[aria-label], .border-l-orange-500 .justify-start button',
   'permission-request': '[data-testid="interaction-takeover-card"] > div > .outline-none.flex.flex-col.gap-2.no-focus-ring.no-focus-agent-input:has([data-testid="ask-question-header-text"] > .flex.flex-col.w-full.min-w-0.pb-1)',
   changes: '[data-testid="file-diff-accordion-toggle"], [data-testid^="diff-view-mode-"], [data-testid="review-changes-loading"]',
-  dialog: `[role="dialog"], [role="alertdialog"], .entrance-auth-panel, ${settingsSelector}`,
+  dialog: `[role="dialog"], [role="alertdialog"], .entrance-auth-panel, [data-testid="onboarding-brand-shell"], ${settingsSelector}`,
   notification: '[role="status"], [role="alert"], [data-testid="toast-notification"]',
   'work-feedback': [
     '.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate',
@@ -174,7 +176,14 @@ const staticSurface = [
   '[data-testid="side-question-tool-status"]',
   '[data-testid="side-question-waiting-status"]',
   '[data-testid="file-tree-filter-error"]',
-  '[data-testid="file-tree-filter-empty"]'
+  '[data-testid="file-tree-filter-empty"]',
+  '[data-testid="overview-panel"] span.agy-hover-label.text-sm.opacity-50.font-medium.select-none',
+  '[data-testid="overview-panel"] .p-1 > .text-muted-foreground.text-sm.px-2',
+  '[data-testid="side-panel-new-tab-view"] span.agy-hover-label.text-sm.opacity-50.font-medium.select-none',
+  '[data-testid="side-panel-new-tab-view"] .p-1 > .text-muted-foreground.text-sm.px-2',
+  '[data-testid="side-panel-new-tab-view"] .flex-grow > .text-muted-foreground.px-3',
+  '[data-testid^="new-tab-group-"]',
+  'span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums'
 ].join(',');
 const controls = 'button, label, select, option, [role="button"], [role="tab"], [role="checkbox"], [role="switch"], [role="menuitem"], [role="option"]';
 const commandMenu = {
@@ -216,6 +225,7 @@ const contentBoundaries = [
   { owner: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', selector: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"] > [data-testid="automation-schedule-value"]', kind: 'text', equivalentTo: '[data-testid="automation-schedule-value"] span.leading-5.text-foreground, button[data-testid="automation-schedule-value"]' },
   { owner: '[data-testid="conversation-navigator-card"] > span.line-clamp-2', selector: '[data-testid="conversation-navigator-card"] > span.line-clamp-2 > span.text-muted-foreground', kind: 'text' },
   { owner: '[data-testid="selected-agent-chip"] > span.truncate', selector: '[data-testid="selected-agent-chip"] > span.truncate > span.sr-only', kind: 'text' },
+  { owner: '[role="radiogroup"][aria-label="Available licenses"]', selector: '[role="radiogroup"][aria-label="Available licenses"] span.text-muted-foreground', kind: 'text' },
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

@@ -67,7 +67,7 @@ try {
     await validateApp(options.app, options);
     const settings = { ...options, appPath: options.app };
     const result = windows ? await enableWindowsHelper(settings) : await enableAutostart(settings);
-    console.log(options.dryRun ? '检查通过，可以启用自动汉化。' : '自动汉化已启用。Antigravity 2.33 起请通过“Antigravity 中文”入口启动，助手会自动接入。');
+    console.log(options.dryRun ? '检查通过，可以启用自动汉化。' : '自动汉化已启用。Antigravity 2.33 起请将“Antigravity 中文”入口放入程序坞替代原图标，助手会自动接入。');
     console.log(`助手：${result.installation}`);
     if (windows) console.log('本次登录期间助手会保持运行；重新登录后再次开启。');
     else console.log(`登录启动文件：${result.plist}`);

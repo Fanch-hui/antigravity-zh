@@ -127,3 +127,33 @@ test('startup timings include validation before injection on the same launch tim
   ]);
   assert.ok(timings[3].elapsedMs >= timings[2].elapsedMs + 7);
 });
+
+test('cold-start relaunch restarts only fresh 2.33+ launches once and leaves older builds alone', async () => {
+  const { createColdStartRelauncher, needsDebugRelaunch, parseElapsed } = await import('../src/cold-start.mjs');
+  assert.deepEqual(['2.32.1', '2.33.0', '2.40.2', '3.0.0', 'x'].map(needsDebugRelaunch), [false, true, true, true, false]);
+  assert.deepEqual(['00:05', '01:02:03', '2-00:00:01', 'bad'].map(parseElapsed), [5000, 3723000, 172801000, null]);
+
+  let main = { pid: 200, ageMs: 2000, debugging: false };
+  let version = '2.33.0', clock = 0;
+  const events = [];
+  const check = createColdStartRelauncher('/Applications/Antigravity.app', {
+    inspect: async () => main, validate: async () => { events.push('validate'); return { version }; },
+    quit: async (_, pid) => events.push(`quit:${pid}`), open: async () => events.push('open'),
+    now: () => clock,
+  });
+  assert.equal(await check(), 'relaunched');
+  assert.equal(await check(), null);
+  assert.deepEqual(events, ['validate', 'quit:200', 'open']);
+
+  main = { pid: 201, ageMs: 1000, debugging: true };
+  assert.equal(await check(), null);
+  main = { pid: 202, ageMs: 1000, debugging: false };
+  await assert.rejects(check(), /未开放汉化通道/);
+  clock = 120000;
+  main = { pid: 203, ageMs: 60000, debugging: false };
+  await assert.rejects(check(), /未开放汉化通道/);
+  version = '2.32.1';
+  main = { pid: 204, ageMs: 1000, debugging: false };
+  assert.equal(await check(), null);
+  assert.deepEqual(events.slice(3), ['validate']);
+});

@@ -1,0 +1,1530 @@
+[
+  {
+    "id": "v233.command.side-question-selection",
+    "source": "Side Question Selection",
+    "target": "就选中内容提出附加问题",
+    "context": "Antigravity 2.33.0 应用命令标签",
+    "reviewed": true
+  },
+  {
+    "id": "v233.command.interrupt-agent",
+    "source": "Interrupt Agent",
+    "target": "中断智能体",
+    "context": "Antigravity 2.33.0 应用命令标签，沿用“智能体”术语",
+    "reviewed": true
+  },
+  {
+    "id": "v233.side-question.composer-unavailable",
+    "source": "The main conversation's input isn't available right now.",
+    "target": "主会话的输入框当前不可用。",
+    "context": "Antigravity 2.33.0 附加问题插入主会话失败的通知标题",
+    "kind": "text",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"side-question-composer-unavailable\"] .font-medium.leading-normal",
+    "reviewed": true
+  },
+  {
+    "id": "v233.side-question.unavailable",
+    "source": "This side question isn't available in this conversation.",
+    "target": "此附加问题在当前会话中不可用。",
+    "context": "Antigravity 2.33.0 附加问题无法在当前会话打开的通知标题",
+    "kind": "text",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"side-question-unavailable\"] .font-medium.leading-normal",
+    "reviewed": true
+  },
+  {
+    "id": "v233.side-question.insert-aria",
+    "source": "Insert into main conversation",
+    "target": "插入主会话",
+    "context": "Antigravity 2.33.0 附加问题回复操作栏中插入按钮的无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"side-question-insert-to-main\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.side-question.insert-tooltip",
+    "source": "Insert into main conversation",
+    "target": "插入主会话",
+    "context": "Antigravity 2.33.0 附加问题回复操作栏中插入按钮的提示",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.side-question.insert-archived-tooltip",
+    "source": "Unarchive the main conversation to insert",
+    "target": "请先取消归档主会话，再执行插入",
+    "context": "Antigravity 2.33.0 主会话已归档时插入按钮的禁用提示",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.aria",
+    "source": "Plan, {0} of {1} steps done",
+    "target": "计划：{1} 个步骤中已完成 {0} 个",
+    "context": "Antigravity 2.33.0 会话中计划步骤列表的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan\"] > ol",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.status.not-started",
+    "source": "Not started",
+    "target": "未开始",
+    "context": "Antigravity 2.33.0 计划步骤的屏幕阅读器状态；步骤标题属于 AI 内容，保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-item\"] > span.sr-only",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.status.in-progress",
+    "source": "In progress",
+    "target": "进行中",
+    "context": "Antigravity 2.33.0 计划步骤的屏幕阅读器状态；步骤标题属于 AI 内容，保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-item\"] > span.sr-only",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.status.done",
+    "source": "Done",
+    "target": "已完成",
+    "context": "Antigravity 2.33.0 计划步骤的屏幕阅读器状态；步骤标题属于 AI 内容，保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-item\"] > span.sr-only",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.status.skipped",
+    "source": "Skipped",
+    "target": "已跳过",
+    "context": "Antigravity 2.33.0 计划步骤的屏幕阅读器状态；步骤标题属于 AI 内容，保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-item\"] > span.sr-only",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.status.failed",
+    "source": "Failed",
+    "target": "失败",
+    "context": "Antigravity 2.33.0 计划步骤的屏幕阅读器状态；步骤标题属于 AI 内容，保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-item\"] > span.sr-only",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip.steps",
+    "source": "{0}/{1} steps",
+    "target": "{0}/{1} 步",
+    "context": "Antigravity 2.33.0 计划折叠按钮的进度摘要，数字保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-chip\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.steps.hide",
+    "source": "{0}/{1} steps. Hide plan",
+    "target": "{0}/{1} 步。隐藏计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.steps.show",
+    "source": "{0}/{1} steps. Show plan",
+    "target": "{0}/{1} 步。显示计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip.steps-failed",
+    "source": "{0}/{1} steps · {2} failed",
+    "target": "{0}/{1} 步 · {2} 项失败",
+    "context": "Antigravity 2.33.0 计划折叠按钮的进度摘要，数字保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-chip\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.steps-failed.hide",
+    "source": "{0}/{1} steps · {2} failed. Hide plan",
+    "target": "{0}/{1} 步 · {2} 项失败。隐藏计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.steps-failed.show",
+    "source": "{0}/{1} steps · {2} failed. Show plan",
+    "target": "{0}/{1} 步 · {2} 项失败。显示计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip.steps-skipped",
+    "source": "{0}/{1} steps · {2} skipped",
+    "target": "{0}/{1} 步 · {2} 项已跳过",
+    "context": "Antigravity 2.33.0 计划折叠按钮的进度摘要，数字保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-chip\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.steps-skipped.hide",
+    "source": "{0}/{1} steps · {2} skipped. Hide plan",
+    "target": "{0}/{1} 步 · {2} 项已跳过。隐藏计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.steps-skipped.show",
+    "source": "{0}/{1} steps · {2} skipped. Show plan",
+    "target": "{0}/{1} 步 · {2} 项已跳过。显示计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip.steps-failed-skipped",
+    "source": "{0}/{1} steps · {2} failed · {3} skipped",
+    "target": "{0}/{1} 步 · {2} 项失败 · {3} 项已跳过",
+    "context": "Antigravity 2.33.0 计划折叠按钮的进度摘要，数字保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-chip\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.steps-failed-skipped.hide",
+    "source": "{0}/{1} steps · {2} failed · {3} skipped. Hide plan",
+    "target": "{0}/{1} 步 · {2} 项失败 · {3} 项已跳过。隐藏计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.steps-failed-skipped.show",
+    "source": "{0}/{1} steps · {2} failed · {3} skipped. Show plan",
+    "target": "{0}/{1} 步 · {2} 项失败 · {3} 项已跳过。显示计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+",
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip.failed",
+    "source": "{0} failed",
+    "target": "{0} 项失败",
+    "context": "Antigravity 2.33.0 计划折叠按钮的进度摘要，数字保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-chip\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.failed.hide",
+    "source": "{0} failed. Hide plan",
+    "target": "{0} 项失败。隐藏计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.failed.show",
+    "source": "{0} failed. Show plan",
+    "target": "{0} 项失败。显示计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip.failed-skipped",
+    "source": "{0} failed · {1} skipped",
+    "target": "{0} 项失败 · {1} 项已跳过",
+    "context": "Antigravity 2.33.0 计划折叠按钮的进度摘要，数字保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-chip\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.failed-skipped.hide",
+    "source": "{0} failed · {1} skipped. Hide plan",
+    "target": "{0} 项失败 · {1} 项已跳过。隐藏计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.failed-skipped.show",
+    "source": "{0} failed · {1} skipped. Show plan",
+    "target": "{0} 项失败 · {1} 项已跳过。显示计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip.skipped",
+    "source": "{0} skipped",
+    "target": "{0} 项已跳过",
+    "context": "Antigravity 2.33.0 计划折叠按钮的进度摘要，数字保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"step-plan-chip\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.skipped.hide",
+    "source": "{0} skipped. Hide plan",
+    "target": "{0} 项已跳过。隐藏计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.plan.chip-aria.skipped.show",
+    "source": "{0} skipped. Show plan",
+    "target": "{0} 项已跳过。显示计划",
+    "context": "Antigravity 2.33.0 计划折叠按钮的无障碍名称，数字保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"step-plan-chip\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.response-actions",
+    "source": "Response actions",
+    "target": "回复操作",
+    "context": "Antigravity 2.33.0 每轮回复下方操作区的无障碍分组名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "fieldset[aria-label=\"Response actions\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.title-install",
+    "source": "Review {0} before installing",
+    "target": "安装前审阅{0}",
+    "context": "Antigravity 2.33.0 来源审查标准较宽松的插件或技能的安装前确认标题",
+    "kind": "text",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"plugin-source-caution-modal\"]) h2",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "plugin|skill"
+    ],
+    "captureMappings": [
+      {
+        "plugin": "插件",
+        "skill": "技能"
+      }
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.title-bundle",
+    "source": "Review bundle before adding",
+    "target": "添加前审阅组合包",
+    "context": "Antigravity 2.33.0 包含来源审查标准较宽松插件的组合包添加前确认标题",
+    "kind": "text",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"plugin-source-caution-modal\"]) h2",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.source-one",
+    "source": "This {0}'s source is in {1}, which can have looser review standards than standard Google code. Review its contents before installing.",
+    "target": "此{0}的来源位于 {1}，该位置的审查标准可能比标准 Google 代码更宽松。安装前请先审阅其内容。",
+    "context": "Antigravity 2.33.0 安装前审阅说明；目录名保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > .text-secondary-foreground.mb-4",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "plugin|skill",
+      "[A-Za-z0-9_./-]+"
+    ],
+    "captureMappings": [
+      {
+        "plugin": "插件",
+        "skill": "技能"
+      },
+      null
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.source-two",
+    "source": "This {0}'s source is in {1} and {2}, which can have looser review standards than standard Google code. Review its contents before installing.",
+    "target": "此{0}的来源位于 {1} 和 {2}，该位置的审查标准可能比标准 Google 代码更宽松。安装前请先审阅其内容。",
+    "context": "Antigravity 2.33.0 安装前审阅说明，来源位于两个目录；目录名保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > .text-secondary-foreground.mb-4",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "plugin|skill",
+      "[A-Za-z0-9_./-]+",
+      "[A-Za-z0-9_./-]+"
+    ],
+    "captureMappings": [
+      {
+        "plugin": "插件",
+        "skill": "技能"
+      },
+      null,
+      null
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.bundle-one",
+    "source": "This plugin in {0} may have looser code review. Review its contents before adding the bundle.",
+    "target": "{0} 中的这个插件的代码审查标准可能较宽松。添加组合包前，请先审阅其内容。",
+    "context": "Antigravity 2.33.0 组合包添加前审阅说明（单个插件）；组合包名称保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > .text-secondary-foreground.mb-4",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "[^\\n]+?"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.bundle-many",
+    "source": "These plugins in {0} may have looser code review. Review their contents before adding the bundle.",
+    "target": "{0} 中的这些插件的代码审查标准可能较宽松。添加组合包前，请先审阅它们的内容。",
+    "context": "Antigravity 2.33.0 组合包添加前审阅说明（多个插件）；组合包名称保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > .text-secondary-foreground.mb-4",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "[^\\n]+?"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.banner",
+    "source": "{0} may have looser code review. Review {1} contents before adding the bundle.",
+    "target": "{0} 的代码审查标准可能较宽松。添加组合包前，请先审阅{1}内容。",
+    "context": "Antigravity 2.33.0 组合包详情页的来源提醒横幅；插件名称与标记列表保持原值",
+    "kind": "text",
+    "selector": "[data-testid=\"bundle-source-caution-banner\"] span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "[^\\n]+?",
+      "its|their"
+    ],
+    "captureMappings": [
+      null,
+      {
+        "its": "其",
+        "their": "它们的"
+      }
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.button.review-plugin-source-caution",
+    "source": "Review contents",
+    "target": "审阅内容",
+    "context": "Antigravity 2.33.0 来源审查提醒对话框：前往审阅插件、技能或组合包内容",
+    "kind": "text",
+    "selector": "[data-testid=\"review-plugin-source-caution\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.button.confirm-plugin-source-caution",
+    "source": "Add anyway",
+    "target": "仍然添加",
+    "context": "Antigravity 2.33.0 来源审查提醒对话框：忽略来源提醒并继续添加",
+    "kind": "text",
+    "selector": "[data-testid=\"confirm-plugin-source-caution\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.review.button.cancel-plugin-source-caution",
+    "source": "Cancel",
+    "target": "取消",
+    "context": "Antigravity 2.33.0 来源审查提醒对话框：取消来源提醒确认",
+    "kind": "text",
+    "selector": "[data-testid=\"cancel-plugin-source-caution\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.single.prototype",
+    "source": "Prototype",
+    "target": "原型",
+    "context": "Antigravity 2.33.0 安装前审阅对话框中的来源标记；插件名称和简介保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > .flex.items-start span.inline-flex.rounded-full",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-source-caution-modal\"] > .flex.items-start",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.single.experimental",
+    "source": "Experimental",
+    "target": "实验性",
+    "context": "Antigravity 2.33.0 安装前审阅对话框中的来源标记；插件名称和简介保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > .flex.items-start span.inline-flex.rounded-full",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-source-caution-modal\"] > .flex.items-start",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.single.third-party",
+    "source": "Third-party",
+    "target": "第三方",
+    "context": "Antigravity 2.33.0 安装前审阅对话框中的来源标记；插件名称和简介保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > .flex.items-start span.inline-flex.rounded-full",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-source-caution-modal\"] > .flex.items-start",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.single.skill",
+    "source": "Skill",
+    "target": "技能",
+    "context": "Antigravity 2.33.0 安装前审阅对话框中的来源标记；插件名称和简介保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > .flex.items-start span.inline-flex.rounded-full",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-source-caution-modal\"] > .flex.items-start",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.bundle.prototype",
+    "source": "Prototype",
+    "target": "原型",
+    "context": "Antigravity 2.33.0 组合包审阅对话框成员行中的来源标记；插件名称和简介保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > ul > li span.inline-flex.rounded-full",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-source-caution-modal\"] > ul > li",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.bundle.experimental",
+    "source": "Experimental",
+    "target": "实验性",
+    "context": "Antigravity 2.33.0 组合包审阅对话框成员行中的来源标记；插件名称和简介保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > ul > li span.inline-flex.rounded-full",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-source-caution-modal\"] > ul > li",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.bundle.third-party",
+    "source": "Third-party",
+    "target": "第三方",
+    "context": "Antigravity 2.33.0 组合包审阅对话框成员行中的来源标记；插件名称和简介保持原文",
+    "kind": "text",
+    "selector": "[data-testid=\"plugin-source-caution-modal\"] > ul > li span.inline-flex.rounded-full",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-source-caution-modal\"] > ul > li",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.prototype",
+    "source": "Prototype",
+    "target": "原型",
+    "context": "Antigravity 2.33.0 插件与技能详情页的来源标记",
+    "kind": "text",
+    "selector": "span.inline-flex.items-center.rounded-full.shrink-0[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.experimental",
+    "source": "Experimental",
+    "target": "实验性",
+    "context": "Antigravity 2.33.0 插件与技能详情页的来源标记",
+    "kind": "text",
+    "selector": "span.inline-flex.items-center.rounded-full.shrink-0[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.badge.third-party",
+    "source": "Third-party",
+    "target": "第三方",
+    "context": "Antigravity 2.33.0 插件与技能详情页的来源标记",
+    "kind": "text",
+    "selector": "span.inline-flex.items-center.rounded-full.shrink-0[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.page-title",
+    "source": "Bundles",
+    "target": "插件组合包",
+    "context": "Antigravity 2.33.0 独立组合包页面的固定标题",
+    "kind": "text",
+    "selector": "[data-testid=\"bundles-page\"] h1.text-xl.font-medium.text-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.page-intro",
+    "source": "Curated sets of plugins for common workflows and roles.",
+    "target": "为常见工作流程和角色精选的插件组合。",
+    "context": "Antigravity 2.33.0 独立组合包页面的固定说明",
+    "kind": "text",
+    "selector": "[data-testid=\"bundles-page\"] p.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.page-empty",
+    "source": "No bundles available.",
+    "target": "暂无可用的插件组合包。",
+    "context": "Antigravity 2.33.0 独立组合包页面的空状态",
+    "kind": "text",
+    "selector": "[data-testid=\"bundles-page\"] div.text-muted-foreground.px-3.py-4",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.page-loading",
+    "source": "Loading bundles...",
+    "target": "正在加载插件组合包…",
+    "context": "Antigravity 2.33.0 独立组合包页面加载状态的屏幕阅读器文字",
+    "kind": "text",
+    "selector": "[data-testid=\"bundles-page\"] span.sr-only[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.banner-aria",
+    "source": "Bundles",
+    "target": "插件组合包",
+    "context": "Antigravity 2.33.0 市场顶部组合包入口横幅的无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"marketplace-bundles-banner\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.banner-title",
+    "source": "Bundles",
+    "target": "插件组合包",
+    "context": "Antigravity 2.33.0 市场顶部组合包入口横幅标题",
+    "kind": "text",
+    "selector": "[data-testid=\"marketplace-bundles-banner\"] h2 > a",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.banner-intro",
+    "source": "Curated sets of plugins for common workflows and roles.",
+    "target": "为常见工作流程和角色精选的插件组合。",
+    "context": "Antigravity 2.33.0 市场顶部组合包入口横幅说明",
+    "kind": "text",
+    "selector": "[data-testid=\"marketplace-bundles-banner\"] p",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.add",
+    "source": "Add bundle",
+    "target": "添加组合包",
+    "context": "Antigravity 2.33.0 组合包卡片与详情页的添加按钮",
+    "kind": "text",
+    "selector": "[data-testid^=\"bundle-card-\"] button, [data-testid=\"bundle-detail\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.add-aria",
+    "source": "Add bundle {0}",
+    "target": "添加组合包 {0}",
+    "context": "Antigravity 2.33.0 组合包添加按钮的无障碍名称；组合包名称保持原值",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"bundle-card-\"] button, [data-testid=\"bundle-detail\"] button",
+    "template": true,
+    "capturePatterns": [
+      "[^\\n]+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.remove",
+    "source": "Remove bundle",
+    "target": "移除组合包",
+    "context": "Antigravity 2.33.0 组合包更多操作菜单中的移除项",
+    "kind": "text",
+    "selector": "[role=\"menuitem\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.unavailable",
+    "source": "No longer available",
+    "target": "已下架",
+    "context": "Antigravity 2.33.0 已从市场移除的组合包标记",
+    "kind": "text",
+    "selector": "[data-testid=\"bundle-unavailable-note\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.unavailable-tooltip",
+    "source": "Removed from the marketplace. Stays installed until you uninstall it.",
+    "target": "已从市场中移除。在你卸载之前仍会保持安装状态。",
+    "context": "Antigravity 2.33.0 已下架组合包标记的提示",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.installed-separately",
+    "source": "Installed separately",
+    "target": "已单独安装",
+    "context": "Antigravity 2.33.0 组合包成员的单独安装标记",
+    "kind": "text",
+    "selector": "[data-testid=\"bundle-installed-separately\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.installed-separately-tooltip",
+    "source": "Disabling or removing this bundle doesn't affect it.",
+    "target": "禁用或移除此组合包不会影响它。",
+    "context": "Antigravity 2.33.0 组合包成员单独安装标记的提示",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.detail-disabled",
+    "source": "Disabled",
+    "target": "已禁用",
+    "context": "Antigravity 2.33.0 组合包详情页标题旁及成员行的状态标记",
+    "kind": "text",
+    "selector": "[data-testid=\"bundle-detail\"] span.inline-flex.items-center.rounded-full.shrink-0",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.detail-skill",
+    "source": "Skill",
+    "target": "技能",
+    "context": "Antigravity 2.33.0 组合包详情页成员行的技能标记",
+    "kind": "text",
+    "selector": "[data-testid=\"bundle-detail\"] span.inline-flex.items-center.rounded-full.shrink-0",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.card-disabled",
+    "source": "Disabled",
+    "target": "已禁用",
+    "context": "Antigravity 2.33.0 组合包卡片标题旁的状态标记；名称与简介保持原文",
+    "kind": "text",
+    "selector": "[data-testid^=\"bundle-card-\"] > .min-w-0.flex.flex-col.gap-2 > .flex.items-center.gap-3.min-w-0 > .flex.items-center.gap-2.min-w-0 > span.inline-flex.rounded-full",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"bundle-card-\"] > .min-w-0.flex.flex-col.gap-2",
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.summary.installed",
+    "source": "{0} {1}, all already installed. Adding the bundle installs plugins it gains later.",
+    "target": "{0} {1}，均已安装。添加组合包后，将自动安装其日后新增的插件。",
+    "context": "Antigravity 2.33.0 组合包详情页的成员数量与添加影响说明；数量保持原值",
+    "kind": "text",
+    "selector": "section:is([aria-label=\"What's in this bundle\"], [aria-label=\"组合包中的插件\"]) > div.flex.flex-col.gap-1 > p.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "plugins?"
+    ],
+    "captureMappings": [
+      null,
+      {
+        "plugin": "个插件",
+        "plugins": "个插件"
+      }
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.summary.later",
+    "source": "{0} {1}. Adding the bundle installs plugins it gains later.",
+    "target": "{0} {1}。添加组合包后，将自动安装其日后新增的插件。",
+    "context": "Antigravity 2.33.0 组合包详情页的成员数量与添加影响说明；数量保持原值",
+    "kind": "text",
+    "selector": "section:is([aria-label=\"What's in this bundle\"], [aria-label=\"组合包中的插件\"]) > div.flex.flex-col.gap-1 > p.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "plugins?"
+    ],
+    "captureMappings": [
+      null,
+      {
+        "plugin": "个插件",
+        "plugins": "个插件"
+      }
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.summary.subscribed",
+    "source": "{0} {1}. Disabling or removing the bundle applies only to the ones it installed.",
+    "target": "{0} {1}。禁用或移除组合包仅影响由其安装的插件。",
+    "context": "Antigravity 2.33.0 组合包详情页的成员数量与添加影响说明；数量保持原值",
+    "kind": "text",
+    "selector": "section:is([aria-label=\"What's in this bundle\"], [aria-label=\"组合包中的插件\"]) > div.flex.flex-col.gap-1 > p.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "plugins?"
+    ],
+    "captureMappings": [
+      null,
+      {
+        "plugin": "个插件",
+        "plugins": "个插件"
+      }
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.summary.partial",
+    "source": "{0} {1}. Add bundle installs {2}; the ones you already have stay as they are.",
+    "target": "{0} {1}。添加组合包将安装其中 {2} 个，已有的插件保持不变。",
+    "context": "Antigravity 2.33.0 组合包详情页的成员数量与添加影响说明；数量保持原值",
+    "kind": "text",
+    "selector": "section:is([aria-label=\"What's in this bundle\"], [aria-label=\"组合包中的插件\"]) > div.flex.flex-col.gap-1 > p.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+",
+      "plugins?",
+      "\\d+"
+    ],
+    "captureMappings": [
+      null,
+      {
+        "plugin": "个插件",
+        "plugins": "个插件"
+      },
+      null
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.summary.all",
+    "source": "{0} plugins. Add bundle installs all of them.",
+    "target": "{0} 个插件。添加组合包将安装全部插件。",
+    "context": "Antigravity 2.33.0 组合包详情页的成员数量与添加影响说明；数量保持原值",
+    "kind": "text",
+    "selector": "section:is([aria-label=\"What's in this bundle\"], [aria-label=\"组合包中的插件\"]) > div.flex.flex-col.gap-1 > p.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.bundles.summary.single",
+    "source": "1 plugin. Add bundle installs it.",
+    "target": "1 个插件。添加组合包将安装该插件。",
+    "context": "Antigravity 2.33.0 组合包详情页仅含一个插件时的添加影响说明",
+    "kind": "text",
+    "selector": "section:is([aria-label=\"What's in this bundle\"], [aria-label=\"组合包中的插件\"]) > div.flex.flex-col.gap-1 > p.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.blocked",
+    "source": "Microphone access is blocked by your operating system. Grant microphone permission in System Settings and try again.",
+    "target": "麦克风访问已被操作系统阻止。请在“系统设置”中授予麦克风权限后重试。",
+    "context": "Antigravity 2.33.0 语音输入的麦克风错误或提示，出现在录音状态条与提醒通知中",
+    "kind": "text",
+    "selector": "div.w-64.h-8.flex.items-center.justify-between.gap-2.border.rounded-lg > span.text-sm.text-red-500.font-medium, [data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.no-device",
+    "source": "No microphone was found on this machine. Connect or enable an input device and try again.",
+    "target": "未在此设备上找到麦克风。请连接或启用输入设备后重试。",
+    "context": "Antigravity 2.33.0 语音输入的麦克风错误或提示，出现在录音状态条与提醒通知中",
+    "kind": "text",
+    "selector": "div.w-64.h-8.flex.items-center.justify-between.gap-2.border.rounded-lg > span.text-sm.text-red-500.font-medium, [data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.busy",
+    "source": "Microphone is already in use by another recording session.",
+    "target": "麦克风正被另一个录音会话占用。",
+    "context": "Antigravity 2.33.0 语音输入的麦克风错误或提示，出现在录音状态条与提醒通知中",
+    "kind": "text",
+    "selector": "div.w-64.h-8.flex.items-center.justify-between.gap-2.border.rounded-lg > span.text-sm.text-red-500.font-medium, [data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.unsupported",
+    "source": "Microphone capture is not supported in this environment.",
+    "target": "当前环境不支持麦克风录音。",
+    "context": "Antigravity 2.33.0 语音输入的麦克风错误或提示，出现在录音状态条与提醒通知中",
+    "kind": "text",
+    "selector": "div.w-64.h-8.flex.items-center.justify-between.gap-2.border.rounded-lg > span.text-sm.text-red-500.font-medium, [data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.failed",
+    "source": "Microphone capture failed.",
+    "target": "麦克风录音失败。",
+    "context": "Antigravity 2.33.0 语音输入的麦克风错误或提示，出现在录音状态条与提醒通知中",
+    "kind": "text",
+    "selector": "div.w-64.h-8.flex.items-center.justify-between.gap-2.border.rounded-lg > span.text-sm.text-red-500.font-medium, [data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.ended",
+    "source": "Microphone capture ended unexpectedly.",
+    "target": "麦克风录音意外中断。",
+    "context": "Antigravity 2.33.0 语音输入的麦克风错误或提示，出现在录音状态条与提醒通知中",
+    "kind": "text",
+    "selector": "div.w-64.h-8.flex.items-center.justify-between.gap-2.border.rounded-lg > span.text-sm.text-red-500.font-medium, [data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.timeout",
+    "source": "Microphone open timed out",
+    "target": "打开麦克风超时",
+    "context": "Antigravity 2.33.0 语音输入的麦克风错误或提示，出现在录音状态条与提醒通知中",
+    "kind": "text",
+    "selector": "div.w-64.h-8.flex.items-center.justify-between.gap-2.border.rounded-lg > span.text-sm.text-red-500.font-medium, [data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.silent-hint",
+    "source": "Check that the microphone is unmuted and the right input device is selected.",
+    "target": "请检查麦克风是否已取消静音，以及是否选择了正确的输入设备。",
+    "context": "Antigravity 2.33.0 语音输入的麦克风错误或提示，出现在录音状态条与提醒通知中",
+    "kind": "text",
+    "selector": "div.w-64.h-8.flex.items-center.justify-between.gap-2.border.rounded-lg > span.text-sm.text-red-500.font-medium, [data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.toast-silent",
+    "source": "Microphone silent",
+    "target": "麦克风无声音",
+    "context": "Antigravity 2.33.0 语音输入检测不到声音的提醒通知标题",
+    "kind": "text",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.mic.toast-problem",
+    "source": "Microphone problem",
+    "target": "麦克风出现问题",
+    "context": "Antigravity 2.33.0 语音输入麦克风异常的提醒通知标题",
+    "kind": "text",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"host-audio-capture-warning\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.dictation.unavailable-title",
+    "source": "Voice dictation unavailable",
+    "target": "语音输入不可用",
+    "context": "Antigravity 2.33.0 输入框上方语音输入不可用卡片的标题",
+    "kind": "text",
+    "selector": "div.flex.items-center.select-none.overflow-hidden.text-ellipsis.whitespace-nowrap.font-medium > span.overflow-hidden.text-ellipsis",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.dictation.unsupported-audio",
+    "source": "Speech recognition service is failing, and the current model doesn't support direct audio file input.",
+    "target": "语音识别服务出现故障，且当前模型不支持直接输入音频文件。",
+    "context": "Antigravity 2.33.0 语音输入不可用卡片的固定说明",
+    "kind": "text",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.dictation.transcribing",
+    "source": "Transcribing audio…",
+    "target": "正在转写音频…",
+    "context": "Antigravity 2.33.0 语音输入转写状态",
+    "kind": "text",
+    "selector": "[role=\"status\"][aria-live=\"polite\"] > span",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.dictation.retrying",
+    "source": "Retrying transcription (attempt {0})…",
+    "target": "正在重试转写（第 {0} 次）…",
+    "context": "Antigravity 2.33.0 语音输入转写重试状态，次数保持原值",
+    "kind": "text",
+    "selector": "[role=\"status\"][aria-live=\"polite\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v233.dictation.stop",
+    "source": "Stop transcription",
+    "target": "停止转写",
+    "context": "Antigravity 2.33.0 语音输入转写状态条中停止按钮的无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[role=\"status\"][aria-live=\"polite\"] > button",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.setup-routine.saving-setup-routine",
+    "source": "Saving setup routine",
+    "target": "正在保存设置脚本",
+    "context": "Antigravity 2.33.0 工作步骤中设置脚本的固定状态；文件路径与差异统计保持原值",
+    "kind": "text",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex), :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex) > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.setup-routine.saved-setup-routine",
+    "source": "Saved setup routine",
+    "target": "已保存设置脚本",
+    "context": "Antigravity 2.33.0 工作步骤中设置脚本的固定状态；文件路径与差异统计保持原值",
+    "kind": "text",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex), :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex) > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.setup-routine.canceled-saving-setup-routine",
+    "source": "Canceled saving setup routine",
+    "target": "已取消保存设置脚本",
+    "context": "Antigravity 2.33.0 工作步骤中设置脚本的固定状态；文件路径与差异统计保持原值",
+    "kind": "text",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex), :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex) > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.setup-routine.deleting-setup-routine",
+    "source": "Deleting setup routine",
+    "target": "正在删除设置脚本",
+    "context": "Antigravity 2.33.0 工作步骤中设置脚本的固定状态；文件路径与差异统计保持原值",
+    "kind": "text",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex), :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex) > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.setup-routine.deleted-setup-routine",
+    "source": "Deleted setup routine",
+    "target": "已删除设置脚本",
+    "context": "Antigravity 2.33.0 工作步骤中设置脚本的固定状态；文件路径与差异统计保持原值",
+    "kind": "text",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex), :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex) > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.setup-routine.canceled-deletion-of-setup-routine",
+    "source": "Canceled deletion of setup routine",
+    "target": "已取消删除设置脚本",
+    "context": "Antigravity 2.33.0 工作步骤中设置脚本的固定状态；文件路径与差异统计保持原值",
+    "kind": "text",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex), :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask > span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.text-muted-foreground:first-child:not(.truncate):not(.inline-flex) > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.setup-routine.open-settings",
+    "source": "Open in settings",
+    "target": "在设置中打开",
+    "context": "Antigravity 2.33.0 设置脚本保存完成后的跳转按钮",
+    "kind": "text",
+    "selector": "button.text-sm.text-muted-foreground[class~=\"underline-offset-2\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.robot",
+    "source": "Robot",
+    "target": "机器人",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.tree",
+    "source": "Tree",
+    "target": "树形图",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.hub",
+    "source": "Hub",
+    "target": "枢纽",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.sliders",
+    "source": "Sliders",
+    "target": "滑块",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.terminal-window",
+    "source": "Terminal window",
+    "target": "终端窗口",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.command-prompt",
+    "source": "Command prompt",
+    "target": "命令提示符",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.code",
+    "source": "Code",
+    "target": "代码",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.sparkles",
+    "source": "Sparkles",
+    "target": "闪光",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.wrench",
+    "source": "Wrench",
+    "target": "扳手",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.shield",
+    "source": "Shield",
+    "target": "盾牌",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.speedometer",
+    "source": "Speedometer",
+    "target": "速度计",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.gauge",
+    "source": "Gauge",
+    "target": "仪表盘",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.eye",
+    "source": "Eye",
+    "target": "眼睛",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.flask",
+    "source": "Flask",
+    "target": "烧瓶",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.radar",
+    "source": "Radar",
+    "target": "雷达",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon.bot",
+    "source": "Bot",
+    "target": "机器人头像",
+    "context": "Antigravity 2.33.0 协调者图标选择器中图标的无障碍名称，仅限精确图标选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.color.blue",
+    "source": "Blue",
+    "target": "蓝色",
+    "context": "Antigravity 2.33.0 协调者颜色选择器中颜色的无障碍名称，仅限精确颜色选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-color-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.color.purple",
+    "source": "Purple",
+    "target": "紫色",
+    "context": "Antigravity 2.33.0 协调者颜色选择器中颜色的无障碍名称，仅限精确颜色选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-color-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.color.teal",
+    "source": "Teal",
+    "target": "蓝绿色",
+    "context": "Antigravity 2.33.0 协调者颜色选择器中颜色的无障碍名称，仅限精确颜色选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-color-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.color.green",
+    "source": "Green",
+    "target": "绿色",
+    "context": "Antigravity 2.33.0 协调者颜色选择器中颜色的无障碍名称，仅限精确颜色选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-color-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.color.amber",
+    "source": "Amber",
+    "target": "琥珀色",
+    "context": "Antigravity 2.33.0 协调者颜色选择器中颜色的无障碍名称，仅限精确颜色选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-color-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.color.orange",
+    "source": "Orange",
+    "target": "橙色",
+    "context": "Antigravity 2.33.0 协调者颜色选择器中颜色的无障碍名称，仅限精确颜色选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-color-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.color.red",
+    "source": "Red",
+    "target": "红色",
+    "context": "Antigravity 2.33.0 协调者颜色选择器中颜色的无障碍名称，仅限精确颜色选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-color-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.color.indigo",
+    "source": "Indigo",
+    "target": "靛蓝色",
+    "context": "Antigravity 2.33.0 协调者颜色选择器中颜色的无障碍名称，仅限精确颜色选项",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"coordinator-color-option-\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon-picker.trigger",
+    "source": "Choose icon and color",
+    "target": "选择图标和颜色",
+    "context": "Antigravity 2.33.0 协调者图标与颜色选择按钮的无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"coordinator-icon-picker\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon-picker.icon-group",
+    "source": "Icon",
+    "target": "图标",
+    "context": "Antigravity 2.33.0 协调者图标选择组的无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[role=\"radiogroup\"][aria-label=\"Icon\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v233.icon-picker.color-group",
+    "source": "Color",
+    "target": "颜色",
+    "context": "Antigravity 2.33.0 协调者颜色选择组的无障碍名称",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[role=\"radiogroup\"][aria-label=\"Color\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  }
+]

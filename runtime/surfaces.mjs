@@ -115,7 +115,9 @@ const protectedSelectors = [
   '[data-testid^="trigger-cel-snippet-"]',
   '[data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"])',
   '[role="radiogroup"][aria-label="Available licenses"]',
-  '[data-testid="persona-description"]'
+  '[data-testid="persona-description"]',
+  '[data-testid="plugin-source-caution-modal"] > .flex.items-start',
+  '[data-testid="plugin-source-caution-modal"] > ul > li'
 ].join(',');
 const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"])';
 const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"]';
@@ -226,6 +228,9 @@ const contentBoundaries = [
   { owner: '[data-testid="conversation-navigator-card"] > span.line-clamp-2', selector: '[data-testid="conversation-navigator-card"] > span.line-clamp-2 > span.text-muted-foreground', kind: 'text' },
   { owner: '[data-testid="selected-agent-chip"] > span.truncate', selector: '[data-testid="selected-agent-chip"] > span.truncate > span.sr-only', kind: 'text' },
   { owner: '[role="radiogroup"][aria-label="Available licenses"]', selector: '[role="radiogroup"][aria-label="Available licenses"] span.text-muted-foreground', kind: 'text' },
+  { owner: '[data-testid="plugin-source-caution-modal"] > .flex.items-start', selector: '[data-testid="plugin-source-caution-modal"] > .flex.items-start span.inline-flex.rounded-full', kind: 'text' },
+  { owner: '[data-testid="plugin-source-caution-modal"] > ul > li', selector: '[data-testid="plugin-source-caution-modal"] > ul > li span.inline-flex.rounded-full', kind: 'text' },
+  { owner: '[data-testid^="bundle-card-"] > .min-w-0.flex.flex-col.gap-2', selector: '[data-testid^="bundle-card-"] > .min-w-0.flex.flex-col.gap-2 > .flex.items-center.gap-3.min-w-0 > .flex.items-center.gap-2.min-w-0 > span.inline-flex.rounded-full', kind: 'text' },
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

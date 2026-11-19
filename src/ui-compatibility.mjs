@@ -76,6 +76,16 @@ function checkPluginConfiguration(source, nodes, queries, requireRule) {
       && matching('span', 'text-muted-foreground').some(description => childOf(variable, description))
       && marker('mcp-config-variable-input').some(input => childOf(variable, input))));
   }
+  const cautions = marker('plugin-source-caution-modal');
+  if (cautions.length) {
+    // Plugin names stay protected inside the caution card or the bundle member rows.
+    const names = matching('span', 'font-medium text-sm text-foreground truncate');
+    const holds = (parents, parent) => parents.some(item => childOf(parent, item)
+      && names.some(name => contains(item, name)));
+    requireRule('source-caution-content', cautions.every(modal =>
+      holds(matching('div', 'flex items-start'), modal)
+      || matching('ul', '').some(list => childOf(modal, list) && holds(matching('li', ''), list))));
+  }
   if (marker('plugin-context-provider-list').length) {
     requireRule('context-provider-content', marker('plugin-context-provider-list').some(list =>
       marker('plugin-context-provider-', true).some(card => contains(list, card)
@@ -181,8 +191,10 @@ export function checkUiCompatibility(source) {
   const shelfHeaders = matching('div', 'flex flex-col gap-1 px-3');
   requireRule('marketplace-shelf-content', customizations.modernShelf || customizations.legacyShelf);
   if (source.includes('"marketplace-bundles-shelf"') || marker('bundle-card-', true).length) {
+    // 2.33 moved bundle cards from the marketplace shelf to a dedicated bundles page.
     requireRule('bundle-shelf', marker('marketplace-bundles-shelf').some(section =>
-      shelfHeaders.some(header => childOf(section, header))));
+      shelfHeaders.some(header => childOf(section, header)))
+      || marker('bundles-page').some(page => shelfHeaders.some(header => queries.contains(page, header))));
     requireRule('bundle-card-content', marker('bundle-card-', true).some(card =>
       matching('div', 'min-w-0 flex flex-col gap-2').some(body => childOf(card, body)
         && matching('h3', 'font-medium text-foreground truncate').some(title => queries.contains(body, title))

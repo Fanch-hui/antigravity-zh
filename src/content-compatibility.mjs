@@ -157,9 +157,10 @@ export function checkFixedControlCompatibility(source, queries, closing) {
       const child = new RegExp(`^,\\s*${name}\\s*,`);
       const dynamicTimestamp = new RegExp(`\\bformattedTime\\s*:\\s*${name}\\b`).test(prefix)
         && child.test(content(owner));
-      const legacyActions = matching('div', 'user-input-buttons-container').some(legacy => child.test(content(legacy)));
-      const currentActions = owner.props.includes('user-input-buttons-container');
-      return dynamicTimestamp && (legacyActions || currentActions);
+      // 2.33 dropped the legacy container class; the timestamp stays a direct child of the actions owner.
+      const legacyContainers = matching('div', 'user-input-buttons-container');
+      return dynamicTimestamp && (!legacyContainers.length
+        || legacyContainers.some(legacy => child.test(content(legacy))));
     }));
     const contentMarkers = marker('user-message-content');
     const contentBodies = contentMarkers.filter(body => body.classes.has('relative') && body.classes.has('p-0.5'));

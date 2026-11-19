@@ -1,6 +1,6 @@
 # 项目长期目标
 
-为 Antigravity 独立桌面应用提供准确的简体中文界面，通过后台助手及独立启动入口接入。支持 macOS arm64 和 Windows x64；macOS 已适配 2.22.0、2.23.0、2.23.1、2.24.0、2.32.1，Windows x64 已实测 2.15.0。
+为 Antigravity 独立桌面应用提供准确的简体中文界面，通过后台助手及独立启动入口接入。支持 macOS arm64 和 Windows x64；macOS 已适配 2.22.0、2.23.0、2.23.1、2.24.0、2.32.1、2.33.0，Windows x64 已实测 2.15.0。
 
 开源仓库为 https://github.com/Fanch-hui/antigravity-zh，工具代码及贡献者译文采用 MIT 许可证。
 
@@ -24,6 +24,7 @@
 # 项目结构记忆
 
 - src/：应用检查、CDP 连接、启动及词库构建；active-session/watch 发现并接入原应用，autostart 管理本用户的助手登录服务。
+- src/cold-start.mjs：2.33+ 冷启动未开调试端口时的一次性正常退出与带回环调试端口重开。
 - src/startup-wakeup.mjs：监听端口文件变更，管理发现流程的唤醒、定时兜底及监听清理。
 - src/versions.mjs：保存已实测构建的官方文件指纹，匹配的原版构建沿用已验证的兼容结果；新增记录保留已有版本。
 - src/ui-compatibility.mjs：新构建注入前核对自身静态界面的关键定位及内容保护结构，同一应用会话按页面来源复用结果。
@@ -57,7 +58,7 @@
 - 通过运行时注入保留原应用包和官方签名；原应用图标配合自动汉化助手使用，也提供独立启动入口。
 - 2.22.0、2.23.0、2.23.1、2.24.0 正常启动时自行设置 remote-debugging-port=0，并生成 DevToolsActivePort。助手只读取首行端口，核对官方主进程拥有该回环监听端口后接入。
 - 应用发现优先响应 DevToolsActivePort 变更，保留 2 秒定时兜底；首次等待主窗口期间每 150 毫秒发现窗口，就绪后恢复每秒检查。每个新应用进程接入前仍完成应用校验。
-- macOS 自动助手登录启动，不启动、退出或重启官方应用；每个新应用进程接入前核对身份、架构和 Google 官方签名。
+- macOS 自动助手登录启动；每个新应用进程接入前核对身份、架构和 Google 官方签名。2.33.0 起官方应用不再自行开启调试端口，助手仅对刚打开（15 秒内）且未开放通道的 2.33+ 进程执行一次正常退出并带回环调试端口重开（src/cold-start.mjs），60 秒内不重复；运行较久的应用不重启，只提示（用户 2026-11 确认）。
 - macOS 助手代码独立安装在本用户 Application Support，登录服务标签为 local.agy-zh.auto；停用只管理本助手。
 - Windows 助手集中在 D 盘工作目录，默认 D:\agy-zh-win64；用户主动开启后在后台等待原应用，重新登录后再次开启。
 - Windows 数字签名和本机构建指纹是不同的信任依据。未签名旧构建由显式 trust-app 保存 exe、ASAR、language_server 指纹，变化后须重新确认，不将它报告为官方签名通过。
@@ -89,6 +90,7 @@
 - 2.29 设置页将布局宽度条件放在 className 合并函数的首项，固定布局类位于第二项；活动行标签增加 agy-hover-label，仍保留直接 span 叶节点。下载文件名及打开按钮属性、自动补全网址与搜索词、语音和设备名、运行任务名称、自动化任务摘要与指令属于动态内容；新增组件保护同步纳入静态兼容检查。
 - 2.31.2 调整了字号类、条件 data-testid 和 createElement.call 产物；兼容检查按稳定层级与内容来源核对，精确叶节点保护不依赖字号。侧问题标签页的前缀与动态名称、协调者错误详情、远程实例名及证书信息分开保护。
 - 2.32.1 移除市场组合包货架并改为云账号连接卡片，流光反馈拆分为 .shimmer-text-mask > .shimmer-text-content，多处字号与内边距类调整；兼容检查按实际存在的组合包卡片与云连接结构校验，会话导航卡片、已选智能体徽标、证书高级说明、插件账号、SSH 主机、LSP 符号及语音描述按精确边界与叶节点保护。
+- 2.33.0 删除 user-input-buttons-container 类，时间戳仍为 user-message-actions 直接子节点；组合包改为独立 bundles-page，审阅弹窗 plugin-source-caution-modal 的插件卡与成员行按内容保护，静态兼容检查同步核对。
 - `/onboarding` 壳层 `[data-testid="onboarding-brand-shell"]` 需保留在 `scopes.dialog`，其与横幅、设置页底部条款等包含多段文本或内嵌链接的容器须以精确 `selector` + `selectorMode: "self"` 分段匹配纯文本区段并保持链接顺序；`[role="radiogroup"][aria-label="Available licenses"]` 通过 `contentBoundary` 仅翻译 `Location: {0}`，防止通用词条渗入许可证名称。
 - 概览、新建标签页的非折叠区块标题（`span.agy-hover-label`）与空状态提示，以及会话列表右侧相对时间（`span[data-screenshot-volatile]`）位于按钮控件之外，需由 `staticSurface` 精确纳入并搭配 `self` 选择器隔离会话与文件名。
 - 2.15 使用旧版插件卡片、市场分组、详情和终端结构；旧版兼容以完整结构联合核对，正文、名称和插件内容保护与新版共存。

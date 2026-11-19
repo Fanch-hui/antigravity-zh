@@ -1,0 +1,540 @@
+[
+  {
+    "id": "v233.settings.browser-agent",
+    "source": "Enable Browser Agent",
+    "target": "启用浏览器智能体",
+    "context": "Antigravity 2.33.0 浏览器设置页浏览器智能体开关标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.settings.browser-agent-desc",
+    "source": "Let the agent open URLs, read web pages, and interact with browser content. This gives the agent access to important (and often critical) knowledge and methods of validation, but any browser integration does increase exposure to external malicious parties for security exploits.",
+    "target": "允许智能体打开 URL、读取网页并与浏览器内容交互。这能让智能体获取重要（通常至关重要）的知识和验证手段，但任何浏览器集成都可能增加遭受外部恶意行为者安全攻击的风险。",
+    "context": "Antigravity 2.33.0 浏览器设置页浏览器智能体开关说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.settings.browsing-data",
+    "source": "Browsing Data",
+    "target": "浏览数据",
+    "context": "Antigravity 2.33.0 浏览器设置页浏览数据行标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.settings.browsing-data-desc",
+    "source": "Clear history, cookies and site data from the built-in browser, or manage cookies for each site.",
+    "target": "清除内置浏览器的历史记录、Cookie 和网站数据，或按网站管理 Cookie。",
+    "context": "Antigravity 2.33.0 浏览器设置页浏览数据行说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.settings.host-desktop-remote-agents",
+    "source": "Web (desktop, remote agents)",
+    "target": "网页（桌面端，远程智能体）",
+    "context": "Antigravity 2.33.0 开发者功能环境覆盖的宿主环境选项",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.settings.host-desktop-remote-agents-pwa",
+    "source": "Web (desktop, remote agents, PWA)",
+    "target": "网页（桌面端，远程智能体，PWA）",
+    "context": "Antigravity 2.33.0 开发者功能环境覆盖的宿主环境选项",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.settings.host-mobile-remote-agents",
+    "source": "Web (mobile, remote agents)",
+    "target": "网页（移动端，远程智能体）",
+    "context": "Antigravity 2.33.0 开发者功能环境覆盖的宿主环境选项",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.settings.host-mobile-remote-agents-pwa",
+    "source": "Web (mobile, remote agents, PWA)",
+    "target": "网页（移动端，远程智能体，PWA）",
+    "context": "Antigravity 2.33.0 开发者功能环境覆盖的宿主环境选项",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-title",
+    "source": "Cookies by Site",
+    "target": "按网站管理 Cookie",
+    "context": "Antigravity 2.33.0 浏览数据按网站管理 Cookie 对话框标题",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-intro",
+    "source": "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing Data → Clear.",
+    "target": "内置浏览器为各网站保存的 Cookie。删除某个网站的 Cookie 通常会使您退出该网站。其他网站数据（本地存储、IndexedDB、缓存）只能通过“浏览数据 → 清除”来清除。",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框说明",
+    "selector": "[data-testid=\"browser-site-data-dialog\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-loading",
+    "source": "Loading cookies…",
+    "target": "正在加载 Cookie…",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框加载状态",
+    "selector": "[data-testid=\"browser-site-data-dialog\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-load-error",
+    "source": "Couldn't load cookies.",
+    "target": "无法加载 Cookie。",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框加载失败提示",
+    "selector": "[data-testid=\"browser-site-data-dialog\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-empty",
+    "source": "No sites have cookies in the built-in browser.",
+    "target": "内置浏览器中没有任何网站存有 Cookie。",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框空状态",
+    "selector": "[data-testid=\"browser-site-data-dialog\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-delete-error",
+    "source": "Couldn't delete cookies for {0}. Try again.",
+    "target": "无法删除 {0} 的 Cookie，请重试。",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框删除失败提示；网站名保持原值",
+    "selector": "[data-testid=\"browser-site-data-delete-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-no-match",
+    "source": "No sites match “{0}”.",
+    "target": "没有与“{0}”匹配的网站。",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框搜索无结果；搜索词保持原值",
+    "selector": "[data-testid=\"browser-site-data-no-match\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["[^\\n]*"],
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-list-label",
+    "source": "Sites with cookies",
+    "target": "含 Cookie 的网站",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框网站列表的无障碍标签",
+    "selector": "[data-testid=\"browser-site-data-list\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookies-delete",
+    "source": "Delete cookies for {0}",
+    "target": "删除 {0} 的 Cookie",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框删除按钮的无障碍标签；网站名保持原值",
+    "selector": "[data-testid=\"browser-site-data-delete\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookie-count-one",
+    "source": "{0} cookie",
+    "target": "{0} 个 Cookie",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框单个网站的 Cookie 数量",
+    "selector": "[data-testid=\"browser-site-data-site\"] span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.cookie-count-many",
+    "source": "{0} cookies",
+    "target": "{0} 个 Cookie",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框单个网站的 Cookie 数量",
+    "selector": "[data-testid=\"browser-site-data-site\"] span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.search-placeholder",
+    "source": "Search sites...",
+    "target": "搜索网站...",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框搜索框占位符",
+    "selector": "[data-testid=\"browser-site-data-dialog\"]",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.search-label",
+    "source": "Search sites",
+    "target": "搜索网站",
+    "context": "Antigravity 2.33.0 按网站管理 Cookie 对话框搜索框的无障碍标签",
+    "selector": "[data-testid=\"browser-site-data-dialog\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.clear-title",
+    "source": "Clear Browsing Data?",
+    "target": "清除浏览数据？",
+    "context": "Antigravity 2.33.0 清除浏览数据确认对话框标题",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.clear-intro",
+    "source": "Choose what to clear from the built-in browser. It can't be undone.",
+    "target": "选择要从内置浏览器中清除的内容。此操作无法撤销。",
+    "context": "Antigravity 2.33.0 清除浏览数据确认对话框说明",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.clear-history",
+    "source": "Browsing history",
+    "target": "浏览历史记录",
+    "context": "Antigravity 2.33.0 清除浏览数据对话框历史记录选项标题",
+    "selector": "[data-testid=\"browser-clear-data-history-option\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.clear-history-desc",
+    "source": "Visited URLs and autocomplete suggestions.",
+    "target": "访问过的网址和自动补全建议。",
+    "context": "Antigravity 2.33.0 清除浏览数据对话框历史记录选项说明",
+    "selector": "[data-testid=\"browser-clear-data-history-option\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.clear-site-data",
+    "source": "Cookies and other site data",
+    "target": "Cookie 和其他网站数据",
+    "context": "Antigravity 2.33.0 清除浏览数据对话框网站数据选项标题",
+    "selector": "[data-testid=\"browser-clear-data-site-data-option\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.clear-site-data-desc",
+    "source": "Cookies, site storage and cache. Signs you out of all sites in the built-in browser and reloads its open tabs.",
+    "target": "Cookie、网站存储和缓存。这会使您在内置浏览器中退出所有网站，并重新加载其已打开的标签页。",
+    "context": "Antigravity 2.33.0 清除浏览数据对话框网站数据选项说明",
+    "selector": "[data-testid=\"browser-clear-data-site-data-option\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.clear-agent-warning",
+    "source": "An agent is using the built-in browser. Clearing its data signs the agent out of sites and may interrupt its task.",
+    "target": "有智能体正在使用内置浏览器。清除其数据会使智能体退出各网站，并可能中断其任务。",
+    "context": "Antigravity 2.33.0 清除浏览数据对话框智能体占用警告",
+    "selector": "[data-testid=\"browser-clear-data-agent-warning\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser-data.clear-error",
+    "source": "Couldn't clear browsing data. Try again.",
+    "target": "无法清除浏览数据，请重试。",
+    "context": "Antigravity 2.33.0 清除浏览数据对话框失败提示",
+    "selector": "[data-testid=\"browser-clear-data-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser.preview-timeout",
+    "source": "The preview did not respond on port {0}.",
+    "target": "预览在端口 {0} 上没有响应。",
+    "context": "Antigravity 2.33.0 浏览器回环端口无响应面板标题",
+    "selector": "[data-testid=\"browser-loopback-unavailable-state\"]",
+    "template": true,
+    "capturePatterns": ["\\d+"],
+    "reviewed": true
+  },
+  {
+    "id": "v233.browser.preview-loading",
+    "source": "Loading preview…",
+    "target": "正在加载预览…",
+    "context": "Antigravity 2.33.0 浏览器预览加载状态",
+    "selector": "[data-testid=\"browser-loopback-loading-state\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.page-desc",
+    "source": "Manage your keybinding scheme and customize shortcuts in VS Code.",
+    "target": "管理快捷键方案，并在 VS Code 中自定义快捷键。",
+    "context": "Antigravity 2.33.0 快捷键设置页说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.scheme-title",
+    "source": "Keybinding Scheme",
+    "target": "快捷键方案",
+    "context": "Antigravity 2.33.0 快捷键方案分组标题及单选组无障碍标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.scheme-subtitle",
+    "source": "Choose between non-colliding VS Code defaults or standalone Antigravity chords.",
+    "target": "在不冲突的 VS Code 默认快捷键与独立的 Antigravity 组合键之间选择。",
+    "context": "Antigravity 2.33.0 快捷键方案分组说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.scheme-vscode",
+    "source": "VS Code Default",
+    "target": "VS Code 默认",
+    "context": "Antigravity 2.33.0 快捷键方案选项名称及其无障碍标签",
+    "selector": "[data-testid^=\"scheme-option-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.scheme-agy",
+    "source": "Antigravity (AGY) Style",
+    "target": "Antigravity（AGY）风格",
+    "context": "Antigravity 2.33.0 快捷键方案选项名称及其无障碍标签",
+    "selector": "[data-testid^=\"scheme-option-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.scheme-vscode-desc-macos",
+    "source": "Honors standard VS Code shortcuts without collisions (e.g. ⌘L Focus Input, ⌘⇧L New Conversation, ⌘⇧A Picker, ⌘⇧, Settings).",
+    "target": "遵循标准 VS Code 快捷键，不产生冲突（例如 ⌘L 聚焦输入框、⌘⇧L 新建会话、⌘⇧A 选择器、⌘⇧, 设置）。",
+    "context": "Antigravity 2.33.0 快捷键方案选项说明（macOS 按键写法）；按键保持原样，只翻译动作名",
+    "selector": "[data-testid^=\"scheme-option-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.scheme-vscode-desc-windows",
+    "source": "Honors standard VS Code shortcuts without collisions (e.g. Ctrl+L Focus Input, Ctrl+Shift+L New Conversation, Ctrl+Shift+A Picker, Ctrl+Shift+, Settings).",
+    "target": "遵循标准 VS Code 快捷键，不产生冲突（例如 Ctrl+L 聚焦输入框、Ctrl+Shift+L 新建会话、Ctrl+Shift+A 选择器、Ctrl+Shift+, 设置）。",
+    "context": "Antigravity 2.33.0 快捷键方案选项说明（Windows/Linux 按键写法）；按键保持原样，只翻译动作名",
+    "selector": "[data-testid^=\"scheme-option-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.scheme-agy-desc-macos",
+    "source": "Uses standalone Antigravity chords (e.g. ⌘I Focus Input, ⌘⇧O New Conversation, ⌘K Picker in chat, ⌘, Settings, ⌘[/] History). Replaces Go to Symbol (⌘⇧O) and Trigger Suggest (⌘I), and rebinds VS Code Settings to ⌘⌥,.",
+    "target": "使用独立的 Antigravity 组合键（例如 ⌘I 聚焦输入框、⌘⇧O 新建会话、⌘K 在会话中打开选择器、⌘, 设置、⌘[/] 历史记录）。会取代“转到符号”（⌘⇧O）和“触发建议”（⌘I）的原有快捷键，并将 VS Code 设置重新绑定到 ⌘⌥,。",
+    "context": "Antigravity 2.33.0 快捷键方案选项说明（macOS 按键写法）；按键保持原样，只翻译动作名",
+    "selector": "[data-testid^=\"scheme-option-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.scheme-agy-desc-windows",
+    "source": "Uses standalone Antigravity chords (e.g. Ctrl+I Focus Input, Ctrl+Shift+O New Conversation, Ctrl+K Picker in chat, Ctrl+, Settings, Ctrl+[/] History). Replaces Go to Symbol (Ctrl+Shift+O) and Trigger Suggest (Ctrl+I), and rebinds VS Code Settings to Ctrl+Alt+,.",
+    "target": "使用独立的 Antigravity 组合键（例如 Ctrl+I 聚焦输入框、Ctrl+Shift+O 新建会话、Ctrl+K 在会话中打开选择器、Ctrl+, 设置、Ctrl+[/] 历史记录）。会取代“转到符号”（Ctrl+Shift+O）和“触发建议”（Ctrl+I）的原有快捷键，并将 VS Code 设置重新绑定到 Ctrl+Alt+,。",
+    "context": "Antigravity 2.33.0 快捷键方案选项说明（Windows/Linux 按键写法）；按键保持原样，只翻译动作名",
+    "selector": "[data-testid^=\"scheme-option-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.customize-title",
+    "source": "Customize Shortcuts",
+    "target": "自定义快捷键",
+    "context": "Antigravity 2.33.0 自定义快捷键分组标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.customize-subtitle",
+    "source": "All active Antigravity shortcuts and user keybinding overrides are managed directly by VS Code.",
+    "target": "所有生效的 Antigravity 快捷键和用户自定义的快捷键覆盖项均由 VS Code 直接管理。",
+    "context": "Antigravity 2.33.0 自定义快捷键分组说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.vscode-keyboard-shortcuts",
+    "source": "VS Code Keyboard Shortcuts",
+    "target": "VS Code 键盘快捷键",
+    "context": "Antigravity 2.33.0 自定义快捷键卡片标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.inspect-prefix",
+    "source": "Inspect live bindings or record custom key chords filtered to",
+    "target": "查看实时绑定或录制自定义组合键，仅显示",
+    "context": "Antigravity 2.33.0 自定义快捷键卡片说明前半句；其后的 antigravity. 为内嵌代码，保持原样",
+    "selector": "div.p-4.flex.items-center.justify-between.gap-4 > div.flex.flex-col.gap-1.min-w-0 > span.text-xs.text-muted-foreground.leading-relaxed:has(> code)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.inspect-suffix",
+    "source": "commands.",
+    "target": "命令。",
+    "context": "Antigravity 2.33.0 自定义快捷键卡片说明后半句；其前的 antigravity. 为内嵌代码，保持原样",
+    "selector": "div.p-4.flex.items-center.justify-between.gap-4 > div.flex.flex-col.gap-1.min-w-0 > span.text-xs.text-muted-foreground.leading-relaxed:has(> code)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.shortcuts.terminal-select-all",
+    "source": "Terminal: Select All",
+    "target": "终端：全选",
+    "context": "Antigravity 2.33.0 快捷键列表中的终端全选命令名称",
+    "scope": "settings",
+    "selector": "[data-testid^=\"shortcut-row-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v233.ssh.sign-in-subtitle",
+    "source": "You're signing in on {0}. Your sign-in stays on that machine.",
+    "target": "您正在 {0} 上登录，登录信息仅保存在该机器上。",
+    "context": "Antigravity 2.33.0 SSH 远程窗口登录页副标题；主机名保持原值",
+    "selector": "[data-testid=\"ssh-sign-in-subtitle\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": ["[^\\n]+"],
+    "reviewed": true
+  },
+  {
+    "id": "v233.links.open-title",
+    "source": "Open {0} link?",
+    "target": "打开 {0} 链接？",
+    "context": "Antigravity 2.33.0 外部应用链接确认对话框标题；协议名保持原值",
+    "scope": "dialog",
+    "template": true,
+    "capturePatterns": ["[A-Za-z][A-Za-z0-9+.-]*"],
+    "reviewed": true
+  },
+  {
+    "id": "v233.links.always-open",
+    "source": "Always open",
+    "target": "始终打开",
+    "context": "Antigravity 2.33.0 外部应用链接确认对话框“始终打开”复选框前半句；其后的协议名为内嵌代码，保持原样",
+    "selector": "[data-testid=\"external-link-confirm-always\"] label > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.links.without-asking",
+    "source": "links without asking",
+    "target": "链接，无需询问",
+    "context": "Antigravity 2.33.0 外部应用链接确认对话框“始终打开”复选框后半句；其前的协议名为内嵌代码，保持原样",
+    "selector": "[data-testid=\"external-link-confirm-always\"] label > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.access.restricted",
+    "source": "Access restricted",
+    "target": "访问受限",
+    "context": "Antigravity 2.33.0 访问受限整页提示标题；其下的服务端说明保持原文",
+    "selector": "[data-testid=\"jetbox-access-blocked-screen\"] > div.text-xl",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.access.checking",
+    "source": "Checking access...",
+    "target": "正在检查访问权限...",
+    "context": "Antigravity 2.33.0 访问受限整页提示重试按钮检查中状态",
+    "selector": "[data-testid=\"jetbox-access-blocked-screen\"] > button",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v233.titlebar.toggle-vm",
+    "source": "Toggle Virtual Machine",
+    "target": "切换虚拟机",
+    "context": "Antigravity 2.33.0 标题栏虚拟机面板切换按钮及其工具提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v233.pdf.text-selection-enable",
+    "source": "Enable Text Selection",
+    "target": "启用文本选择",
+    "context": "Antigravity 2.33.0 PDF 工具栏文本选择按钮的标题与无障碍标签",
+    "selector": ".pdf-sdk-root.jetski-pdf-viewer-host [data-testid=\"pdf-floating-toolbar\"] [data-testid=\"toolbar-text-selection-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "reviewed": true
+  },
+  {
+    "id": "v233.pdf.text-selection-enable-tooltip",
+    "source": "Enable Text Selection",
+    "target": "启用文本选择",
+    "context": "Antigravity 2.33.0 PDF 工具栏文本选择按钮的悬停提示",
+    "selector": ".pdf-sdk-root.jetski-pdf-viewer-host [data-testid=\"pdf-floating-toolbar\"] [data-testid=\"toolbar-text-selection-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "data-tooltip",
+    "reviewed": true
+  },
+  {
+    "id": "v233.pdf.text-selection-disable",
+    "source": "Disable Text Selection",
+    "target": "停用文本选择",
+    "context": "Antigravity 2.33.0 PDF 工具栏文本选择按钮的标题与无障碍标签",
+    "selector": ".pdf-sdk-root.jetski-pdf-viewer-host [data-testid=\"pdf-floating-toolbar\"] [data-testid=\"toolbar-text-selection-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "reviewed": true
+  },
+  {
+    "id": "v233.pdf.text-selection-disable-tooltip",
+    "source": "Disable Text Selection",
+    "target": "停用文本选择",
+    "context": "Antigravity 2.33.0 PDF 工具栏文本选择按钮的悬停提示",
+    "selector": ".pdf-sdk-root.jetski-pdf-viewer-host [data-testid=\"pdf-floating-toolbar\"] [data-testid=\"toolbar-text-selection-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "data-tooltip",
+    "reviewed": true
+  },
+  {
+    "id": "v233.pdf.text-selection-menu",
+    "source": "Text Selection",
+    "target": "文本选择",
+    "context": "Antigravity 2.33.0 PDF 工具栏溢出菜单中文本选择项的无障碍标签",
+    "selector": ".pdf-sdk-root.jetski-pdf-viewer-host [data-testid=\"pdf-floating-toolbar\"] .toolbar-overflow-dropdown-item",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  }
+]

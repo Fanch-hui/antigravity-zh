@@ -2,7 +2,6 @@ import { validateApp, hasVerifiedFingerprint } from './app-info.mjs';
 import { appActivePortFile, discoverAppSession } from './active-session.mjs';
 import { runInjection } from './target-injection.mjs';
 import { watchActivePort } from './startup-wakeup.mjs';
-import { createColdStartRelauncher } from './cold-start.mjs';
 
 function beginSession(found, script, inject, { onReady, checkUi, onTiming, startedAt }) {
   const controller = new AbortController();
@@ -25,11 +24,8 @@ export async function watchApp(appPath, { script, signal, onReady = () => {}, on
   onTiming = () => {},
   interval = 2000, retryDelay = 10000, discover = discoverAppSession,
   validate = validateApp, inject = runInjection, workDir, userDataPath,
-  createWakeup = watchActivePort, relaunch } = {}) {
+  createWakeup = watchActivePort } = {}) {
   if (typeof script !== 'string' || !script.trim()) throw new Error('汉化脚本为空。');
-  // Only the real discovery path may restart the official app; injected discovery stays side-effect free.
-  relaunch ??= process.platform === 'darwin' && discover === discoverAppSession
-    ? createColdStartRelauncher(appPath, { validate, workDir, userDataPath }) : async () => null;
   const wakeup = createWakeup(appActivePortFile({ userDataPath }));
   let session = null;
   let checkedApp = null;
@@ -49,10 +45,7 @@ export async function watchApp(appPath, { script, signal, onReady = () => {}, on
           await stopSession(session);
           session = null;
         }
-        if (!found) {
-          checkedApp = null; blockedPid = null; retryAt = 0;
-          if (!session) await relaunch();
-        }
+        if (!found) { checkedApp = null; blockedPid = null; retryAt = 0; }
         if (found && found.pid !== checkedApp?.pid && found.pid !== blockedPid) {
           const startedAt = Date.now();
           onTiming({ stage: 'app-found', elapsedMs: 0 });

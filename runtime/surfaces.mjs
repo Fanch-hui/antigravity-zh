@@ -117,15 +117,37 @@ const protectedSelectors = [
   '[role="radiogroup"][aria-label="Available licenses"]',
   '[data-testid="persona-description"]',
   '[data-testid="plugin-source-caution-modal"] > .flex.items-start',
-  '[data-testid="plugin-source-caution-modal"] > ul > li'
+  '[data-testid="plugin-source-caution-modal"] > ul > li',
+  '[data-testid="inline-card-details"]',
+  '[data-testid="inline-card-risk"]',
+  '[data-testid="inline-card-error"]',
+  '[data-testid^="inline-card-option-"]',
+  '[data-testid="inline-card"][data-inline-card-state="answered"] > span.font-medium.break-words',
+  '[data-testid="inline-card"][data-inline-card-state="pending"] > span.break-words',
+  '[data-testid="inline-permission-error"]',
+  '[data-testid="subagent-permission-source"]',
+  '[data-testid="inline-permission-card"] p.m-0.text-sm.text-muted-foreground.leading-relaxed.break-words',
+  '[data-testid="model-selector-orchestrator-model"]',
+  '[data-testid="orchestrator-picker-row"]',
+  '[data-testid="orchestrator-picker-effort"]',
+  '[data-testid="orchestrator-model"] [id^="orchestrator-picker-value-"]',
+  '[data-testid="orchestrator-executor-model"] [id^="orchestrator-picker-value-"]',
+  '[data-testid^="marketplace-category-option-"]',
+  '[data-testid="marketplace-category-chip"]',
+  '[data-testid="plugins-nav-show-item"]',
+  '[data-testid="plugins-visibility-option"]',
+  '[data-testid="plugin-nav-items"] [data-entry-key]',
+  '[data-testid="plugins-submenu-item"]',
+  '[data-testid="image-strip-viewer-caption"]',
+  '[data-testid="planner-response-debug-error"]'
 ].join(',');
-const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"])';
+const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"]), [data-testid="inline-card"] [role="radiogroup"], [data-testid="inline-card"] [role="group"], [data-testid="subagent-permission-source"], [data-testid="plugin-sidebar-more-button"], [data-testid="image-strip-tile"], [data-testid="image-strip-viewer-thumbnail"], [data-testid="coordinator-worker-stop"]';
 const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"]';
 const scopes = {
   settings: settingsSelector,
   menu: '[role="menu"], [role="menuitem"], [role="option"], [role="listbox"], [data-testid="context-menu-popup"], [data-testid="menu-option-label"], [data-testid="menu-option-description"], [data-testid^="title-menu-bar"]',
   permission: '[data-testid^="permissions-"], [data-testid="declared-permissions-modal"], [data-testid="autonomous-mode-row"], [data-testid="unauthenticated-standalone-overlay"], .border-l-orange-500 p.font-medium, .border-l-orange-500 button[aria-label], .border-l-orange-500 .justify-start button',
-  'permission-request': '[data-testid="interaction-takeover-card"] > div > .outline-none.flex.flex-col.gap-2.no-focus-ring.no-focus-agent-input:has([data-testid="ask-question-header-text"] > .flex.flex-col.w-full.min-w-0.pb-1)',
+  'permission-request': '[data-testid="interaction-takeover-card"] > div > .outline-none.flex.flex-col.gap-2.no-focus-ring.no-focus-agent-input:has([data-testid="ask-question-header-text"] > .flex.flex-col.w-full.min-w-0.pb-1), [data-testid="inline-permission-card"]',
   changes: '[data-testid="file-diff-accordion-toggle"], [data-testid^="diff-view-mode-"], [data-testid="review-changes-loading"]',
   dialog: `[role="dialog"], [role="alertdialog"], .entrance-auth-panel, [data-testid="onboarding-brand-shell"], ${settingsSelector}`,
   notification: '[role="status"], [role="alert"], [data-testid="toast-notification"]',
@@ -185,7 +207,18 @@ const staticSurface = [
   '[data-testid="side-panel-new-tab-view"] .p-1 > .text-muted-foreground.text-sm.px-2',
   '[data-testid="side-panel-new-tab-view"] .flex-grow > .text-muted-foreground.px-3',
   '[data-testid^="new-tab-group-"]',
-  'span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums'
+  'span[data-screenshot-volatile].text-foreground.opacity-60.min-w-4.shrink-0.text-right.tabular-nums',
+  '[data-testid="customization-new-badge"]',
+  '[data-testid="marketplace-ranking-label"]',
+  '[data-testid="inline-permission-badge"]',
+  '[data-testid="inline-permission-unsandboxed-warning"]',
+  '[data-testid="inline-card-expiry"]',
+  '[data-testid="inline-card"][data-inline-card-state="superseded"]',
+  '[data-testid="inline-card"][data-inline-card-state="expired"] > div:first-child',
+  '[data-testid="inline-card"][data-inline-card-state="answered"] > span.text-muted-foreground',
+  '[data-testid="task-deadline-remaining"]',
+  '[data-testid="conversation-hover-card-kind"]',
+  '[data-testid="conversation-row-draft"]'
 ].join(',');
 const controls = 'button, label, select, option, [role="button"], [role="tab"], [role="checkbox"], [role="switch"], [role="menuitem"], [role="option"]';
 const commandMenu = {
@@ -231,6 +264,13 @@ const contentBoundaries = [
   { owner: '[data-testid="plugin-source-caution-modal"] > .flex.items-start', selector: '[data-testid="plugin-source-caution-modal"] > .flex.items-start span.inline-flex.rounded-full', kind: 'text' },
   { owner: '[data-testid="plugin-source-caution-modal"] > ul > li', selector: '[data-testid="plugin-source-caution-modal"] > ul > li span.inline-flex.rounded-full', kind: 'text' },
   { owner: '[data-testid^="bundle-card-"] > .min-w-0.flex.flex-col.gap-2', selector: '[data-testid^="bundle-card-"] > .min-w-0.flex.flex-col.gap-2 > .flex.items-center.gap-3.min-w-0 > .flex.items-center.gap-2.min-w-0 > span.inline-flex.rounded-full', kind: 'text' },
+  { owner: '[data-testid^="inline-card-option-"]', selector: '[data-testid^="inline-card-option-"] span.rounded-full.text-primary.shrink-0', kind: 'text' },
+  { owner: '[data-testid="inline-card"][data-inline-card-state="answered"] > span.font-medium.break-words', selector: '[data-testid="inline-card"][data-inline-card-state="answered"] > span.font-medium.break-words', kind: 'text' },
+  { owner: '[data-testid="inline-card-error"]', selector: '[data-testid="inline-card-error"]', kind: 'text' },
+  { owner: '[data-testid="model-selector-orchestrator-model"]', selector: '[data-testid="model-selector-orchestrator-model"]', kind: 'text' },
+  { owner: '[data-testid="orchestrator-model"] [id^="orchestrator-picker-value-"]', selector: '[data-testid="orchestrator-model"] [id^="orchestrator-picker-value-"] > span.min-w-0.truncate', kind: 'text' },
+  { owner: '[data-testid="orchestrator-executor-model"] [id^="orchestrator-picker-value-"]', selector: '[data-testid="orchestrator-executor-model"] [id^="orchestrator-picker-value-"] > span.min-w-0.truncate', kind: 'text' },
+  { owner: '[data-testid="marketplace-category-chip"]', selector: '[data-testid="marketplace-category-chip"] > button', kind: 'attribute', attributes: ['aria-label'] },
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

@@ -20,10 +20,72 @@ export function checkOwnedLabelCompatibility(source, nodes, closing) {
     return ranges;
   }
   function directlyRendered(range, node) {
-    if (node.start < range[0] || node.start >= range[1]) return false;
-    const prefix = source.slice(range[0], node.start);
-    return /^[\s\w$().!<>=&|?:-]*$/.test(prefix) && !/[\w$]\s*\(/.test(prefix)
-      && [...prefix].filter(char => char === '(').length === [...prefix].filter(char => char === ')').length;
+    let [start, end] = range;
+    const nodeEnd = closing(source, node.open, '(', ')') + 1;
+    if (node.start < start || nodeEnd <= node.start || nodeEnd > end) return false;
+    const skipString = (index, limit) => {
+      const quote = source[index];
+      while (++index < limit) {
+        if (source[index] === '\\') index++;
+        else if (quote === '`' && source[index] === '$' && source[index + 1] === '{') {
+          index = closing(source, index + 1, '{', '}');
+          if (index < 0) return limit;
+        } else if (source[index] === quote) return index;
+      }
+      return limit;
+    };
+    for (let step = 0; step < 32; step++) {
+      while (start < end && /\s/.test(source[start])) start++;
+      while (end > start && /\s/.test(source[end - 1])) end--;
+      if (source[start] === '(' && closing(source, start, '(', ')') === end - 1) {
+        start++; end--; continue;
+      }
+      let qIndex = -1, cIndex = -1, ternaryDepth = 0;
+      const ops = [];
+      for (let index = start; index < end; index++) {
+        const char = source[index];
+        if ('"\'`'.includes(char)) { index = skipString(index, end); continue; }
+        if ('([{'.includes(char)) {
+          index = closing(source, index, char, { '(': ')', '[': ']', '{': '}' }[char]);
+          if (index < 0) return false;
+          continue;
+        }
+        const pair = source.slice(index, index + 2);
+        if (char === '?' && pair !== '?.' && pair !== '??') {
+          if (qIndex < 0) qIndex = index;
+          ternaryDepth++;
+        } else if (char === ':' && ternaryDepth > 0) {
+          ternaryDepth--;
+          if (ternaryDepth === 0 && cIndex < 0) cIndex = index;
+        } else if (ternaryDepth === 0 && (pair === '&&' || pair === '||' || pair === '??')) {
+          ops.push({ pos: index, op: pair });
+          index++;
+        }
+      }
+      if (qIndex >= 0 && cIndex > qIndex) {
+        if (node.start > qIndex && nodeEnd <= cIndex) { start = qIndex + 1; end = cIndex; continue; }
+        if (node.start > cIndex) { start = cIndex + 1; continue; }
+        return false;
+      }
+      if (ops.length) {
+        let segStart = start, matched = false;
+        for (let i = 0; i <= ops.length; i++) {
+          const segEnd = i < ops.length ? ops[i].pos : end;
+          const nextOp = i < ops.length ? ops[i].op : '';
+          if (node.start >= segStart && nodeEnd <= segEnd) {
+            if (nextOp === '&&') return false;
+            start = segStart; end = segEnd; matched = true; break;
+          }
+          segStart = segEnd + 2;
+        }
+        if (matched) continue;
+        return false;
+      }
+      break;
+    }
+    return node.start >= start && nodeEnd <= end
+      && /^(?:[\w$]+(?:\.[\w$]+)*)?$/.test(source.slice(start, node.start).trim())
+      && !source.slice(nodeEnd, end).trim();
   }
   const shelves = nodes.filter(node => node.tag === 'section' && node.classes.has('gap-3'));
   const parents = nodes.filter(node => node.tag === 'div'

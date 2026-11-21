@@ -1,0 +1,752 @@
+[
+  {
+    "id": "v234.settings.input-box",
+    "source": "Input Box",
+    "target": "输入框",
+    "context": "Antigravity 2.34.0 常规设置页输入框分区标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.queued-messages",
+    "source": "Queued messages",
+    "target": "排队消息",
+    "context": "Antigravity 2.34.0 常规设置页排队消息设置标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.enter-to-send",
+    "source": "Enter to send",
+    "target": "按 Enter 发送",
+    "context": "Antigravity 2.34.0 常规设置页按 Enter 发送设置标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.send-message",
+    "source": "Send message",
+    "target": "发送消息",
+    "context": "Antigravity 2.34.0 常规设置页发送消息快捷键设置标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.send-message-desc",
+    "source": "Choose which key sends a message in the chat composer.",
+    "target": "选择在聊天输入框中用于发送消息的按键。",
+    "context": "Antigravity 2.34.0 常规设置页发送消息快捷键设置说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.send-message-cmd-enter",
+    "source": "Press Cmd+Enter to send, Enter for a new line.",
+    "target": "按 Cmd+Enter 发送，按 Enter 换行。",
+    "context": "Antigravity 2.34.0 常规设置页发送消息快捷键选项说明（macOS）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.send-message-ctrl-enter",
+    "source": "Press Ctrl+Enter to send, Enter for a new line.",
+    "target": "按 Ctrl+Enter 发送，按 Enter 换行。",
+    "context": "Antigravity 2.34.0 常规设置页发送消息快捷键选项说明（非 macOS）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.send-message-enter",
+    "source": "Press Enter to send, Shift+Enter for a new line.",
+    "target": "按 Enter 发送，按 Shift+Enter 换行。",
+    "context": "Antigravity 2.34.0 常规设置页发送消息快捷键选项说明（Enter）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.command-setup-script",
+    "source": "Command setup script",
+    "target": "命令初始化脚本",
+    "context": "Antigravity 2.34.0 设置页命令初始化脚本标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.setup-script",
+    "source": "Setup script",
+    "target": "初始化脚本",
+    "context": "Antigravity 2.34.0 云端项目设置页初始化脚本标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.enable-terminal-sandbox",
+    "source": "Enable terminal sandbox",
+    "target": "启用终端沙盒",
+    "context": "Antigravity 2.34.0 设置页启用终端沙盒标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.terminal-auto-execution",
+    "source": "Terminal command auto execution",
+    "target": "终端命令自动执行",
+    "context": "Antigravity 2.34.0 设置页终端命令自动执行标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.terminal-auto-execution-always-proceed",
+    "source": "Always Proceed",
+    "target": "自动执行",
+    "context": "Antigravity 2.34.0 终端命令自动执行下拉选项（句首大写设置标签关联）",
+    "scope": "settings",
+    "settingLabel": "Terminal command auto execution",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.default-workspace-vcs",
+    "source": "Default workspace VCS",
+    "target": "默认工作区版本控制系统",
+    "context": "Antigravity 2.34.0 常规设置页默认工作区版本控制系统标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.default-cog-repo",
+    "source": "Default Cog repository",
+    "target": "默认 Cog 仓库",
+    "context": "Antigravity 2.34.0 常规设置页默认 Cog 仓库标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.default-cog-branch",
+    "source": "Default Cog branch / ref",
+    "target": "默认 Cog 分支 / 引用",
+    "context": "Antigravity 2.34.0 常规设置页默认 Cog 分支与引用标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.sync-jj-worktrees",
+    "source": "Sync JJ worktrees to head",
+    "target": "将 JJ 工作树同步至最新版本",
+    "context": "Antigravity 2.34.0 常规设置页同步 JJ 工作树开关标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.file-reads",
+    "source": "File reads",
+    "target": "文件读取",
+    "context": "Antigravity 2.34.0 权限设置页文件读取标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.file-writes",
+    "source": "File writes",
+    "target": "文件写入",
+    "context": "Antigravity 2.34.0 权限设置页文件写入标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.terminal-commands",
+    "source": "Terminal commands",
+    "target": "终端命令",
+    "context": "Antigravity 2.34.0 权限设置页终端命令标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.commands-outside-sandbox",
+    "source": "Commands outside sandbox",
+    "target": "沙箱外命令",
+    "context": "Antigravity 2.34.0 权限设置页沙箱外命令标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.mcp-tools",
+    "source": "MCP tools",
+    "target": "MCP 工具",
+    "context": "Antigravity 2.34.0 权限设置页 MCP 工具标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.file-access-rules",
+    "source": "File access rules",
+    "target": "文件访问规则",
+    "context": "Antigravity 2.34.0 权限设置页文件访问规则标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.network-access-rules",
+    "source": "Network access rules",
+    "target": "网络访问规则",
+    "context": "Antigravity 2.34.0 权限设置页网络访问规则标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.tool-permissions",
+    "source": "Tool permissions",
+    "target": "工具权限",
+    "context": "Antigravity 2.34.0 权限设置页工具权限标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.security-preset",
+    "source": "Security preset",
+    "target": "安全预设",
+    "context": "Antigravity 2.34.0 权限设置页安全预设标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.permission-preset",
+    "source": "Permission preset",
+    "target": "权限预设",
+    "context": "Antigravity 2.34.0 权限设置页权限预设标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.enable-sandbox-mode",
+    "source": "Enable sandbox mode",
+    "target": "启用沙箱模式",
+    "context": "Antigravity 2.34.0 权限设置页启用沙箱模式标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.new-conversation-button",
+    "source": "New conversation button",
+    "target": "新建会话按钮",
+    "context": "Antigravity 2.34.0 常规设置页新建会话按钮默认行为标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.labs-experimental",
+    "source": "{0} (experimental)",
+    "target": "{0}（实验性）",
+    "context": "Antigravity 2.34.0 实验室设置页实验功能后缀标签",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.citc-workspace-type",
+    "source": "CitC workspace type",
+    "target": "CitC 工作区类型",
+    "context": "Antigravity 2.34.0 项目与工作区设置弹窗 CitC 工作区类型标签",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.orchestrator-title",
+    "source": "Orchestrator Settings",
+    "target": "Orchestrator 设置",
+    "context": "Antigravity 2.34.0 模型设置页 Orchestrator 分区标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.orchestrator-subtitle",
+    "source": "Choose the models Orchestrator uses. A larger, smarter orchestrator model with a faster, cheaper executor gives high quality for fewer tokens.",
+    "target": "选择 Orchestrator 使用的模型。将更强、更聪明的编排模型与更快、更经济的执行模型搭配使用，可在消耗更少 token 的同时保持高质量。",
+    "context": "Antigravity 2.34.0 模型设置页 Orchestrator 分区副标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.orchestrator-model",
+    "source": "Orchestrator Model",
+    "target": "Orchestrator 模型",
+    "context": "Antigravity 2.34.0 模型设置页 Orchestrator 模型标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.orchestrator-model-desc",
+    "source": "Plans the work, makes design decisions, and reviews the result. Pick a top-tier model. You can also pick one per conversation from the Orchestrator row in the model menu.",
+    "target": "负责规划任务、做出设计决策并审阅结果，建议选择顶级模型。您也可以在模型菜单的 Orchestrator 项中为单个对话单独选择。",
+    "context": "Antigravity 2.34.0 模型设置页 Orchestrator 模型说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.executor-model",
+    "source": "Executor Model",
+    "target": "执行模型",
+    "context": "Antigravity 2.34.0 模型设置页执行模型标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.executor-model-desc",
+    "source": "Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.",
+    "target": "负责执行计划：搜索、编辑、构建和测试，建议选择更快、更经济的模型。",
+    "context": "Antigravity 2.34.0 模型设置页执行模型说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.orchestrator-default",
+    "source": "Default",
+    "target": "默认",
+    "context": "Antigravity 2.34.0 Orchestrator 模型选择器未指定模型时的默认占位文案",
+    "scope": "settings",
+    "selector": "[data-testid=\"orchestrator-model\"] [id^=\"orchestrator-picker-value-\"] > span.min-w-0.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"orchestrator-model\"] [id^=\"orchestrator-picker-value-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.executor-default",
+    "source": "Default",
+    "target": "默认",
+    "context": "Antigravity 2.34.0 Executor 模型选择器未指定模型时的默认占位文案",
+    "scope": "settings",
+    "selector": "[data-testid=\"orchestrator-executor-model\"] [id^=\"orchestrator-picker-value-\"] > span.min-w-0.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"orchestrator-executor-model\"] [id^=\"orchestrator-picker-value-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.model.orchestrator-own-planner",
+    "source": "The Orchestrator's own planner",
+    "target": "Orchestrator 默认规划模型",
+    "context": "Antigravity 2.34.0 模型菜单中 Orchestrator 行未覆盖规划模型时的默认提示",
+    "scope": "menu",
+    "selector": "[data-testid=\"model-selector-orchestrator-model\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"model-selector-orchestrator-model\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.model.orchestrator-badge-desc",
+    "source": "Offloads routine steps to a faster executor. Same quality, fewer tokens used.",
+    "target": "将常规步骤交给更快的执行模型。同等质量，消耗更少 token。",
+    "context": "Antigravity 2.34.0 模型菜单中 Orchestrator 新增标记说明提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.model.thinking-effort",
+    "source": "Thinking effort",
+    "target": "思考强度",
+    "context": "Antigravity 2.34.0 模型菜单中思考强度子菜单标题",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.model.thinking-effort-info",
+    "source": "Controls how much time and quota the model spends reasoning before responding. Higher effort improves accuracy on hard problems, at the cost of slower responses and higher quota use.",
+    "target": "控制模型在回复前投入推理的时间与额度。更高的思考强度有助于提升难题准确率，但会减慢响应速度并消耗更多额度。",
+    "context": "Antigravity 2.34.0 模型菜单中思考强度提示框说明",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.model.thinking-effort-info-aria",
+    "source": "Controls how much time and quota the model spends reasoning before responding. Higher effort improves accuracy on hard problems, at the cost of slower responses and higher quota use.",
+    "target": "控制模型在回复前投入推理的时间与额度。更高的思考强度有助于提升难题准确率，但会减慢响应速度并消耗更多额度。",
+    "context": "Antigravity 2.34.0 模型菜单中思考强度信息图标无障碍标签",
+    "scope": "menu",
+    "selector": "[data-testid=\"model-selector-effort-info\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.telemetry-off-tooltip",
+    "source": "Telemetry is turned off for your account.",
+    "target": "您的账号已关闭遥测。",
+    "context": "Antigravity 2.34.0 账号设置页禁用遥测开关的提示文案",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.telemetry-off-desc",
+    "source": "When toggled on, {0} collects usage data to help Google enhance performance and features.\n\nTelemetry is turned off for your account. This means {1} does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts).",
+    "target": "开启后，{0} 将收集使用数据以帮助 Google 改进性能和功能。\n\n您的账号已关闭遥测。这意味着 {1} 不会收集您的任何提示词、内容或模型回复，但仍会收集常规使用模式（例如功能采用率和活跃用户数）。",
+    "context": "Antigravity 2.34.0 账号设置页强制关闭遥测时的完整说明",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+",
+      "1": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.onboarding.telemetry-off",
+    "source": "Telemetry is turned off for your account. {0} does not collect any of your prompts, content, or model responses but will still collect general usage patterns (e.g., feature adoption, active user counts).",
+    "target": "您的账号已关闭遥测。{0} 不会收集您的任何提示词、内容或模型回复，但仍会收集常规使用模式（例如功能采用率和活跃用户数）。",
+    "context": "Antigravity 2.34.0 引导页强制关闭遥测时的说明段落",
+    "scope": "dialog",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p.text-sm.text-muted-foreground.leading-normal",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.marketing-off-tooltip",
+    "source": "This setting is turned off for your account.",
+    "target": "您的账号已关闭此设置。",
+    "context": "Antigravity 2.34.0 账号设置页禁用营销邮件开关的提示文案",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.signing-out",
+    "source": "Signing out…",
+    "target": "正在退出登录…",
+    "context": "Antigravity 2.34.0 插件账号与 MCP 服务器退出登录中的按钮状态",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.disconnect-error",
+    "source": "Couldn't disconnect {0}: {1}",
+    "target": "无法断开 {0}：{1}",
+    "context": "Antigravity 2.34.0 断开远程插件或应用连接失败提示",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^:\\n]+",
+      "1": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.voice-elmo-desc",
+    "source": "Run Jetski Live on the ELMO composite voice actor.",
+    "target": "在 ELMO 复合语音角色上运行 Jetski Live。",
+    "context": "Antigravity 2.34.0 开发者语音设置页 ELMO Composite 语音引擎说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-1",
+    "source": "Select Sidebar Item 1",
+    "target": "选择侧栏第 1 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 1",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-2",
+    "source": "Select Sidebar Item 2",
+    "target": "选择侧栏第 2 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 2",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-3",
+    "source": "Select Sidebar Item 3",
+    "target": "选择侧栏第 3 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 3",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-4",
+    "source": "Select Sidebar Item 4",
+    "target": "选择侧栏第 4 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 4",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-5",
+    "source": "Select Sidebar Item 5",
+    "target": "选择侧栏第 5 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 5",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-6",
+    "source": "Select Sidebar Item 6",
+    "target": "选择侧栏第 6 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 6",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-7",
+    "source": "Select Sidebar Item 7",
+    "target": "选择侧栏第 7 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 7",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-8",
+    "source": "Select Sidebar Item 8",
+    "target": "选择侧栏第 8 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 8",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.sidebar-9",
+    "source": "Select Sidebar Item 9",
+    "target": "选择侧栏第 9 项",
+    "context": "Antigravity 2.34.0 快捷键设置页侧栏切换命令 9",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.conflict-readonly",
+    "source": "Conflicts with \"{0}\" ({1})",
+    "target": "与“{0}”冲突（{1}）",
+    "context": "Antigravity 2.34.0 快捷键录制器的只读快捷键冲突提示",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\"\\n]+",
+      "1": "(?:managed by application menu|reserved for sidebar switching)"
+    },
+    "captureMappings": {
+      "1": {
+        "managed by application menu": "由应用菜单管理",
+        "reserved for sidebar switching": "已保留用于侧栏切换"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.shortcuts.conflict-combined",
+    "source": "Conflicts with \"{0}\"; Conflicts with \"{1}\" ({2})",
+    "target": "与“{0}”冲突；与“{1}”冲突（{2}）",
+    "context": "Antigravity 2.34.0 快捷键录制器同时命中可改与只读快捷键时的冲突提示",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\"\\n]+",
+      "1": "[^\"\\n]+",
+      "2": "(?:managed by application menu|reserved for sidebar switching)"
+    },
+    "captureMappings": {
+      "2": {
+        "managed by application menu": "由应用菜单管理",
+        "reserved for sidebar switching": "已保留用于侧栏切换"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.marketplace.filter-plugins",
+    "source": "Filter plugins",
+    "target": "筛选插件",
+    "context": "Antigravity 2.34.0 市场页分类筛选按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"marketplace-filter-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.marketplace.category-heading",
+    "source": "Category",
+    "target": "分类",
+    "context": "Antigravity 2.34.0 市场页分类筛选菜单分组标题",
+    "scope": "menu",
+    "selector": "[data-testid=\"marketplace-filter-menu\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.marketplace.clear-category",
+    "source": "Clear category",
+    "target": "清除分类",
+    "context": "Antigravity 2.34.0 市场页已选分类标签的清除按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"marketplace-category-chip\"] > button",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"marketplace-category-chip\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.marketplace.most-popular-matches",
+    "source": "Most popular matches first",
+    "target": "优先显示最热门匹配项",
+    "context": "Antigravity 2.34.0 市场搜索结果排序说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"marketplace-ranking-label\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.marketplace.most-popular-first",
+    "source": "Most popular first",
+    "target": "优先显示最热门项",
+    "context": "Antigravity 2.34.0 市场列表排序说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"marketplace-ranking-label\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.marketplace.new-badge",
+    "source": "New",
+    "target": "新增",
+    "context": "Antigravity 2.34.0 市场卡片与自定义项上新标记",
+    "scope": "generic",
+    "selector": "[data-testid=\"customization-new-badge\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.connected-account",
+    "source": "Connected account",
+    "target": "已连接账号",
+    "context": "Antigravity 2.34.0 插件详情页未命名已连接账号的默认显示文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail\"] .p-3.rounded-md.border.text-foreground.flex.flex-col.gap-2 span.truncate",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.reconnect-account",
+    "source": "Reconnect account",
+    "target": "重新连接账号",
+    "context": "Antigravity 2.34.0 插件详情页未命名账号的重新连接按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail\"] button[aria-label=\"Reconnect account\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.disconnect-account",
+    "source": "Disconnect account",
+    "target": "断开账号连接",
+    "context": "Antigravity 2.34.0 插件详情页未命名账号的断开连接按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail\"] button[aria-label=\"Disconnect account\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.no-signin-required",
+    "source": "No sign-in required. This app is ready to use.",
+    "target": "无需登录，此应用已可直接使用。",
+    "context": "Antigravity 2.34.0 插件详情页免登录状态横幅说明",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.ui-plugins-heading",
+    "source": "UI plugins",
+    "target": "UI 插件",
+    "context": "Antigravity 2.34.0 插件详情页 UI 插件区块标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.ui-plugin-indexed",
+    "source": "UI Plugin {0}",
+    "target": "UI 插件 {0}",
+    "context": "Antigravity 2.34.0 插件详情页未命名 UI 插件的序号名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-extension-list\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.ui-plugin-sidepanel",
+    "source": "UI Plugin (SidePanel)",
+    "target": "UI 插件（侧边面板）",
+    "context": "Antigravity 2.34.0 插件详情弹窗侧边面板插件类型标签",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.stopped-empty",
+    "source": "This plugin is currently stopped. Events and stdout streams will appear here once started.",
+    "target": "此插件当前已停止。启动后，事件和标准输出流将显示在此处。",
+    "context": "Antigravity 2.34.0 插件侧边弹窗已停止状态说明",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.start-plugin",
+    "source": "Start Plugin",
+    "target": "启动插件",
+    "context": "Antigravity 2.34.0 插件侧边弹窗启动按钮",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.submenu-empty",
+    "source": "No plugins available",
+    "target": "没有可用的插件",
+    "context": "Antigravity 2.34.0 插件子菜单无可用插件提示",
+    "scope": "menu",
+    "selector": "[data-testid=\"plugins-submenu-empty\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.nav-options",
+    "source": "Plugins Options",
+    "target": "插件选项",
+    "context": "Antigravity 2.34.0 侧栏插件导航区更多操作按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugins-nav-more-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.sidebar-move-up",
+    "source": "Move Up",
+    "target": "上移",
+    "context": "Antigravity 2.34.0 侧栏插件项更多菜单上移操作",
+    "scope": "menu",
+    "selector": "[data-testid=\"plugin-sidebar-move-up-menu-item\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.sidebar-move-down",
+    "source": "Move Down",
+    "target": "下移",
+    "context": "Antigravity 2.34.0 侧栏插件项更多菜单下移操作",
+    "scope": "menu",
+    "selector": "[data-testid=\"plugin-sidebar-move-down-menu-item\"]",
+    "reviewed": true
+  }
+]

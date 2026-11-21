@@ -1,6 +1,6 @@
 # 项目长期目标
 
-为 Antigravity 独立桌面应用提供准确的简体中文界面，通过后台助手及独立启动入口接入。支持 macOS arm64 和 Windows x64；macOS 已适配 2.22.0、2.23.0、2.23.1、2.24.0、2.32.1、2.33.0，Windows x64 已实测 2.15.0。
+为 Antigravity 独立桌面应用提供准确的简体中文界面，通过后台助手及独立启动入口接入。支持 macOS arm64 和 Windows x64；macOS 已适配 2.22.0、2.23.0、2.23.1、2.24.0、2.32.1、2.33.0、2.34.0，Windows x64 已实测 2.15.0。
 
 开源仓库为 https://github.com/Fanch-hui/antigravity-zh，工具代码及贡献者译文采用 MIT 许可证。
 
@@ -29,6 +29,7 @@
 - src/ui-compatibility.mjs：新构建注入前核对自身静态界面的关键定位及内容保护结构，同一应用会话按页面来源复用结果。
 - src/ui-structure.mjs：读取静态 React 元素及属性，供兼容检查核对层级、样式和条件定位标记。
 - src/content-compatibility.mjs：核对浏览器自动补全、下载、语音设置、运行任务和自动化任务的动态内容保护结构。
+- src/v234-compatibility.mjs：核对 2.34 新增的内联卡片、内联权限、Orchestrator 选择器、市场分类筛选、侧栏插件导航与图片条查看器的内容保护结构。
 - src/app-page.mjs：统一维护已确认的主应用内部路由，供目标筛选、注入及静态检查共用。
 - src/windows/：Windows 原生检查、进程/调试通道发现及独立后台助手；与 macOS 共享词库和网页注入逻辑。
 - runtime/：仅在应用自身页面运行的网页翻译模块。
@@ -90,6 +91,7 @@
 - 2.31.2 调整了字号类、条件 data-testid 和 createElement.call 产物；兼容检查按稳定层级与内容来源核对，精确叶节点保护不依赖字号。侧问题标签页的前缀与动态名称、协调者错误详情、远程实例名及证书信息分开保护。
 - 2.32.1 移除市场组合包货架并改为云账号连接卡片，流光反馈拆分为 .shimmer-text-mask > .shimmer-text-content，多处字号与内边距类调整；兼容检查按实际存在的组合包卡片与云连接结构校验，会话导航卡片、已选智能体徽标、证书高级说明、插件账号、SSH 主机、LSP 符号及语音描述按精确边界与叶节点保护。
 - 2.33.0 删除 user-input-buttons-container 类，时间戳仍为 user-message-actions 直接子节点；组合包改为独立 bundles-page，审阅弹窗 plugin-source-caution-modal 的插件卡与成员行按内容保护，静态兼容检查同步核对。
+- 2.34.0 在市场内置分组 More Plugins 处引入加载骨架屏三元分支，directlyRendered 需逐层剥离顶层括号/三元/短路分支再校验直接渲染；内联权限卡片 inline-permission-card 与问答选项共用 permission-request 作用域，inline-permission-scope-* 须同 ask-question-option-text 一样限制仅允许 permission-request 的 self 词条；内联卡片详情/风险/选项/回答摘要、Orchestrator 模型与思考强度选择器、市场分类筛选项/标签、侧栏插件导航与图片条查看器说明均按精确选择器与 contentBoundaries 保护并纳入 src/v234-compatibility.mjs 校验。
 - `/onboarding` 壳层 `[data-testid="onboarding-brand-shell"]` 需保留在 `scopes.dialog`，其与横幅、设置页底部条款等包含多段文本或内嵌链接的容器须以精确 `selector` + `selectorMode: "self"` 分段匹配纯文本区段并保持链接顺序；`[role="radiogroup"][aria-label="Available licenses"]` 通过 `contentBoundary` 仅翻译 `Location: {0}`，防止通用词条渗入许可证名称。
 - 概览、新建标签页的非折叠区块标题（`span.agy-hover-label`）与空状态提示，以及会话列表右侧相对时间（`span[data-screenshot-volatile]`）位于按钮控件之外，需由 `staticSurface` 精确纳入并搭配 `self` 选择器隔离会话与文件名。
 - 2.15 使用旧版插件卡片、市场分组、详情和终端结构；旧版兼容以完整结构联合核对，正文、名称和插件内容保护与新版共存。

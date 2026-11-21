@@ -1,0 +1,1588 @@
+[
+  {
+    "id": "v234.sidebar.customize-title",
+    "source": "Customize Sidebar",
+    "target": "自定义侧栏",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗标题与按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-aria",
+    "source": "Customize Sidebar",
+    "target": "自定义侧栏",
+    "context": "Antigravity 2.34.0 自定义侧栏按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-sidebar-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.idle-conversations",
+    "source": "Idle Conversations",
+    "target": "空闲对话",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗空闲对话显示数量标签",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.only-when-status",
+    "source": "Only applies when grouped by status",
+    "target": "仅在按状态分组时生效",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗空闲对话禁用提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-5",
+    "source": "Show 5",
+    "target": "显示 5 条",
+    "context": "Antigravity 2.34.0 自定义侧栏空闲对话数量选项 5",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-idle-limit\"], [data-testid=\"customize-idle-limit-option-5\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-10",
+    "source": "Show 10",
+    "target": "显示 10 条",
+    "context": "Antigravity 2.34.0 自定义侧栏空闲对话数量选项 10",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-idle-limit\"], [data-testid=\"customize-idle-limit-option-10\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-all",
+    "source": "Show All",
+    "target": "显示全部",
+    "context": "Antigravity 2.34.0 自定义侧栏空闲对话数量选项全部",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-idle-limit\"], [data-testid=\"customize-idle-limit-option-all\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.group-repo",
+    "source": "Repo",
+    "target": "仓库",
+    "context": "Antigravity 2.34.0 自定义侧栏按仓库分组选项",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-group-by\"], [data-testid=\"customize-group-by-option-repo\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.group-none",
+    "source": "None",
+    "target": "不分组",
+    "context": "Antigravity 2.34.0 自定义侧栏不分组选项",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-group-by\"], [data-testid=\"customize-group-by-option-none\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.filters-heading",
+    "source": "Filters",
+    "target": "筛选",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗筛选分区标题",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-automation-conversations",
+    "source": "Show Automation Conversations",
+    "target": "显示自动化任务对话",
+    "context": "Antigravity 2.34.0 自定义侧栏显示自动化任务对话开关标签",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-automation-conversations-aria",
+    "source": "Show Automation Conversations",
+    "target": "显示自动化任务对话",
+    "context": "Antigravity 2.34.0 自定义侧栏显示自动化任务对话开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-filter-scheduled\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-plugin-conversations",
+    "source": "Show Plugin Conversations",
+    "target": "显示插件对话",
+    "context": "Antigravity 2.34.0 自定义侧栏显示插件对话开关标签",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-plugin-conversations-aria",
+    "source": "Show Plugin Conversations",
+    "target": "显示插件对话",
+    "context": "Antigravity 2.34.0 自定义侧栏显示插件对话开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-filter-plugins\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-group-by-label",
+    "source": "Group By",
+    "target": "分组依据",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗分组依据行标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-sidebar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-auto-pin-label",
+    "source": "Auto Pin",
+    "target": "自动置顶",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗自动置顶行标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-sidebar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-auto-pin-aria",
+    "source": "Auto Pin",
+    "target": "自动置顶",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗自动置顶开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-auto-pin\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-archived-only-label",
+    "source": "Archived Only",
+    "target": "仅已归档",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗仅显示已归档行标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-sidebar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-archived-only-aria",
+    "source": "Archived Only",
+    "target": "仅已归档",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗仅显示已归档开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-archived-only\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-subtitles-heading",
+    "source": "Subtitles",
+    "target": "副标题",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗副标题分区标题",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-sidebar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-decorations-heading",
+    "source": "Decorations",
+    "target": "附加标记",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗附加标记分区标题",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-sidebar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-group-by-aria",
+    "source": "Group By: {0}",
+    "target": "分组依据：{0}",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗分组按钮无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-group-by\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:Project|Workspace|Repo|Environment|Status|None)"
+    },
+    "captureMappings": {
+      "0": {
+        "Project": "项目",
+        "Workspace": "工作区",
+        "Repo": "仓库",
+        "Environment": "环境",
+        "Status": "状态",
+        "None": "不分组"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-idle-limit-aria",
+    "source": "Idle Conversations: {0}",
+    "target": "空闲对话：{0}",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗空闲对话数量按钮无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-idle-limit\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:Show 5|Show 10|Show All)"
+    },
+    "captureMappings": {
+      "0": {
+        "Show 5": "显示 5 条",
+        "Show 10": "显示 10 条",
+        "Show All": "显示全部"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.customize-subtitles-aria",
+    "source": "Show {0}",
+    "target": "显示{0}",
+    "context": "Antigravity 2.34.0 自定义侧栏弹窗副标题开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-subtitles\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:Worktree|Workspace|Workspace \\+ Worktree|Project|Project \\+ Worktree)"
+    },
+    "captureMappings": {
+      "0": {
+        "Worktree": "工作树",
+        "Workspace": "工作区",
+        "Workspace + Worktree": "工作区 + 工作树",
+        "Project": "项目",
+        "Project + Worktree": "项目 + 工作树"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.filter-and-sort",
+    "source": "Filter and Sort",
+    "target": "筛选与排序",
+    "context": "Antigravity 2.34.0 侧栏筛选与排序按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.filter-and-sort-aria",
+    "source": "Filter and Sort",
+    "target": "筛选与排序",
+    "context": "Antigravity 2.34.0 侧栏筛选与排序按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"filter-sort-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.last-activity",
+    "source": "Last Activity",
+    "target": "最近活动",
+    "context": "Antigravity 2.34.0 侧栏筛选菜单最近活动子菜单标题",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.any-time",
+    "source": "Any time",
+    "target": "任意时间",
+    "context": "Antigravity 2.34.0 侧栏最近活动筛选任意时间选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.n-days",
+    "source": "{0} days",
+    "target": "{0} 天内",
+    "context": "Antigravity 2.34.0 侧栏最近活动天数筛选选项",
+    "scope": "menu",
+    "selector": "[data-testid=\"filter-last-activity\"], [data-testid^=\"filter-last-activity-\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.manual-order",
+    "source": "Manual Order",
+    "target": "手动排序",
+    "context": "Antigravity 2.34.0 侧栏排序方式手动排序选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.pinned-section",
+    "source": "Pinned",
+    "target": "已置顶",
+    "context": "Antigravity 2.34.0 侧栏已置顶分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"pinned-section-header\"], [data-testid=\"section-header\"][data-title=\"Pinned\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.needs-input",
+    "source": "Needs Input",
+    "target": "等待输入",
+    "context": "Antigravity 2.34.0 侧栏状态分组等待输入标题",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.unread-group",
+    "source": "Unread",
+    "target": "未读",
+    "context": "Antigravity 2.34.0 侧栏状态分组未读标题",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-n-more",
+    "source": "Show {0} More",
+    "target": "再显示 {0} 条",
+    "context": "Antigravity 2.34.0 侧栏分组展开更多对话按钮",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.show-less",
+    "source": "Show Less",
+    "target": "收起",
+    "context": "Antigravity 2.34.0 侧栏分组收起更多对话按钮",
+    "scope": "generic",
+    "selector": "button",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.pin-entire-workspace",
+    "source": "Pin Entire Workspace",
+    "target": "置顶整个工作区",
+    "context": "Antigravity 2.34.0 侧栏对话右键菜单置顶整个工作区",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.pin-entire-project",
+    "source": "Pin Entire Project",
+    "target": "置顶整个项目",
+    "context": "Antigravity 2.34.0 侧栏对话右键菜单置顶整个项目",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.pin-workspace",
+    "source": "Pin Workspace",
+    "target": "置顶工作区",
+    "context": "Antigravity 2.34.0 侧栏分组菜单置顶工作区",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.unpin-workspace",
+    "source": "Unpin Workspace",
+    "target": "取消置顶工作区",
+    "context": "Antigravity 2.34.0 侧栏分组与对话菜单取消置顶工作区",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.pin-project",
+    "source": "Pin Project",
+    "target": "置顶项目",
+    "context": "Antigravity 2.34.0 侧栏分组菜单置顶项目",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.unpin-project",
+    "source": "Unpin Project",
+    "target": "取消置顶项目",
+    "context": "Antigravity 2.34.0 侧栏分组与对话菜单取消置顶项目",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.unsent-draft-aria",
+    "source": "Unsent draft",
+    "target": "未发送草稿",
+    "context": "Antigravity 2.34.0 侧栏对话行未发送草稿标记无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-row-draft\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.unsent-draft-title",
+    "source": "Unsent draft",
+    "target": "未发送草稿",
+    "context": "Antigravity 2.34.0 侧栏对话行未发送草稿标记悬停提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-row-draft\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.hover-card-scheduled",
+    "source": "Scheduled",
+    "target": "定时任务",
+    "context": "Antigravity 2.34.0 侧栏对话悬停卡片定时任务类型标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-hover-card-kind\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.hover-card-remote",
+    "source": "Remote",
+    "target": "远程",
+    "context": "Antigravity 2.34.0 侧栏对话悬停卡片远程类型标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-hover-card-kind\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.hover-card-scheduled-remote",
+    "source": "Scheduled · Remote",
+    "target": "定时任务 · 远程",
+    "context": "Antigravity 2.34.0 侧栏对话悬停卡片定时且远程类型标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-hover-card-kind\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.archive-toast-customize",
+    "source": "View archived in the sidebar (![tune](icon://tune) Customize Sidebar).",
+    "target": "在侧栏的 ![自定义侧栏](icon://tune) 自定义侧栏中查看已归档会话。",
+    "context": "Antigravity 2.34.0 归档会话后的通知提示（新版自定义侧栏入口）",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.sidebar.archive-toast-customize-fallback",
+    "source": "View archived in the sidebar (Customize Sidebar).",
+    "target": "在侧栏的“自定义侧栏”中查看已归档会话。",
+    "context": "Antigravity 2.34.0 归档会话后的纯文本通知提示",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.composer.send-immediately-title",
+    "source": "Messages now send immediately. Configure in",
+    "target": "消息现在会立即发送。前往",
+    "context": "Antigravity 2.34.0 输入框上方立即发送提示横幅标题前缀",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] span.whitespace-normal",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.composer.send-immediately-settings-link",
+    "source": "settings",
+    "target": "设置",
+    "context": "Antigravity 2.34.0 输入框上方立即发送提示横幅中的设置链接按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] span.whitespace-nowrap > button",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.composer.send-immediately-body",
+    "source": "Instead of queueing, try asking the agent to do something after the current task.",
+    "target": "除了排队外，您也可以直接让智能体在当前任务完成后再执行某项操作。",
+    "context": "Antigravity 2.34.0 输入框上方立即发送提示横幅正文",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] .flex.flex-col.gap-2",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.loading-older",
+    "source": "Loading older messages…",
+    "target": "正在加载更早的消息…",
+    "context": "Antigravity 2.34.0 会话顶部历史消息加载状态胶囊",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.searching-older",
+    "source": "Searching older messages…",
+    "target": "正在搜索更早的消息…",
+    "context": "Antigravity 2.34.0 会话顶部历史消息搜索状态胶囊",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.load-older-retry-pill",
+    "source": "Couldn't load older messages · Retry",
+    "target": "无法加载更早的消息 · 重试",
+    "context": "Antigravity 2.34.0 会话顶部历史消息加载失败重试胶囊",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.load-older-retry-sr",
+    "source": "Couldn't load older messages — retry",
+    "target": "无法加载更早的消息 — 重试",
+    "context": "Antigravity 2.34.0 会话顶部历史消息加载失败屏幕阅读器按钮文案",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.no-messages-last-steps-pill",
+    "source": "No messages in last {0} steps · Load more",
+    "target": "最近 {0} 步中没有消息 · 加载更多",
+    "context": "Antigravity 2.34.0 会话顶部历史消息胶囊无可见消息提示",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.no-messages-last-steps-sr",
+    "source": "No messages in last {0} steps — load older",
+    "target": "最近 {0} 步中没有消息 — 加载更早消息",
+    "context": "Antigravity 2.34.0 会话顶部历史消息屏幕阅读器按钮无可见消息提示",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.showing-aria",
+    "source": "{0}, showing {1} of {2}",
+    "target": "{0}，当前显示 {1}/{2}",
+    "context": "Antigravity 2.34.0 历史消息加载按钮无障碍进度标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:Searching older messages…|Loading older messages…|Couldn't load older messages, retry|Load older messages|No more older messages)",
+      "1": "[0-9]+",
+      "2": "[0-9]+"
+    },
+    "captureMappings": {
+      "0": {
+        "Searching older messages…": "正在搜索更早的消息…",
+        "Loading older messages…": "正在加载更早的消息…",
+        "Couldn't load older messages, retry": "无法加载更早的消息，点击重试",
+        "Load older messages": "加载更早的消息",
+        "No more older messages": "没有更早的消息了"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.showing-no-messages-aria",
+    "source": "No messages in last {0} steps, load older, showing {1} of {2}",
+    "target": "最近 {0} 步中没有消息，点击加载更早消息，当前显示 {1}/{2}",
+    "context": "Antigravity 2.34.0 历史消息加载按钮无可见消息无障碍标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[0-9]+",
+      "2": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.announce-loaded",
+    "source": "Loaded older messages",
+    "target": "已加载更早的消息",
+    "context": "Antigravity 2.34.0 历史消息加载完成屏幕阅读器播报",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.announce-no-visible",
+    "source": "No visible messages in last {0} steps. Activate Load older messages to continue.",
+    "target": "最近 {0} 步中没有可见消息。请触发“加载更早的消息”以继续。",
+    "context": "Antigravity 2.34.0 历史消息无可见内容屏幕阅读器播报",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.history.announce-error",
+    "source": "Couldn't load older messages. Try again.",
+    "target": "无法加载更早的消息，请重试。",
+    "context": "Antigravity 2.34.0 历史消息加载失败屏幕阅读器播报",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.add-note",
+    "source": "Add note",
+    "target": "添加备注",
+    "context": "Antigravity 2.34.0 内联交互卡片添加备注按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-add-note\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.in-chat",
+    "source": "In chat",
+    "target": "在对话中回复",
+    "context": "Antigravity 2.34.0 内联交互卡片与权限卡片切换到对话回复按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-in-chat\"], [data-testid=\"inline-permission-in-chat\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.approval-note-placeholder",
+    "source": "Add a note or condition...",
+    "target": "添加备注或条件...",
+    "context": "Antigravity 2.34.0 内联审批卡片备注输入框占位提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-approval-note\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.other-answer-aria",
+    "source": "Other answer",
+    "target": "其他回答",
+    "context": "Antigravity 2.34.0 内联问答卡片自定义输入框无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-write-in\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.other-answer-placeholder",
+    "source": "Other (write your answer)",
+    "target": "其他（请输入您的回答）",
+    "context": "Antigravity 2.34.0 内联问答卡片自定义输入框占位提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-write-in\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.select-multi",
+    "source": "Select one or more options",
+    "target": "可选择一个或多个选项",
+    "context": "Antigravity 2.34.0 内联多选问答卡片提示文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"] div.text-xs.text-muted-foreground.px-0\\.5",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.recommended",
+    "source": "Recommended",
+    "target": "推荐",
+    "context": "Antigravity 2.34.0 内联问答卡片选项中的推荐徽标",
+    "scope": "generic",
+    "selector": "[data-testid^=\"inline-card-option-\"] span.rounded-full.text-primary.shrink-0",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"inline-card-option-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.answered-prefix",
+    "source": "Answered:",
+    "target": "已回答：",
+    "context": "Antigravity 2.34.0 已完成内联问答卡片前缀标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"][data-inline-card-state=\"answered\"] > span.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.answered-fallback",
+    "source": "Answered",
+    "target": "已回答",
+    "context": "Antigravity 2.34.0 已完成内联交互卡片无摘要时的默认状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"][data-inline-card-state=\"answered\"] > span.font-medium.break-words",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"inline-card\"][data-inline-card-state=\"answered\"] > span.font-medium.break-words",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.resolved-in-chat",
+    "source": "Resolved in chat",
+    "target": "已在对话中处理",
+    "context": "Antigravity 2.34.0 已在对话中处理的内联交互卡片状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"][data-inline-card-state=\"answered\"] > span.font-medium.break-words",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"inline-card\"][data-inline-card-state=\"answered\"] > span.font-medium.break-words",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.retry-requested",
+    "source": "Retry requested",
+    "target": "已请求重试",
+    "context": "Antigravity 2.34.0 已请求重试的内联交互卡片状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"][data-inline-card-state=\"answered\"] > span.font-medium.break-words",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"inline-card\"][data-inline-card-state=\"answered\"] > span.font-medium.break-words",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.superseded-skipped",
+    "source": "Skipped",
+    "target": "已跳过",
+    "context": "Antigravity 2.34.0 已跳过的内联交互卡片状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"][data-inline-card-state=\"superseded\"] > span",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.superseded-replaced",
+    "source": "Replaced by newer request",
+    "target": "已被更新的请求替代",
+    "context": "Antigravity 2.34.0 被新请求替代的内联交互卡片状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"][data-inline-card-state=\"superseded\"] > span",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.expired",
+    "source": "Expired · Action not taken",
+    "target": "已过期 · 未执行操作",
+    "context": "Antigravity 2.34.0 已过期内联交互卡片提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"][data-inline-card-state=\"expired\"] span",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.ask-to-retry",
+    "source": "Ask to retry",
+    "target": "请求重试",
+    "context": "Antigravity 2.34.0 已过期内联交互卡片请求重试按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-retry\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.failed-send-response",
+    "source": "Failed to send response: {0}",
+    "target": "发送回复失败：{0}",
+    "context": "Antigravity 2.34.0 内联交互卡片提交失败错误提示；保留原始错误详情",
+    "scope": "notification",
+    "selector": "[data-testid=\"inline-card-error\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"inline-card-error\"]",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.announce-skipped",
+    "source": "Skipped {0}",
+    "target": "已跳过 {0}",
+    "context": "Antigravity 2.34.0 跳过内联交互卡片时的屏幕阅读器播报",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-card.announce-sent",
+    "source": "Sent response: {0}",
+    "target": "已发送回复：{0}",
+    "context": "Antigravity 2.34.0 提交内联交互卡片回复时的屏幕阅读器播报",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.badge",
+    "source": "Runtime permission",
+    "target": "运行时权限",
+    "context": "Antigravity 2.34.0 内联权限卡片顶部运行时权限徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-badge\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.scope-radiogroup-aria",
+    "source": "Permission approval scope",
+    "target": "权限批准范围",
+    "context": "Antigravity 2.34.0 内联权限卡片授权范围单选组无障碍标签",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [role=\"radiogroup\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.yes-allow-conversation",
+    "source": "Yes, allow for this conversation",
+    "target": "是，在本次对话中允许",
+    "context": "Antigravity 2.34.0 权限请求授权范围选项（自定义权限当前对话生效）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] > span.text-compact.leading-5.break-words.flex-1.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.allow-for-conversation",
+    "source": "Allow for conversation",
+    "target": "本对话内允许",
+    "context": "Antigravity 2.34.0 内联权限卡片主确认按钮（当前对话范围）",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-allow\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.always-allow",
+    "source": "Always allow",
+    "target": "始终允许",
+    "context": "Antigravity 2.34.0 内联权限卡片主确认按钮（全局范围）",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-allow\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.allow-in-project",
+    "source": "Allow in project",
+    "target": "本项目内允许",
+    "context": "Antigravity 2.34.0 内联权限卡片主确认按钮（项目范围）",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-allow\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.allow-in-workspace",
+    "source": "Allow in workspace",
+    "target": "本工作区内允许",
+    "context": "Antigravity 2.34.0 内联权限卡片主确认按钮（工作区范围）",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-allow\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.deny-note-placeholder",
+    "source": "Tell the agent what to do instead...",
+    "target": "告诉智能体接下来该怎么做...",
+    "context": "Antigravity 2.34.0 内联权限卡片拒绝原因输入框占位提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-deny-note\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.inline-perm.deny-with-note",
+    "source": "Deny with note",
+    "target": "附备注拒绝",
+    "context": "Antigravity 2.34.0 内联权限卡片附带说明拒绝按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-add-note\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.chat.setup-my-env",
+    "source": "Set up my environment",
+    "target": "配置我的环境",
+    "context": "Antigravity 2.34.0 云端环境配置建议快捷按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"suggested-action-row-cloud-env-setup\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.chat.dismiss-suggestion",
+    "source": "Dismiss suggestion",
+    "target": "忽略建议",
+    "context": "Antigravity 2.34.0 建议操作行的忽略按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"suggested-action-dismiss-cloud-env-setup\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.chat.reply-menu",
+    "source": "Reply",
+    "target": "回复",
+    "context": "Antigravity 2.34.0 智能体消息右键菜单回复操作",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.chat.breadcrumb-aria",
+    "source": "Breadcrumb",
+    "target": "面包屑导航",
+    "context": "Antigravity 2.34.0 顶部面包屑导航区域无障碍标签",
+    "scope": "generic",
+    "selector": "nav[aria-label=\"Breadcrumb\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.chat.breadcrumb-new-convo-desc",
+    "source": "Opens the New Conversation screen for this {0}",
+    "target": "打开此{0}的新建对话页面",
+    "context": "Antigravity 2.34.0 顶部面包屑工作区或项目段的辅助说明",
+    "scope": "generic",
+    "selector": "nav span[hidden]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:workspace|project)"
+    },
+    "captureMappings": {
+      "0": {
+        "workspace": "工作区",
+        "project": "项目"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.chat.breadcrumb-edit-title-desc",
+    "source": "Edits the conversation title",
+    "target": "编辑对话标题",
+    "context": "Antigravity 2.34.0 顶部面包屑对话标题段的辅助说明",
+    "scope": "generic",
+    "selector": "nav span[hidden]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.links.opens-external",
+    "source": "(opens in external browser)",
+    "target": "（在外部浏览器中打开）",
+    "context": "Antigravity 2.34.0 外部链接辅助提示文案",
+    "scope": "generic",
+    "selector": "a.text-link > span.sr-only[data-find-ignore=\"true\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.links.opens-new-tab",
+    "source": "(opens in a new tab)",
+    "target": "（在新标签页中打开）",
+    "context": "Antigravity 2.34.0 新标签页链接辅助提示文案",
+    "scope": "generic",
+    "selector": "a.text-link > span.sr-only[data-find-ignore=\"true\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.links.cmd-click",
+    "source": "Cmd+click to open",
+    "target": "按住 Cmd 并点击以打开",
+    "context": "Antigravity 2.34.0 编辑器内链接悬停提示（macOS）",
+    "scope": "generic",
+    "selector": "a[title=\"Cmd+click to open\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v234.links.ctrl-click",
+    "source": "Ctrl+click to open",
+    "target": "按住 Ctrl 并点击以打开",
+    "context": "Antigravity 2.34.0 编辑器内链接悬停提示（非 macOS）",
+    "scope": "generic",
+    "selector": "a[title=\"Ctrl+click to open\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v234.media.failed-load",
+    "source": "Failed to load media",
+    "target": "无法加载媒体内容",
+    "context": "Antigravity 2.34.0 媒体预览弹窗加载失败默认提示",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.pdf.failed-load-page",
+    "source": "Failed to load page {0}: {1}",
+    "target": "第 {0} 页加载失败：{1}",
+    "context": "Antigravity 2.34.0 PDF 阅读器单页渲染失败提示；保留原始错误详情",
+    "scope": "generic",
+    "selector": ".pdf-sdk-root.jetski-pdf-viewer-host",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[\\s\\S]+"
+    },
+    "captureMappings": {
+      "1": {
+        "Unknown error": "未知错误"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.diff.line-mapping-title",
+    "source": "Line {0} → {1}",
+    "target": "第 {0} 行 → 第 {1} 行",
+    "context": "Antigravity 2.34.0 代码差异装订线行号映射提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"code-gutter-diff\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.terminal.selection-side-question",
+    "source": "Side Question",
+    "target": "附加问题",
+    "context": "Antigravity 2.34.0 终端选区浮层发起附加问题按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"terminal-selection-popup-side-question-button\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.vcs.commit-placeholder",
+    "source": "Describe your changes",
+    "target": "描述您的更改",
+    "context": "Antigravity 2.34.0 提交更改弹窗消息输入框占位提示（非自动生成模式）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"vcs-commit-message\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.automation.weekdays",
+    "source": "Weekdays",
+    "target": "工作日",
+    "context": "Antigravity 2.34.0 自动化任务计划摘要中的工作日频次标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-schedule-value\"] span.font-semibold, [data-testid=\"sidecar-detail\"] span.font-semibold",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.deadline.seconds-left",
+    "source": "{0}s left",
+    "target": "剩余 {0} 秒",
+    "context": "Antigravity 2.34.0 任务或交互卡片剩余秒数倒计时",
+    "scope": "generic",
+    "selector": "[data-testid=\"task-deadline-remaining\"], [data-testid=\"inline-card-expiry\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.deadline.minutes-left",
+    "source": "{0}m left",
+    "target": "剩余 {0} 分钟",
+    "context": "Antigravity 2.34.0 任务或交互卡片剩余分钟数倒计时",
+    "scope": "generic",
+    "selector": "[data-testid=\"task-deadline-remaining\"], [data-testid=\"inline-card-expiry\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.deadline.hours-left",
+    "source": "{0}h left",
+    "target": "剩余 {0} 小时",
+    "context": "Antigravity 2.34.0 任务剩余小时数倒计时",
+    "scope": "generic",
+    "selector": "[data-testid=\"task-deadline-remaining\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.deadline.hours-minutes-left",
+    "source": "{0}h {1}m left",
+    "target": "剩余 {0} 小时 {1} 分钟",
+    "context": "Antigravity 2.34.0 任务剩余小时和分钟倒计时",
+    "scope": "generic",
+    "selector": "[data-testid=\"task-deadline-remaining\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.deadline.days-hours-minutes-left",
+    "source": "{0}d {1}h {2}m left",
+    "target": "剩余 {0} 天 {1} 小时 {2} 分钟",
+    "context": "Antigravity 2.34.0 任务剩余天、小时和分钟倒计时",
+    "scope": "generic",
+    "selector": "[data-testid=\"task-deadline-remaining\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[0-9]+",
+      "2": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.status.waiting-timer-deadline",
+    "source": "Waiting for timer · {0} left",
+    "target": "等待计时器 · 剩余 {0}",
+    "context": "Antigravity 2.34.0 空闲状态栏等待单个计时器并附带倒计时",
+    "scope": "generic",
+    "selector": "[data-testid=\"idle-status-text\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:[0-9]+d [0-9]+h [0-9]+m|[0-9]+h [0-9]+m|[0-9]+[hms])"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.status.waiting-timers-deadline",
+    "source": "Waiting for {0} timers · {1} left",
+    "target": "等待 {0} 个计时器 · 剩余 {1}",
+    "context": "Antigravity 2.34.0 空闲状态栏等待多个计时器并附带倒计时",
+    "scope": "generic",
+    "selector": "[data-testid=\"idle-status-text\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "(?:[0-9]+d [0-9]+h [0-9]+m|[0-9]+h [0-9]+m|[0-9]+[hms])"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.allowed-badge",
+    "source": "Allowed ✓",
+    "target": "已允许 ✓",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片已授予徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.missing-badge",
+    "source": "Missing",
+    "target": "未授予",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片未授予徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.waiting-badge",
+    "source": "Waiting…",
+    "target": "等待中…",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片等待授权徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.needs-relaunch-badge",
+    "source": "Needs relaunch",
+    "target": "需要重启",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片需要重启应用徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.open-system-settings",
+    "source": "Open System Settings ↗",
+    "target": "打开系统设置 ↗",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片打开系统设置按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.reopen-arrow",
+    "source": "Reopen ↗",
+    "target": "重新打开 ↗",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片重新打开系统设置按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.open-accessibility-aria",
+    "source": "Open Accessibility settings",
+    "target": "打开辅助功能设置",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片打开辅助功能设置无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid^=\"computer-permissions-open-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.open-screen-recording-aria",
+    "source": "Open Screen Recording settings",
+    "target": "打开录屏设置",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片打开录屏设置无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid^=\"computer-permissions-open-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.reopen-accessibility-aria",
+    "source": "Reopen Accessibility settings",
+    "target": "重新打开辅助功能设置",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片重新打开辅助功能设置无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid^=\"computer-permissions-open-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.reopen-screen-recording-aria",
+    "source": "Reopen Screen Recording settings",
+    "target": "重新打开录屏设置",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片重新打开录屏设置无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid^=\"computer-permissions-open-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.accessibility-settings-aria",
+    "source": "Accessibility settings",
+    "target": "辅助功能设置",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片辅助功能设置按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid^=\"computer-permissions-open-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.screen-recording-settings-aria",
+    "source": "Screen Recording settings",
+    "target": "录屏设置",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片录屏设置按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid^=\"computer-permissions-open-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.relaunch-to-finish",
+    "source": "Relaunch {0} to finish Screen Recording.",
+    "target": "重新启动 {0} 以完成录屏权限生效。",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片重启完成录屏授权提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "captureMappings": {
+      "0": {
+        "the app": "应用"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.needs-permissions",
+    "source": "{0} needs {1} to use your computer.",
+    "target": "{0}需要{1}权限才能使用您的电脑。",
+    "context": "Antigravity 2.34.0 macOS 电脑权限卡片缺少权限总提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+",
+      "1": "(?:Accessibility|Screen Recording|both)"
+    },
+    "captureMappings": {
+      "0": {
+        "The app": "应用"
+      },
+      "1": {
+        "Accessibility": "辅助功能",
+        "Screen Recording": "录屏",
+        "both": "辅助功能与录屏"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-turn-on",
+    "source": "In System Settings, turn on",
+    "target": "在“系统设置”中开启",
+    "context": "Antigravity 2.34.0 macOS 电脑权限引导段落前缀（含辅助小窗）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-drag-in",
+    "source": ". If it isn't in the list, drag it in from the small window next to System Settings.",
+    "target": "。如果它不在列表中，请将其从系统设置旁的小窗口拖入。",
+    "context": "Antigravity 2.34.0 macOS 电脑权限引导段落后缀（含辅助小窗）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-click-plus",
+    "source": "In System Settings, click",
+    "target": "在“系统设置”中点击",
+    "context": "Antigravity 2.34.0 macOS 电脑权限引导段落前缀（手动添加）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-choose",
+    "source": ", choose",
+    "target": "，选择",
+    "context": "Antigravity 2.34.0 macOS 电脑权限引导段落中间连接段（手动添加）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-then-turn-on",
+    "source": ", then turn it on.",
+    "target": "，然后开启它。",
+    "context": "Antigravity 2.34.0 macOS 电脑权限引导段落后缀（手动添加）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-stale-drag-in-already-on",
+    "source": ". If it isn't in the list, drag it in from the small window next to System Settings. Already on? Select",
+    "target": "。如果它不在列表中，请将其从系统设置旁的小窗口拖入。已经开启？请选中",
+    "context": "Antigravity 2.34.0 macOS 电脑权限引导段落与超时提示合并文本段（含辅助小窗）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-stale-turn-on-already-on",
+    "source": ", then turn it on. Already on? Select",
+    "target": "，然后开启它。已经开启？请选中",
+    "context": "Antigravity 2.34.0 macOS 电脑权限引导段落与超时提示合并文本段（手动添加）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-stale-already-on",
+    "source": "Already on? Select",
+    "target": "已经开启？请选中",
+    "context": "Antigravity 2.34.0 macOS 电脑权限等待超时重试指引前缀",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-stale-click-minus",
+    "source": ", click",
+    "target": "，点击",
+    "context": "Antigravity 2.34.0 macOS 电脑权限等待超时重试指引中间段",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-stale-drag-back",
+    "source": ", then drag it back in from the small window.",
+    "target": "，然后再从旁边的小窗口重新拖入。",
+    "context": "Antigravity 2.34.0 macOS 电脑权限等待超时重试指引后缀（含辅助小窗）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-stale-then-click",
+    "source": ", then click",
+    "target": "，然后点击",
+    "context": "Antigravity 2.34.0 macOS 电脑权限等待超时重试指引中间段（手动添加）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.macos.guide-stale-add-again",
+    "source": "and add it again.",
+    "target": "重新添加。",
+    "context": "Antigravity 2.34.0 macOS 电脑权限等待超时重试指引后缀（手动添加）",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] span[role=\"status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.agents-pane.screen-locked",
+    "source": "Screen locked: agents can't use this Mac until you unlock it",
+    "target": "屏幕已锁定：在您解锁之前，智能体无法使用此 Mac",
+    "context": "Antigravity 2.34.0 Agents 预览面板锁屏警告横幅",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.agents-pane.working-preview-unavailable",
+    "source": "{0} {1} working, live preview unavailable",
+    "target": "{0} 个{1}正在工作，实时预览暂不可用",
+    "context": "Antigravity 2.34.0 Agents 预览面板实时预览不可用时的空状态提示",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] [data-agy-empty-working]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "agents?"
+    },
+    "captureMappings": {
+      "1": {
+        "agent": "智能体",
+        "agents": "智能体"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.agents-pane.connecting-preview",
+    "source": "Connecting to the live preview…",
+    "target": "正在连接实时预览…",
+    "context": "Antigravity 2.34.0 Agents 预览面板连接中状态提示",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] [data-agy-empty-working]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.agents-pane.computer-status-unavailable",
+    "source": "Computer · Live preview unavailable",
+    "target": "电脑 · 实时预览暂不可用",
+    "context": "Antigravity 2.34.0 Agents 预览面板电脑状态徽标（预览不可用）",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] [data-agy-chip=\"computer:status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v234.agents-pane.computer-status-unavailable-detail",
+    "source": "Computer · Live preview unavailable · {0}",
+    "target": "电脑 · 实时预览暂不可用 · {0}",
+    "context": "Antigravity 2.34.0 Agents 预览面板电脑状态徽标（附带不可用原因）",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] [data-agy-chip=\"computer:status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "captureMappings": {
+      "0": {
+        "not installed": "未安装"
+      }
+    },
+    "reviewed": true
+  }
+]

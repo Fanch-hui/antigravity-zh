@@ -145,3 +145,24 @@ test('bundle shelf translates only its fixed description and numeric result coun
   }
   dom.window.close();
 });
+
+test('2.33/2.34 text-lg marketplace headings translate fixed sections and keep dynamic shelves untouched', () => {
+  const dom = new JSDOM(`<body><div data-testid="customizations-marketplace"><div class="flex flex-col gap-10">
+    <section id="fixed-lg" aria-label="More Plugins" class="flex flex-col gap-3">
+      <div class="flex flex-col gap-1 px-3"><h2 class="text-lg font-medium text-foreground">More Plugins</h2><p class="text-sm text-muted-foreground">Explore other marketplace customizations</p></div>
+    </section>
+    <section id="dyn-lg" aria-label="More Plugins" class="flex flex-col gap-3">
+      <div class="flex flex-col gap-1 px-3"><h2 class="text-lg font-medium text-foreground">More Plugins</h2><p class="text-sm text-muted-foreground">Explore other marketplace customizations</p></div>
+    </section>
+  </div></div></body>`, { url: 'https://127.0.0.1:42000/', runScripts: 'outside-only' });
+  const doc = dom.window.document;
+  attachFibers(doc.querySelector('[data-testid="customizations-marketplace"] > div'), [
+    { id: 'fixed-lg' }, { id: 'dyn-lg', dynamic: true, key: 'more' },
+  ]);
+  dom.window.eval(script);
+  assert.equal(doc.querySelector('#fixed-lg h2').textContent, '更多插件');
+  assert.equal(doc.querySelector('#fixed-lg p').textContent, '探索市场中的其他自定义内容');
+  assert.equal(doc.querySelector('#dyn-lg h2').textContent, 'More Plugins');
+  assert.equal(doc.querySelector('#dyn-lg p').textContent, 'Explore other marketplace customizations');
+  dom.window.close();
+});

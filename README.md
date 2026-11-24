@@ -23,7 +23,7 @@ node bin/agy-zh.mjs auto-enable
 
 安装和日常运行使用 Node.js 内置能力，无需先安装 npm 依赖。开发检查使用下文的 `npm ci`。
 
-双击本目录的 **开启自动汉化.command**，安装并启用后台助手。以后直接从原来的 Dock 图标、访达或启动台打开 **Antigravity.app**，助手会在主界面就绪后自动加载汉化，首次显示可能短暂出现英文。
+双击本目录的 **开启自动汉化.command**，安装并启用后台助手。Antigravity 2.32.1 及更早版本可直接打开原 **Antigravity.app**；2.33.0 起官方应用不再自行开启本地调试端口，请执行 `npm run shortcut` 生成 **Antigravity 中文.app**（建议复制到本机 `/Applications` 目录）并放入程序坞替代原图标，冷启动时由入口附加本机回环调试端口、后台助手自动接入，首次显示可能短暂出现英文。
 
 助手登录后自动运行，应用关闭后继续等待下一次启动。助手代码独立安装在 `~/Library/Application Support/Antigravity中文助手`，可以移动本项目目录。双击 **关闭自动汉化.command** 停用；已打开页面的中文会保留到应用退出，下次启动使用原界面。
 

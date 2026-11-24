@@ -1,5 +1,6 @@
 import { readFile, readdir } from 'node:fs/promises';
 import { runtimeDictionary } from '../src/locales.mjs';
+import { surfaces } from '../runtime/surfaces.mjs';
 
 const directory = new URL('../locales/', import.meta.url);
 const files = (await readdir(directory)).filter(name => /^desktop-.*\.json$/.test(name));
@@ -20,6 +21,12 @@ for (const file of files) {
     const key = [record.source.trim(), record.scope ?? 'generic', record.selector ?? '', record.settingLabel ?? ''].join('\0');
     if (keys.has(key) && keys.get(key) !== record.target.trim()) issues.push(`${label} 同语境译文冲突`);
     keys.set(key, record.target.trim());
+    if (record.contentBoundary) {
+      const matched = surfaces.contentBoundaries.some(boundary => boundary.owner === record.contentBoundary
+        && boundary.selector === record.selector && boundary.kind === record.kind
+        && (record.kind === 'text' ? !record.attribute : boundary.attributes.includes(record.attribute)));
+      if (record.selectorMode !== 'self' || !matched) issues.push(`${label} contentBoundary 未在 surfaces 中登记或缺少精确 self/kind`);
+    }
     if (record.template) {
       const [compiled] = runtimeDictionary([record]);
       try { new RegExp(compiled.template.pattern); }

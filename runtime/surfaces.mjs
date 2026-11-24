@@ -250,6 +250,7 @@ const contentBoundaries = [
   { owner: '[data-testid="url-security-popover"] > div.flex.flex-col.gap-2\\.5.px-3.py-2\\.5 > span.text-secondary-foreground.leading-relaxed', selector: '[data-testid="url-security-popover"] > div.flex.flex-col.gap-2\\.5.px-3.py-2\\.5 > span.text-secondary-foreground.leading-relaxed', kind: 'text' },
   { owner: '[data-testid="url-security-popover"] > .flex.items-start.gap-3.px-3[class~="py-2.5"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-error', selector: '[data-testid="url-security-popover"] > .flex.items-start.gap-3.px-3[class~="py-2.5"]:is(.text-xs,.text-sm) > .flex.flex-col.gap-1.min-w-0 > span.text-error', kind: 'text' },
   { owner: '[data-testid="automation-next-run"]', selector: '[data-testid="automation-next-run"]', kind: 'text' },
+  { owner: '[data-testid="automation-next-run"]', selector: '[data-testid="automation-next-run"]', kind: 'attribute', attributes: ['title'] },
   { owner: '[data-testid="automation-next-run"]', selector: '[data-testid="automation-settings"] > [data-testid="automation-next-run"]', kind: 'text' },
   { owner: '[data-testid="automation-next-run"]', selector: '[data-testid="automation-settings"] > div > [data-testid="automation-next-run"]', kind: 'text' },
   { owner: '[data-testid="url-security-site-data-cleared"]', selector: '[data-testid="url-security-site-data-cleared"]', kind: 'text' },

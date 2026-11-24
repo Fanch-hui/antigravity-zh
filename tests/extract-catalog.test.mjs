@@ -17,6 +17,8 @@ test('catalog captures bound React calls and returned labels without treating pr
       const message=name=>\`Hi \${name}, what can we get done today?\`;
       function greeting(name){let label=name?\`Hello \${name}\`:"Welcome home";return A.createElement("h1",null,label)}
       function details(){let info="Manage local folders";return A.createElement(Panel,{description:info})}
+      const badge={tagTitle:"New",tagDescription:"Offloads routine steps to a faster executor."};
+      const action={label:"Amend",disabledReason:"No commit to amend"};
       const headings=new Map([["Feedback", "Give Feedback"]]);
       function unrelated(){const el=console.log;el.call(console,"Debug message")}`);
     await run(process.execPath, ['scripts/extract-catalog.mjs', input, output, '2.29.0']);
@@ -24,7 +26,8 @@ test('catalog captures bound React calls and returned labels without treating pr
     const sources = new Set(records.map(record => record.source));
     for (const source of ['Project settings', 'Manage project folders and settings.',
       'Settings for conversations outside of projects.', 'Require Review', 'Give Feedback',
-      'Hi {0}, what can we get done today?', 'Hello {0}', 'Welcome home', 'Manage local folders']) assert(sources.has(source), source);
+      'Hi {0}, what can we get done today?', 'Hello {0}', 'Welcome home', 'Manage local folders',
+      'New', 'Offloads routine steps to a faster executor.', 'No commit to amend']) assert(sources.has(source), source);
     assert(records.find(record => record.source === 'Give Feedback').origins.some(origin => origin.kind === 'map:value'));
     assert(!sources.has('Debug message'));
     assert(!sources.has('hidden-layout'));

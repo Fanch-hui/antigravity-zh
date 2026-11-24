@@ -11,7 +11,7 @@ const fields = new Set(['label', 'description', 'title', 'placeholder', 'aria-la
   'content', 'tooltipText', 'tooltipContent', 'ariaLabel', 'editTitle', 'deleteTitle',
   'shortDescription', 'longDescription', 'newTabLabel', 'paneTitle', 'submitLabel',
   'renameLabel', 'moveUpLabel', 'moveDownLabel', 'deleteLabel', 'scopeAriaLabel',
-  'actionsAriaLabel', 'accessibilityLabel']);
+  'actionsAriaLabel', 'accessibilityLabel', 'tagTitle', 'tagDescription', 'disabledReason']);
 const records = new Map();
 const aliasesByScope = new WeakMap();
 const displayedByScope = new WeakMap();

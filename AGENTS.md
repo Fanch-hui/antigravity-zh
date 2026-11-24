@@ -92,6 +92,7 @@
 - 2.32.1 移除市场组合包货架并改为云账号连接卡片，流光反馈拆分为 .shimmer-text-mask > .shimmer-text-content，多处字号与内边距类调整；兼容检查按实际存在的组合包卡片与云连接结构校验，会话导航卡片、已选智能体徽标、证书高级说明、插件账号、SSH 主机、LSP 符号及语音描述按精确边界与叶节点保护。
 - 2.33.0 删除 user-input-buttons-container 类，时间戳仍为 user-message-actions 直接子节点；组合包改为独立 bundles-page，审阅弹窗 plugin-source-caution-modal 的插件卡与成员行按内容保护，静态兼容检查同步核对。
 - 2.34.0 在市场内置分组 More Plugins 处引入加载骨架屏三元分支，directlyRendered 需逐层剥离顶层括号/三元/短路分支再校验直接渲染；内联权限卡片 inline-permission-card 与问答选项共用 permission-request 作用域，inline-permission-scope-* 须同 ask-question-option-text 一样限制仅允许 permission-request 的 self 词条；内联卡片详情/风险/选项/回答摘要、Orchestrator 模型与思考强度选择器、市场分类筛选项/标签、侧栏插件导航与图片条查看器说明均按精确选择器与 contentBoundaries 保护并纳入 src/v234-compatibility.mjs 校验。
+- 徽标提示组件 `a3` 的 `tagDescription` 渲染在受保护容器 `[role="tooltip"] [class~="max-w-[200px]"]` 内，新增或补译此类提示词条（如 Orchestrator 提示、权限默认项提示）必须声明精确 `selector`、`selectorMode: "self"`、`kind: "text"` 与 `contentBoundary`，且单测必须还原 `max-w-[200px]` 包裹层；`scripts/extract-catalog.mjs` 已提取 `tagTitle`/`tagDescription`/`disabledReason`，`scripts/check-locales.mjs` 同步校验 `contentBoundary` 登记一致性。
 - `/onboarding` 壳层 `[data-testid="onboarding-brand-shell"]` 需保留在 `scopes.dialog`，其与横幅、设置页底部条款等包含多段文本或内嵌链接的容器须以精确 `selector` + `selectorMode: "self"` 分段匹配纯文本区段并保持链接顺序；`[role="radiogroup"][aria-label="Available licenses"]` 通过 `contentBoundary` 仅翻译 `Location: {0}`，防止通用词条渗入许可证名称。
 - 概览、新建标签页的非折叠区块标题（`span.agy-hover-label`）与空状态提示，以及会话列表右侧相对时间（`span[data-screenshot-volatile]`）位于按钮控件之外，需由 `staticSurface` 精确纳入并搭配 `self` 选择器隔离会话与文件名。
 - 2.15 使用旧版插件卡片、市场分组、详情和终端结构；旧版兼容以完整结构联合核对，正文、名称和插件内容保护与新版共存。

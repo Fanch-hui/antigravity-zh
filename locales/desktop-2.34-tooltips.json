@@ -1,0 +1,1575 @@
+[
+  {
+    "id": "v234.tip.permissions-default-remote",
+    "source": "Your Remote setting",
+    "target": "你的远程设置",
+    "context": "Antigravity 2.34.0 权限菜单默认标记提示：远程默认设置，通过 max-w-[200px] 边界放行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.permissions-default-local",
+    "source": "Your This Computer setting",
+    "target": "你的本机设置",
+    "context": "Antigravity 2.34.0 权限菜单默认标记提示：本机默认设置，通过 max-w-[200px] 边界放行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.permissions-default-workspace",
+    "source": "Workspace setting",
+    "target": "工作区设置",
+    "context": "Antigravity 2.34.0 权限菜单默认标记提示：工作区默认设置（回退固定文案），通过 max-w-[200px] 边界放行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.permissions-default-project",
+    "source": "Project setting",
+    "target": "项目设置",
+    "context": "Antigravity 2.34.0 权限菜单默认标记提示：项目默认设置（回退固定文案），通过 max-w-[200px] 边界放行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.not-pii-ntk",
+    "source": "Do not use for PII/NTK data.",
+    "target": "请勿用于 PII/NTK 数据。",
+    "context": "Antigravity 2.34.0 新建工作区标记提示，通过 max-w-[200px] 边界放行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.automation-next-run-approx",
+    "source": "Approximate; may start a few minutes later",
+    "target": "预计时间，可能会延迟几分钟启动",
+    "context": "Antigravity 2.34.0 自动化任务下次运行时间元素的 title 提示，通过精确属性边界放行",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-next-run\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "contentBoundary": "[data-testid=\"automation-next-run\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.sandbox-hover-aria",
+    "source": "This command ran in the sandbox.",
+    "target": "此命令在沙盒中运行。",
+    "context": "Antigravity 2.34.0 命令沙盒盾牌图标无障碍标签",
+    "scope": "generic",
+    "selector": "span[aria-label=\"This command ran in the sandbox.\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.sandbox-hover-body",
+    "source": "This command ran in the sandbox.",
+    "target": "此命令在沙盒中运行。",
+    "context": "Antigravity 2.34.0 命令沙盒悬浮提示卡片正文",
+    "scope": "generic",
+    "selector": "[data-hover-card-popup].max-w-xs > div",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.sandbox-hover-learn-more",
+    "source": "Learn more",
+    "target": "了解更多",
+    "context": "Antigravity 2.34.0 命令沙盒悬浮提示卡片文档链接",
+    "scope": "generic",
+    "selector": "[data-hover-card-popup].max-w-xs > div > a.text-link",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.hovercard.action-required",
+    "source": "Action required",
+    "target": "需要采取行动",
+    "context": "Antigravity 2.34.0 会话悬浮卡待确认状态，限定注意提示图标以区分动态名称",
+    "scope": "generic",
+    "selector": "[data-hover-card-popup] .flex.items-center.gap-1.text-muted-foreground:has(> span.shrink-0.flex.items-center [data-testid=\"attention-dot\"]) > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.hovercard.working",
+    "source": "Working",
+    "target": "正在处理",
+    "context": "Antigravity 2.34.0 会话悬浮卡运行中状态，限定加载指示图标以区分动态名称",
+    "scope": "generic",
+    "selector": "[data-hover-card-popup] .flex.items-center.gap-1.text-muted-foreground:has(> span.shrink-0.flex.items-center > [data-testid=\"status-loading-spinner\"]) > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.hovercard.forked-conversation",
+    "source": "Forked conversation",
+    "target": "分支对话",
+    "context": "Antigravity 2.34.0 会话悬浮卡分支会话来源行，限定分支图标以区分动态名称",
+    "scope": "generic",
+    "selector": "[data-hover-card-popup] .flex.items-center.gap-1.text-muted-foreground:has(> span.shrink-0.flex.items-center > svg > path[d^=\"M530-140V-290.77\"]) > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.env-paused-image",
+    "source": "Environment paused. Click to resume it and load the image.",
+    "target": "环境已暂停。点击恢复并加载图片。",
+    "context": "Antigravity 2.34.0 远程环境暂停时图片附件加载提示框",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.env-paused-video",
+    "source": "Environment paused. Click to resume it and load the video.",
+    "target": "环境已暂停。点击恢复并加载视频。",
+    "context": "Antigravity 2.34.0 远程环境暂停时视频附件加载提示框",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.web-search-domain-filter",
+    "source": "Web search prioritized results from {0}. The LLM decided that this would yield the best results. If this is not desired, you can simply tell the agent to search without a domain filter.",
+    "target": "网页搜索优先展示了来自 {0} 的结果。大语言模型认为这样能获得最佳结果。如果不需要，可直接告知智能体不要按域名筛选搜索。",
+    "context": "Antigravity 2.34.0 网页搜索步骤域名筛选提示框，保留域名原文",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] > div",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,253}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.ask-question-skip-all",
+    "source": "Skip ({0}), Skip All ({1})",
+    "target": "跳过（{0}），全部跳过（{1}）",
+    "context": "Antigravity 2.34.0 问答卡片跳过按钮快捷键提示框",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:Esc|Escape)",
+      "1": "(?:⌘|Cmd\\+|Ctrl\\+|Alt\\+|Shift\\+){1,2}(?:Esc|Escape)"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.citc-fig-share",
+    "source": "This is a CitC workspace (Fig share)",
+    "target": "这是一个 CitC 工作区（Fig 共享）",
+    "context": "Antigravity 2.34.0 环境选择器 CitC Fig 共享工作区提示框",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.voice-speed-tooltip",
+    "source": "Voice speed, {0}",
+    "target": "语音速度，{0}",
+    "context": "Antigravity 2.34.0 语音通话栏语速按钮悬停提示框",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+(?:\\.[0-9]+)?x"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.write-a-message",
+    "source": "Write a message",
+    "target": "输入消息",
+    "context": "Antigravity 2.34.0 语音悬浮栏输入消息按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.close-message",
+    "source": "Close message",
+    "target": "关闭消息输入框",
+    "context": "Antigravity 2.34.0 语音悬浮栏关闭消息输入框按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-dock-compose\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.managed-by-app-menu",
+    "source": "Managed by application menu",
+    "target": "由应用菜单管理",
+    "context": "Antigravity 2.34.0 快捷键设置中由应用菜单管理的快捷键悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.managed-by-org",
+    "source": "managed by your organization",
+    "target": "由您的组织管理",
+    "context": "Antigravity 2.34.0 设置中由组织策略锁定的选项悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.sandbox-unsupported",
+    "source": "Terminal sandbox is not supported in this environment",
+    "target": "当前环境不支持终端沙盒",
+    "context": "Antigravity 2.34.0 沙盒模式禁用时的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.ssh-hide-host",
+    "source": "Hide from this list",
+    "target": "从此列表隐藏",
+    "context": "Antigravity 2.34.0 SSH 主机列表隐藏按钮提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.ssh-show-host",
+    "source": "Show in the list again",
+    "target": "重新在列表中显示",
+    "context": "Antigravity 2.34.0 SSH 主机列表重新显示按钮提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.uploading-to-drive",
+    "source": "Uploading to Drive…",
+    "target": "正在上传至 Google Drive…",
+    "context": "Antigravity 2.34.0 产物栏上传至 Google Drive 进行中提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.upload-to-drive",
+    "source": "Upload to Google Drive",
+    "target": "上传至 Google Drive",
+    "context": "Antigravity 2.34.0 产物栏上传至 Google Drive 按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.saved-bang",
+    "source": "Saved!",
+    "target": "已保存！",
+    "context": "Antigravity 2.34.0 导出产物完成后按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.export-artifact",
+    "source": "Export Artifact",
+    "target": "导出产物",
+    "context": "Antigravity 2.34.0 产物工具栏导出产物按钮提示与菜单项",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.collapse-diffs",
+    "source": "Collapse Diffs",
+    "target": "折叠差异",
+    "context": "Antigravity 2.34.0 差异视图工具栏折叠差异按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.expand-diffs",
+    "source": "Expand Diffs",
+    "target": "展开差异",
+    "context": "Antigravity 2.34.0 差异视图工具栏展开差异按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.show-whitespace-changes",
+    "source": "Show Whitespace Changes",
+    "target": "显示空白字符变更",
+    "context": "Antigravity 2.34.0 差异视图工具栏显示空白变更按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.hide-whitespace-changes",
+    "source": "Hide Whitespace Changes",
+    "target": "隐藏空白字符变更",
+    "context": "Antigravity 2.34.0 差异视图工具栏隐藏空白变更按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.viewing-diff",
+    "source": "Viewing Diff",
+    "target": "正在查看差异",
+    "context": "Antigravity 2.34.0 差异视图工具栏已处于差异查看状态的提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.disable-word-wrap",
+    "source": "Disable Word Wrap",
+    "target": "关闭自动换行",
+    "context": "Antigravity 2.34.0 文件查看器关闭自动换行按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.disable-word-wrap-key",
+    "source": "Disable Word Wrap ({0})",
+    "target": "关闭自动换行（{0}）",
+    "context": "Antigravity 2.34.0 文件查看器关闭自动换行按钮带快捷键提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"], button, [role=\"menuitem\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^()\\r\\n]{1,32}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.enable-word-wrap",
+    "source": "Enable Word Wrap",
+    "target": "开启自动换行",
+    "context": "Antigravity 2.34.0 文件查看器开启自动换行按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.enable-word-wrap-key",
+    "source": "Enable Word Wrap ({0})",
+    "target": "开启自动换行（{0}）",
+    "context": "Antigravity 2.34.0 文件查看器开启自动换行按钮带快捷键提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"], button, [role=\"menuitem\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^()\\r\\n]{1,32}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.toggle-word-wrap",
+    "source": "Toggle Word Wrap",
+    "target": "切换自动换行",
+    "context": "Antigravity 2.34.0 文件查看器自动换行按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.toggle-word-wrap-key",
+    "source": "Toggle Word Wrap ({0})",
+    "target": "切换自动换行（{0}）",
+    "context": "Antigravity 2.34.0 文件查看器自动换行按钮带快捷键无障碍标签",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"], button, [role=\"menuitem\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^()\\r\\n]{1,32}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.collapse-all",
+    "source": "Collapse All",
+    "target": "全部折叠",
+    "context": "Antigravity 2.34.0 变更文件列表全部折叠按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.expand-all",
+    "source": "Expand All",
+    "target": "全部展开",
+    "context": "Antigravity 2.34.0 变更文件列表全部展开按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.create-local-automation",
+    "source": "Creates a local automation that runs on this computer",
+    "target": "创建在此电脑上运行的本地自动化任务",
+    "context": "Antigravity 2.34.0 自动化列表“使用提示词创建”按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.automation-change-schedule",
+    "source": "Change schedule",
+    "target": "更改计划",
+    "context": "Antigravity 2.34.0 自动化详情页计划链接悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.automation-change-model",
+    "source": "Change model",
+    "target": "更改模型",
+    "context": "Antigravity 2.34.0 自动化详情页模型链接悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.commit-staged",
+    "source": "Commit staged changes",
+    "target": "提交已暂存的变更",
+    "context": "Antigravity 2.34.0 Git 提交按钮提示与菜单项",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.stage-and-commit",
+    "source": "Stage and commit all changes",
+    "target": "暂存并提交全部变更",
+    "context": "Antigravity 2.34.0 Git 暂存并提交全部变更提示与菜单项",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.amend-staged-tooltip",
+    "source": "Amend staged changes into the current commit",
+    "target": "将已暂存更改追加到当前提交",
+    "context": "Antigravity 2.34.0 Git 追加提交按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.stage-and-amend-tooltip",
+    "source": "Stage and amend all changes into the current commit",
+    "target": "暂存所有更改并追加到当前提交",
+    "context": "Antigravity 2.34.0 Git 全部暂存并追加提交按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.amend-staged-force-push",
+    "source": "Amend staged changes into the current commit. This commit is already pushed; amending will require a force push.",
+    "target": "将已暂存更改追加到当前提交。该提交已推送，追加后需要强制推送。",
+    "context": "Antigravity 2.34.0 Git 追加已推送提交时的强制推送警告提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.stage-and-amend-force-push",
+    "source": "Stage and amend all changes into the current commit. This commit is already pushed; amending will require a force push.",
+    "target": "暂存所有更改并追加到当前提交。该提交已推送，追加后需要强制推送。",
+    "context": "Antigravity 2.34.0 Git 全部暂存并追加已推送提交时的强制推送警告提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.push-one-commit",
+    "source": "Push 1 commit to {0}",
+    "target": "推送 1 个提交到 {0}",
+    "context": "Antigravity 2.34.0 Git 推送单条提交按钮提示，保留远程分支名",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"], [role=\"menuitem\"], button",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.push-many-commits",
+    "source": "Push {0} commits to {1}",
+    "target": "推送 {0} 个提交到 {1}",
+    "context": "Antigravity 2.34.0 Git 推送多条提交按钮提示，保留数量和远程分支名",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"], [role=\"menuitem\"], button",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[^\\s\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.publish-to-origin",
+    "source": "Publish {0} to origin",
+    "target": "将 {0} 发布到 origin",
+    "context": "Antigravity 2.34.0 Git 首次发布分支到 origin 提示，保留分支名",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"], [role=\"menuitem\"], button",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.disabled-resolve-conflicts",
+    "source": "Resolve conflicts first",
+    "target": "请先解决冲突",
+    "context": "Antigravity 2.34.0 Git 操作禁用原因提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.disabled-no-changes-amend",
+    "source": "No changes to amend",
+    "target": "没有可追加的变更",
+    "context": "Antigravity 2.34.0 Git 追加提交禁用原因提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.disabled-no-commit-amend",
+    "source": "No commit to amend",
+    "target": "没有可追加的提交",
+    "context": "Antigravity 2.34.0 Git 追加提交禁用原因提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.disabled-no-remote",
+    "source": "No remote configured",
+    "target": "未配置远程仓库",
+    "context": "Antigravity 2.34.0 Git 推送禁用原因提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.disabled-no-commits-push",
+    "source": "No commits to push",
+    "target": "没有可推送的提交",
+    "context": "Antigravity 2.34.0 Git 推送禁用原因提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.disabled-not-on-branch",
+    "source": "Not on a branch",
+    "target": "当前不在任何分支上",
+    "context": "Antigravity 2.34.0 Git 推送禁用原因提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.checked-out-in",
+    "source": "Checked out in {0}",
+    "target": "已在 {0} 检出",
+    "context": "Antigravity 2.34.0 分支选择器中已被其他工作树检出的禁用提示，保留路径",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"], [role=\"option\"], [role=\"menuitem\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.toast-committed",
+    "source": "Committed to {0}.",
+    "target": "已提交到 {0}。",
+    "context": "Antigravity 2.34.0 Git 提交成功通知正文，保留分支名",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.toast-amended",
+    "source": "Amended commit on {0}.",
+    "target": "已追加 {0} 上的提交。",
+    "context": "Antigravity 2.34.0 Git 追加提交成功通知正文，保留分支名",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.toast-pushed-one",
+    "source": "Pushed 1 commit to {0}.",
+    "target": "已推送 1 个提交到 {0}。",
+    "context": "Antigravity 2.34.0 Git 推送单条提交成功通知正文，保留分支名",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.toast-pushed-many",
+    "source": "Pushed {0} commits to {1}.",
+    "target": "已推送 {0} 个提交到 {1}。",
+    "context": "Antigravity 2.34.0 Git 推送多条提交成功通知正文，保留数量和分支名",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[^\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.toast-pushed-to",
+    "source": "Pushed to {0}.",
+    "target": "已推送到 {0}。",
+    "context": "Antigravity 2.34.0 Git 推送成功通知正文，保留远程分支名",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.git.toast-published",
+    "source": "Published {0} to origin.",
+    "target": "已将 {0} 发布到 origin。",
+    "context": "Antigravity 2.34.0 Git 发布分支到 origin 成功通知正文，保留分支名",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.footer-aria",
+    "source": "Plugin metadata",
+    "target": "插件元数据",
+    "context": "Antigravity 2.34.0 插件详情页脚无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail-footer\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.footer-developer",
+    "source": "Developer",
+    "target": "开发者",
+    "context": "Antigravity 2.34.0 插件详情页脚开发者字段名，保护作者名 dd 内容",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail-footer\"] dt",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.footer-version",
+    "source": "Version",
+    "target": "版本",
+    "context": "Antigravity 2.34.0 插件详情页脚版本字段名，保护版本号 dd 内容",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail-footer\"] dt",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.footer-links",
+    "source": "Links",
+    "target": "链接",
+    "context": "Antigravity 2.34.0 插件详情页脚链接字段名",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail-footer\"] dt",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.themes-hint",
+    "source": "Pick one of these themes under Preset in Settings > Appearance.",
+    "target": "可在“设置 > 外观”的“预设”中选择以下任一主题。",
+    "context": "Antigravity 2.34.0 插件主题列表上方说明文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.no-plugin-folder",
+    "source": "No plugin loads from this folder.",
+    "target": "此文件夹未加载任何插件。",
+    "context": "Antigravity 2.34.0 插件目录未加载任何插件的说明",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.accounts-intro",
+    "source": "Services this plugin connects to on your behalf.",
+    "target": "此插件代表你连接的服务。",
+    "context": "Antigravity 2.34.0 插件账号标签页顶部说明",
+    "scope": "generic",
+    "selector": "section[aria-label=\"Accounts\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.accounts-multi-default",
+    "source": "If you add multiple accounts, MCP servers use the one marked Default.",
+    "target": "如果添加了多个账号，MCP 服务器将使用标记为“默认”的账号。",
+    "context": "Antigravity 2.34.0 插件多账号默认说明",
+    "scope": "generic",
+    "selector": "section[aria-label=\"Accounts\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.browser-signin-status",
+    "source": "Finish signing in in your browser.",
+    "target": "请在浏览器中完成登录。",
+    "context": "Antigravity 2.34.0 MCP 浏览器登录等待状态提示",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.paste-code-instead",
+    "source": "Paste a code instead",
+    "target": "改为粘贴验证码",
+    "context": "Antigravity 2.34.0 MCP 登录弹窗改为手动粘贴验证码按钮",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.plugins.get-api-key",
+    "source": "Get API key",
+    "target": "获取 API key",
+    "context": "Antigravity 2.34.0 插件配置获取 API key 链接文字",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.agent-settings-heading",
+    "source": "Agent Settings",
+    "target": "智能体设置",
+    "context": "Antigravity 2.34.0 项目权限设置分组标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.enter-always-submits",
+    "source": "Enter always submits. This adds a second shortcut.",
+    "target": "按 Enter 始终会发送。此处可添加第二个快捷键。",
+    "context": "Antigravity 2.34.0 快捷键设置中提交消息快捷方式说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.cloud-setup-script-desc",
+    "source": "A bash script run in your cloud environment after cloning repositories (or configure interactively in chat with /env-setup).",
+    "target": "克隆仓库后在云端环境中运行的 bash 脚本（也可在对话中使用 /env-setup 交互式配置）。",
+    "context": "Antigravity 2.34.0 云端环境初始化脚本说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.appears-larger-mobile",
+    "source": "Appears larger on mobile",
+    "target": "在移动设备上显示更大",
+    "context": "Antigravity 2.34.0 外观字号设置移动端提示说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.pin-unpin-shortcut",
+    "source": "Pin / Unpin Conversation",
+    "target": "置顶 / 取消置顶对话",
+    "context": "Antigravity 2.34.0 快捷键设置中置顶/取消置顶对话命令名称",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.settings.validation-timed-out",
+    "source": "Validation timed out.",
+    "target": "验证超时。",
+    "context": "Antigravity 2.34.0 设置脚本校验超时提示",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v234.menu.run-jj-worktree",
+    "source": "Run in a new jj workspace or Fig share",
+    "target": "在新的 jj 工作区或 Fig 共享中运行",
+    "context": "Antigravity 2.34.0 运行环境菜单 Worktree 说明（CitC/jj 模式）",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.menu.run-git-worktree",
+    "source": "Run in a new git worktree",
+    "target": "在新的 Git worktree 中运行",
+    "context": "Antigravity 2.34.0 运行环境菜单 Worktree 说明（Git 模式）",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.menu.keep-open",
+    "source": "Keep Open",
+    "target": "保持打开",
+    "context": "Antigravity 2.34.0 预览标签页右键菜单保持打开操作",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.menu.ssh-host",
+    "source": "SSH Host",
+    "target": "SSH 主机",
+    "context": "Antigravity 2.34.0 项目选择器 SSH 主机子菜单标题",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.menu.ssh-host-ellipsis",
+    "source": "SSH Host…",
+    "target": "SSH 主机…",
+    "context": "Antigravity 2.34.0 项目选择器新建 SSH 主机项目菜单项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.menu.system-default-app",
+    "source": "System default app",
+    "target": "系统默认应用",
+    "context": "Antigravity 2.34.0 打开方式菜单中的系统默认应用选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v234.dialog.worktree-branches",
+    "source": "Worktree Branches",
+    "target": "Worktree 分支",
+    "context": "Antigravity 2.34.0 Worktree 分支配置弹窗标题",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.dialog.type-search-file-contents",
+    "source": "Type to search file contents",
+    "target": "输入以搜索文件内容",
+    "context": "Antigravity 2.34.0 命令面板搜索文件内容空状态提示",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.dialog.hub-unexpected-response",
+    "source": "The Hub sent an unexpected response.",
+    "target": "Hub 返回了意外响应。",
+    "context": "Antigravity 2.34.0 SSH 远程连接 Hub 异常响应错误提示",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.dialog.failed-to-load-video",
+    "source": "Failed to load video",
+    "target": "加载视频失败",
+    "context": "Antigravity 2.34.0 媒体预览弹窗视频加载失败提示",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.opens-new-convo-workspace",
+    "source": "Opens the New Conversation screen for this workspace",
+    "target": "打开此工作区的新建对话页面",
+    "context": "Antigravity 2.34.0 工作区导航项说明",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.opens-new-convo-project",
+    "source": "Opens the New Conversation screen for this project",
+    "target": "打开此项目的新建对话页面",
+    "context": "Antigravity 2.34.0 项目导航项说明",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.agent-script-title",
+    "source": "Agent Script",
+    "target": "智能体脚本",
+    "context": "Antigravity 2.34.0 对话头部智能体脚本徽标悬停 title",
+    "scope": "generic",
+    "selector": "div.py-1.px-2.flex.items-center.gap-1.rounded-md.text-secondary-foreground[title=\"Agent Script\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.workspace-mismatch-convo",
+    "source": "This conversation is in a different workspace.",
+    "target": "此对话位于不同的工作区中。",
+    "context": "Antigravity 2.34.0 工作区不匹配横幅提示（对话）",
+    "scope": "generic",
+    "selector": "[data-testid=\"workspace-mismatch-banner\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.workspace-mismatch-project",
+    "source": "This project is associated with a different workspace.",
+    "target": "此项目关联了不同的工作区。",
+    "context": "Antigravity 2.34.0 工作区不匹配横幅提示（项目）",
+    "scope": "generic",
+    "selector": "[data-testid=\"workspace-mismatch-banner\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.missing-repo-github",
+    "source": "Missing a repository? Configure on GitHub",
+    "target": "缺少仓库？前往 GitHub 配置",
+    "context": "Antigravity 2.34.0 GitHub 仓库选择器底部配置提示按钮",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.browser-downloads",
+    "source": "Browser downloads",
+    "target": "浏览器下载",
+    "context": "Antigravity 2.34.0 权限项浏览器下载标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.plan-upgrade-required",
+    "source": "Plan upgrade required",
+    "target": "需要升级方案",
+    "context": "Antigravity 2.34.0 远程环境方案限额升级标题",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.show-more-subagent",
+    "source": "Show 1 more subagent",
+    "target": "再显示 1 个子智能体",
+    "context": "Antigravity 2.34.0 侧栏折叠子智能体展开按钮（单数）",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.show-more-subagents",
+    "source": "Show {0} more subagents",
+    "target": "再显示 {0} 个子智能体",
+    "context": "Antigravity 2.34.0 侧栏折叠子智能体展开按钮（复数）",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.summarizing-call",
+    "source": "Summarizing call…",
+    "target": "正在总结通话…",
+    "context": "Antigravity 2.34.0 语音通话记录卡片总结中提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-transcript-summary-pending\"] span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.starting-conversation",
+    "source": "Starting the conversation…",
+    "target": "正在启动对话…",
+    "context": "Antigravity 2.34.0 协调者启动远程对话等待文案",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.stop-recording-aria",
+    "source": "Stop recording",
+    "target": "停止录音",
+    "context": "Antigravity 2.34.0 语音备忘录停止录音按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.record-voice-memo-aria",
+    "source": "Record voice memo",
+    "target": "录制语音备忘",
+    "context": "Antigravity 2.34.0 语音备忘录录音按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.collapse-subagents-aria",
+    "source": "Collapse subagents",
+    "target": "收起子智能体",
+    "context": "Antigravity 2.34.0 侧栏子智能体收起按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.expand-subagents-aria",
+    "source": "Expand subagents",
+    "target": "展开子智能体",
+    "context": "Antigravity 2.34.0 侧栏子智能体展开按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.unfold-code-block-aria",
+    "source": "Unfold code block",
+    "target": "展开代码块",
+    "context": "Antigravity 2.34.0 代码查看器展开代码块按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.fold-code-block-aria",
+    "source": "Fold code block",
+    "target": "折叠代码块",
+    "context": "Antigravity 2.34.0 代码查看器折叠代码块按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.fold-lines-title",
+    "source": "Fold lines {0}-{1}",
+    "target": "折叠第 {0}-{1} 行",
+    "context": "Antigravity 2.34.0 代码查看器折叠代码行按钮悬停提示",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.unpin-conversation-aria",
+    "source": "Unpin conversation",
+    "target": "取消置顶对话",
+    "context": "Antigravity 2.34.0 侧栏取消置顶对话按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.pin-conversation-aria",
+    "source": "Pin conversation",
+    "target": "置顶对话",
+    "context": "Antigravity 2.34.0 侧栏置顶对话按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.collapse-queued-messages-aria",
+    "source": "Collapse queued messages",
+    "target": "收起排队消息",
+    "context": "Antigravity 2.34.0 排队消息卡片收起按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.expand-queued-messages-aria",
+    "source": "Expand queued messages",
+    "target": "展开排队消息",
+    "context": "Antigravity 2.34.0 排队消息卡片展开按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.sort-filter-convos",
+    "source": "Sort and filter conversations",
+    "target": "排序和筛选对话",
+    "context": "Antigravity 2.34.0 对话面板排序筛选按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.sort-filter-convos-active",
+    "source": "Sort and filter conversations ({0} active)",
+    "target": "排序和筛选对话（已启用 {0} 项）",
+    "context": "Antigravity 2.34.0 对话面板已启用筛选条件时的无障碍标签",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.hide-token",
+    "source": "Hide token",
+    "target": "隐藏令牌",
+    "context": "Antigravity 2.34.0 令牌输入框隐藏按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.show-token",
+    "source": "Show token",
+    "target": "显示令牌",
+    "context": "Antigravity 2.34.0 令牌输入框显示按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.exit-fullscreen",
+    "source": "Exit Fullscreen",
+    "target": "退出全屏",
+    "context": "Antigravity 2.34.0 PDF/文档查看器退出全屏按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.enter-fullscreen",
+    "source": "Enter Fullscreen",
+    "target": "进入全屏",
+    "context": "Antigravity 2.34.0 PDF/文档查看器进入全屏按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.comments-unavailable-size",
+    "source": "Comments unavailable at this screen size",
+    "target": "当前屏幕尺寸下评论不可用",
+    "context": "Antigravity 2.34.0 文档查看器窄屏禁用评论按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.light-mode",
+    "source": "Light Mode",
+    "target": "浅色模式",
+    "context": "Antigravity 2.34.0 文档查看器浅色模式按钮 title 提示",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.dark-mode",
+    "source": "Dark Mode",
+    "target": "深色模式",
+    "context": "Antigravity 2.34.0 文档查看器深色模式按钮 title 提示",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.switch-light-mode",
+    "source": "Switch to Light Mode",
+    "target": "切换到浅色模式",
+    "context": "Antigravity 2.34.0 文档查看器切换到浅色模式无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.switch-dark-mode",
+    "source": "Switch to Dark Mode",
+    "target": "切换到深色模式",
+    "context": "Antigravity 2.34.0 文档查看器切换到深色模式无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.scroll-turns-up",
+    "source": "Scroll turns up",
+    "target": "向上滚动轮次",
+    "context": "Antigravity 2.34.0 会话导航条向上滚动按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.scroll-turns-down",
+    "source": "Scroll turns down",
+    "target": "向下滚动轮次",
+    "context": "Antigravity 2.34.0 会话导航条向下滚动按钮无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.project-location-aria",
+    "source": "Project location",
+    "target": "项目位置",
+    "context": "Antigravity 2.34.0 新建项目向导位置切换器无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-location-toggle\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.markdown-view-mode-aria",
+    "source": "Markdown view mode",
+    "target": "Markdown 查看模式",
+    "context": "Antigravity 2.34.0 代码块预览切换器无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"code-block-preview-toggle\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.scrollable-table-aria",
+    "source": "Scrollable table",
+    "target": "可滚动表格",
+    "context": "Antigravity 2.34.0 表格横向滚动区域无障碍标签",
+    "scope": "generic",
+    "selector": "[role=\"region\"][aria-label=\"Scrollable table\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.select-option-aria",
+    "source": "Select an option",
+    "target": "选择一个选项",
+    "context": "Antigravity 2.34.0 下拉选择框默认无障碍标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.voice-mode-in-progress-aria",
+    "source": "Voice mode in progress",
+    "target": "正在进行语音模式",
+    "context": "Antigravity 2.34.0 语音悬浮栏无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-dock\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.live-chat-pill-aria",
+    "source": "Live chat",
+    "target": "实时聊天",
+    "context": "Antigravity 2.34.0 语音状态胶囊无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-pill\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.automation-creds-expired-aria",
+    "source": "Automation credentials expired",
+    "target": "自动化凭据已过期",
+    "context": "Antigravity 2.34.0 侧栏自动化凭据过期状态圆点无障碍标签",
+    "scope": "notification",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.automation-creds-expiring-aria",
+    "source": "Automation credentials expiring soon",
+    "target": "自动化凭据即将过期",
+    "context": "Antigravity 2.34.0 侧栏自动化凭据即将过期状态圆点无障碍标签",
+    "scope": "notification",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.git-status-untracked-title",
+    "source": "Untracked",
+    "target": "未跟踪",
+    "context": "Antigravity 2.34.0 文件变更状态 U 徽标 title 提示",
+    "scope": "generic",
+    "selector": "[title=\"Untracked\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v234.ui.git-status-added-title",
+    "source": "Added",
+    "target": "已新增",
+    "context": "Antigravity 2.34.0 文件变更状态 A 徽标 title 提示",
+    "scope": "generic",
+    "selector": "[title=\"Added\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v234.placeholder.search-project-files",
+    "source": "Search for files in the project...",
+    "target": "搜索项目中的文件...",
+    "context": "Antigravity 2.34.0 文件搜索面板输入框占位符",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.placeholder.search-files",
+    "source": "Search files...",
+    "target": "搜索文件...",
+    "context": "Antigravity 2.34.0 文件搜索面板无当前项目时的输入框占位符",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.placeholder.search-all",
+    "source": "Search conversations, commands, and code...",
+    "target": "搜索对话、命令和代码...",
+    "context": "Antigravity 2.34.0 全局命令面板输入框占位符",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.placeholder.select-category",
+    "source": "Select category to search...",
+    "target": "选择要搜索的类别...",
+    "context": "Antigravity 2.34.0 全局搜索面板分类选择占位符",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.placeholder.add-a-message",
+    "source": "Add a message...",
+    "target": "添加消息...",
+    "context": "Antigravity 2.34.0 评论提交输入框占位符",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.placeholder.search-past-workspaces",
+    "source": "Search past workspaces...",
+    "target": "搜索历史工作区...",
+    "context": "Antigravity 2.34.0 历史工作区选择器搜索框占位符",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.placeholder.search-past-worktrees",
+    "source": "Search past worktrees...",
+    "target": "搜索历史 worktree...",
+    "context": "Antigravity 2.34.0 历史 worktree 选择器搜索框占位符",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.placeholder.drop-to-attach",
+    "source": "Drop to attach",
+    "target": "拖放以添加附件",
+    "context": "Antigravity 2.34.0 语音悬浮栏输入框拖拽附件时的占位符",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.marked-1-read",
+    "source": "Marked 1 conversation as read",
+    "target": "已将 1 个对话标为已读",
+    "context": "Antigravity 2.34.0 全部标为已读通知标题（单数）",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.marked-n-read",
+    "source": "Marked {0} conversations as read",
+    "target": "已将 {0} 个对话标为已读",
+    "context": "Antigravity 2.34.0 全部标为已读通知标题（复数）",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.failed-export-artifact",
+    "source": "Failed to export artifact",
+    "target": "导出产物失败",
+    "context": "Antigravity 2.34.0 导出产物失败通知标题",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.invalid-project-folder-one",
+    "source": "A folder in this project could not be loaded because its location is invalid.",
+    "target": "此项目中的一个文件夹因位置无效而无法加载。",
+    "context": "Antigravity 2.34.0 项目文件夹路径无效通知标题（单数）",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.invalid-project-folder-many",
+    "source": "{0} folders in this project could not be loaded because their locations are invalid.",
+    "target": "此项目中的 {0} 个文件夹因位置无效而无法加载。",
+    "context": "Antigravity 2.34.0 项目文件夹路径无效通知标题（复数）",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.drive-no-access",
+    "source": "You don't have access to this Google Drive file, so its title couldn't be added. The link was kept as-is.",
+    "target": "你没有此 Google Drive 文件的访问权限，无法添加其标题，已保留原始链接。",
+    "context": "Antigravity 2.34.0 解析 Google Drive 链接标题无权限通知正文",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.drive-timeout",
+    "source": "Timed out fetching the Google Drive file's title. The link was kept as-is.",
+    "target": "获取 Google Drive 文件标题超时，已保留原始链接。",
+    "context": "Antigravity 2.34.0 解析 Google Drive 链接标题超时通知正文",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.drive-fetch-failed",
+    "source": "Couldn't fetch the Google Drive file's title. The link was kept as-is.",
+    "target": "无法获取 Google Drive 文件标题，已保留原始链接。",
+    "context": "Antigravity 2.34.0 解析 Google Drive 链接标题失败通知正文",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.lost-ls-connection",
+    "source": "Lost connection to the language server. Agent features may not work.",
+    "target": "与语言服务器的连接已断开，智能体功能可能无法正常工作。",
+    "context": "Antigravity 2.34.0 语言服务器断连通知正文",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.automation-creds-expired",
+    "source": "Credentials for one or more automations have expired.",
+    "target": "一个或多个自动化任务的凭据已过期。",
+    "context": "Antigravity 2.34.0 自动化凭据已过期提示横幅与通知",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.automation-creds-expiring",
+    "source": "Credentials for one or more automations expire in less than a week.",
+    "target": "一个或多个自动化任务的凭据将在一周内过期。",
+    "context": "Antigravity 2.34.0 自动化凭据一周内过期提示横幅与通知",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.show-details",
+    "source": "Show Details",
+    "target": "显示详情",
+    "context": "Antigravity 2.34.0 SSH 连接失败通知查看详情操作按钮",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v234.notify.ssh-window-host",
+    "source": "This window's agents, files, and terminals are on {0}.",
+    "target": "此窗口的智能体、文件和终端均位于 {0}。",
+    "context": "Antigravity 2.34.0 SSH 远程窗口连接成功通知正文，保留主机名",
+    "scope": "notification",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  }
+]

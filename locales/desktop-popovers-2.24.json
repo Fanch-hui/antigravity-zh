@@ -233,7 +233,7 @@
     ],
     "template": true,
     "capturePatterns": {
-      "0": "(?:⏎|↩|Enter)"
+      "0": "(?:(?:⌘|Cmd\\+|Ctrl\\+)?(?:⏎|↩|Enter))"
     },
     "selectorMode": "self"
   },

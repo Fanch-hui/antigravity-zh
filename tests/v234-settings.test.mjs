@@ -107,7 +107,8 @@ test('2.34 orchestrator settings and model selector translate fixed labels while
     <div role="menuitem" data-testid="orchestrator-picker-row"><span class="truncate" id="pick-model">Settings</span></div>
     <div role="menuitemradio"><span data-testid="orchestrator-picker-effort" id="pick-effort">High</span></div>
   </div>
-  <div role="tooltip" id="orch-tip">Offloads routine steps to a faster executor. Same quality, fewer tokens used.</div>`);
+  <div role="tooltip"><div class="max-w-[200px]" id="orch-tip">Offloads routine steps to a faster executor. Same quality, fewer tokens used.</div></div>
+  <div role="tooltip"><div class="max-w-[200px]" id="orch-tip-unknown">Settings</div></div>`);
   const doc = dom.window.document;
   assert.equal(text(doc, '#orch-title'), 'Orchestrator 设置');
   assert.equal(text(doc, '#orch-label'), 'Orchestrator 模型');
@@ -124,6 +125,7 @@ test('2.34 orchestrator settings and model selector translate fixed labels while
   assert.equal(text(doc, '#pick-model'), 'Settings');
   assert.equal(text(doc, '#pick-effort'), 'High');
   assert.equal(text(doc, '#orch-tip'), '将常规步骤交给更快的执行模型。同等质量，消耗更少 token。');
+  assert.equal(text(doc, '#orch-tip-unknown'), 'Settings');
   dom.window.close();
 });
 

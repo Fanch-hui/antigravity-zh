@@ -340,8 +340,12 @@
     "id": "v234.model.orchestrator-badge-desc",
     "source": "Offloads routine steps to a faster executor. Same quality, fewer tokens used.",
     "target": "将常规步骤交给更快的执行模型。同等质量，消耗更少 token。",
-    "context": "Antigravity 2.34.0 模型菜单中 Orchestrator 新增标记说明提示",
+    "context": "Antigravity 2.34.0 模型菜单中 Orchestrator 新增标记说明提示，通过 max-w-[200px] 边界放行",
     "scope": "generic",
+    "selector": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
     "reviewed": true
   },
   {

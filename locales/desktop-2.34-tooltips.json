@@ -1571,5 +1571,470 @@
       "0": "[^\\s\\r\\n]{1,120}"
     },
     "reviewed": true
+  },
+  {
+    "id": "v234.model.badge-leaving-soon",
+    "source": "Leaving Soon",
+    "target": "即将下线",
+    "context": "截图确认的模型选择器服务端固定状态徽标，模型名称与思考强度保持原文",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-panel\"] div.bg-secondary.rounded-full[class~=\"px-1.5\"]:is(.text-xs,.text-sm), [data-testid=\"model-selector-panel\"] div.bg-secondary.rounded-full[class~=\"px-1.5\"]:is(.text-xs,.text-sm) > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.model.argon-leaving-nov30",
+    "source": "The original Gemini 4 model for advanced workflows. Leaving on Nov 30.",
+    "target": "适用于高级工作流的初代 Gemini 4 模型。将于 11 月 30 日下线。",
+    "context": "截图确认的模型选择器服务端完整提示说明，通过 max-w-[200px] 边界放行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.cancel-ctrl-c",
+    "source": "Cancel (⌃C)",
+    "target": "取消（⌃C）",
+    "context": "Antigravity 2.34.0 macOS 输入框停止运行按钮悬停提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.cancel-ctrl-d",
+    "source": "Cancel (Ctrl+D)",
+    "target": "取消（Ctrl+D）",
+    "context": "Antigravity 2.34.0 Windows/Linux 输入框停止运行按钮悬停提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.record-audio-shortcut",
+    "source": "Record Audio",
+    "target": "录制音频",
+    "context": "Antigravity 2.34.0 录音按钮带快捷键 span 的悬停提示前缀",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.stop-recording-shortcut",
+    "source": "Stop Recording",
+    "target": "停止录制",
+    "context": "Antigravity 2.34.0 停止录音按钮带快捷键 span 的悬停提示前缀",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.stop-recording-and-send",
+    "source": "Stop Recording and Send",
+    "target": "停止录制并发送",
+    "context": "Antigravity 2.34.0 录音期间发送按钮悬停提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.shortcut-sends-immediately",
+    "source": "{0} Sends immediately",
+    "target": "{0} 立即发送",
+    "context": "Antigravity 2.34.0 设置页消息发送快捷键提示行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] > span.flex.flex-col > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:(?:⌘|⌥|Cmd\\+|Ctrl\\+|Alt\\+)?(?:⏎|↩|Enter))"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.shortcut-queues-after-turn",
+    "source": "{0} Queues after the turn",
+    "target": "{0} 在当前轮次后排队发送",
+    "context": "Antigravity 2.34.0 设置页消息发送快捷键提示行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] > span.flex.flex-col > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:(?:⌘|⌥|Cmd\\+|Ctrl\\+|Alt\\+)?(?:⏎|↩|Enter))"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.shortcut-empty-prompt-next",
+    "source": "{0} On empty prompt, sends next in queue",
+    "target": "{0} 输入为空时发送队列中的下一条",
+    "context": "Antigravity 2.34.0 设置页消息发送快捷键提示行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] > span.flex.flex-col > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:(?:⌘|⌥|Cmd\\+|Ctrl\\+|Alt\\+)?(?:⏎|↩|Enter))"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.submit-shortcut",
+    "source": "Submit ({0})",
+    "target": "提交（{0}）",
+    "context": "Antigravity 2.34.0 问答卡片提交按钮快捷键提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:⏎|↩|Enter)"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.continue-shortcut",
+    "source": "Continue ({0})",
+    "target": "继续（{0}）",
+    "context": "Antigravity 2.34.0 问答卡片继续按钮快捷键提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:⏎|↩|Enter)"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.comment-shortcut",
+    "source": "Comment ({0})",
+    "target": "评论（{0}）",
+    "context": "Antigravity 2.34.0 产物内联评论按钮带快捷键提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^()\\r\\n]{1,32}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.env-creds-no-signout",
+    "source": "You are logged in using environment credentials and cannot sign out from the application.",
+    "target": "你当前使用环境凭据登录，无法从应用中退出登录。",
+    "context": "Antigravity 2.34.0 环境凭据登录时退出按钮禁用提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.click-disable-tool",
+    "source": "Click to disable tool",
+    "target": "点击禁用工具",
+    "context": "Antigravity 2.34.0 MCP 工具胶囊悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.click-enable-tool",
+    "source": "Click to enable tool",
+    "target": "点击启用工具",
+    "context": "Antigravity 2.34.0 MCP 工具胶囊悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.blocked-by-org-policy",
+    "source": "Blocked by organization policy",
+    "target": "组织策略已禁止",
+    "context": "Antigravity 2.34.0 MCP 工具被组织策略禁止时的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.copied-to-clipboard",
+    "source": "Copied to clipboard",
+    "target": "已复制到剪贴板",
+    "context": "Antigravity 2.34.0 表格复制成功后的按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.unarchive",
+    "source": "Unarchive",
+    "target": "取消归档",
+    "context": "Antigravity 2.34.0 已归档对话取消归档按钮提示与菜单项",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.video-attachment",
+    "source": "Video attachment",
+    "target": "视频附件",
+    "context": "Antigravity 2.34.0 视频附件回退按钮与悬停提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.image-attachment",
+    "source": "Image attachment",
+    "target": "图片附件",
+    "context": "Antigravity 2.34.0 图片附件回退按钮与悬停提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.audio-clip",
+    "source": "Audio clip",
+    "target": "音频片段",
+    "context": "Antigravity 2.34.0 紧凑音频附件缩略图悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.unmute-antigravity",
+    "source": "Unmute Antigravity",
+    "target": "取消静音 Antigravity",
+    "context": "Antigravity 2.34.0 语音通话栏取消静音按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.mute-antigravity",
+    "source": "Mute Antigravity",
+    "target": "静音 Antigravity",
+    "context": "Antigravity 2.34.0 语音通话栏静音按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.unmute-jetski",
+    "source": "Unmute Jetski",
+    "target": "取消静音 Jetski",
+    "context": "Antigravity 2.34.0 语音通话栏取消静音按钮提示与无障碍标签（内部构建）",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.mute-jetski",
+    "source": "Mute Jetski",
+    "target": "静音 Jetski",
+    "context": "Antigravity 2.34.0 语音通话栏静音按钮提示与无障碍标签（内部构建）",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.back-to-chat",
+    "source": "Back to chat",
+    "target": "返回对话",
+    "context": "Antigravity 2.34.0 语音悬浮栏返回对话按钮提示与无障碍标签",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.private-resources-one-owner",
+    "source": "A project's private resources must all belong to one owner ({0}).",
+    "target": "项目的私有资源必须全部属于同一所有者（{0}）。",
+    "context": "Antigravity 2.34.0 项目私有资源归属冲突悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^()\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.managed-by-plugin",
+    "source": "Managed by the {0} plugin",
+    "target": "由插件“{0}”管理",
+    "context": "Antigravity 2.34.0 侧栏由插件托管项目的悬停提示，保留插件名",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.hidden-by-policy",
+    "source": "Hidden by policy ({0}).",
+    "target": "已按策略隐藏（{0}）。",
+    "context": "Antigravity 2.34.0 Agents 实时预览因策略遮罩时的提示",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^()\\r\\n]{1,80}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-rule-demoted-one",
+    "source": "1 rule exceeded the rules budget and was demoted from full inline content to a file-path pointer.",
+    "target": "1 条规则超出了规则预算，已从完整内联内容降级为文件路径指针。",
+    "context": "Antigravity 2.34.0 上下文用量弹层规则预算超限提示（单数）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-rules-demoted-many",
+    "source": "{0} rules exceeded the rules budget and were demoted from full inline content to a file-path pointer.",
+    "target": "{0} 条规则超出了规则预算，已从完整内联内容降级为文件路径指针。",
+    "context": "Antigravity 2.34.0 上下文用量弹层规则预算超限提示（复数）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9,]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-item-excluded-one",
+    "source": "1 item in {0} exceeded the customization budget and was excluded from context.",
+    "target": "{0} 中的 1 项超出了自定义预算，已从上下文中排除。",
+    "context": "Antigravity 2.34.0 上下文用量弹层自定义预算超限提示（单数）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,80}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-items-excluded-many",
+    "source": "{0} items in {1} exceeded the customization budget and were excluded from context.",
+    "target": "{1} 中的 {0} 项超出了自定义预算，已从上下文中排除。",
+    "context": "Antigravity 2.34.0 上下文用量弹层自定义预算超限提示（复数）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9,]+",
+      "1": "[^\\r\\n]{1,80}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-rule-pointer",
+    "source": "Exceeded the rules token budget. Full rule content ({0} tokens) was replaced with a lightweight file-path pointer in context.",
+    "target": "已超出规则 token 预算。完整规则内容（{0} 个 token）已在上下文中替换为轻量级文件路径指针。",
+    "context": "Antigravity 2.34.0 上下文用量弹层单条规则降级说明提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9,]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-mcp-all-excluded",
+    "source": "All tools in this MCP server ({0} tokens) exceeded the customization budget and were excluded from context.",
+    "target": "此 MCP 服务器中的所有工具（{0} 个 token）超出了自定义预算，已从上下文中排除。",
+    "context": "Antigravity 2.34.0 上下文用量弹层 MCP 服务器全部工具排除说明提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9,]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-mcp-tool-excluded-one",
+    "source": "1 tool in this MCP server ({0} tokens) exceeded the customization budget and was excluded from context.",
+    "target": "此 MCP 服务器中的 1 个工具（{0} 个 token）超出了自定义预算，已从上下文中排除。",
+    "context": "Antigravity 2.34.0 上下文用量弹层 MCP 服务器单个工具排除说明提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9,]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-mcp-tools-excluded-many",
+    "source": "{0} tools in this MCP server ({1} tokens) exceeded the customization budget and were excluded from context.",
+    "target": "此 MCP 服务器中的 {0} 个工具（{1} 个 token）超出了自定义预算，已从上下文中排除。",
+    "context": "Antigravity 2.34.0 上下文用量弹层 MCP 服务器多个工具排除说明提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9,]+",
+      "1": "[0-9,]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v234.tip.budget-custom-excluded",
+    "source": "Exceeded the customization token budget ({0} tokens) and was excluded from context.",
+    "target": "已超出自定义 token 预算（{0} 个 token），已从上下文中排除。",
+    "context": "Antigravity 2.34.0 上下文用量弹层单项自定义内容排除说明提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9,]+"
+    },
+    "reviewed": true
   }
 ]

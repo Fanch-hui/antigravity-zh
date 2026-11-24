@@ -28,8 +28,14 @@ test('2.34 a3 max-w-[200px] tooltips and model badges translate while protecting
       <span class="shrink-0 opacity-70 text-sm">Medium</span>
       <div class="bg-secondary opacity-70 flex items-center gap-1 rounded-full px-1.5 text-sm"><span id="effort-new">New</span></div>
     </div>
+    <div role="menuitem">
+      <span data-testid="model-selector-effort-group" class="truncate text-sm text-left">Gemini 4 Argon</span>
+      <span class="shrink-0 opacity-70 text-sm">Medium</span>
+      <div class="bg-secondary opacity-70 flex items-center gap-1 rounded-full px-1.5 text-sm"><span id="effort-leaving">Leaving Soon</span></div>
+    </div>
   </div>
   <div role="tooltip"><div class="max-w-[200px]" id="t-orch">Offloads routine steps to a faster executor. Same quality, fewer tokens used.</div></div>
+  <div role="tooltip"><div class="max-w-[200px]" id="t-argon">The original Gemini 4 model for advanced workflows. Leaving on Nov 30.</div></div>
   <div role="tooltip"><div class="max-w-[200px]" id="t-remote">Your Remote setting</div></div>
   <div role="tooltip"><div class="max-w-[200px]" id="t-local">Your This Computer setting</div></div>
   <div role="tooltip"><div class="max-w-[200px]" id="t-ws">Workspace setting</div></div>
@@ -40,7 +46,9 @@ test('2.34 a3 max-w-[200px] tooltips and model badges translate while protecting
   const doc = dom.window.document;
   assert.equal(text(doc, '#orch-new'), '新增');
   assert.equal(text(doc, '#effort-new'), '新增');
+  assert.equal(text(doc, '#effort-leaving'), '即将下线');
   assert.equal(text(doc, '#t-orch'), '将常规步骤交给更快的执行模型。同等质量，消耗更少 token。');
+  assert.equal(text(doc, '#t-argon'), '适用于高级工作流的初代 Gemini 4 模型。将于 11 月 30 日下线。');
   assert.equal(text(doc, '#t-remote'), '你的远程设置');
   assert.equal(text(doc, '#t-local'), '你的本机设置');
   assert.equal(text(doc, '#t-ws'), '工作区设置');
@@ -188,5 +196,66 @@ test('2.34 zI tooltips, toolbar hints, git actions and notifications translate w
   assert.equal(text(doc, '#n-ssh'), '此窗口的智能体、文件和终端均位于 devbox-1。');
   assert.equal(doc.getElementById('b-compose').getAttribute('aria-label'), '关闭消息输入框');
   assert.equal(doc.getElementById('i-search').getAttribute('placeholder'), '搜索对话、命令和代码...');
+  dom.window.close();
+});
+
+test('2.34 cancel, voice record, settings shortcuts, MCP tool and token budget tooltips translate with shortcuts intact', () => {
+  const dom = mount(`
+    <button type="button" data-testid="input-cancel-button" aria-label="Cancel (⌃C)" id="btn-cancel-mac"></button>
+    <button type="button" data-testid="input-cancel-button" aria-label="Cancel (Ctrl+D)" id="btn-cancel-win"></button>
+    <div role="tooltip" id="t-cancel-mac">Cancel (⌃C)</div>
+    <div role="tooltip" id="t-cancel-win">Cancel (Ctrl+D)</div>
+    <div role="tooltip" id="t-rec"></div>
+    <div role="tooltip" id="t-stop-rec"></div>
+    <div role="tooltip" id="t-stop-send">Stop Recording and Send</div>
+    <div role="tooltip"><span class="flex flex-col gap-1 whitespace-nowrap">
+      <span id="sc-1">⌘⏎ Sends immediately</span>
+      <span id="sc-2">⌥⏎ Queues after the turn</span>
+      <span id="sc-3">⌥⏎ On empty prompt, sends next in queue</span>
+    </span></div>
+    <div role="tooltip" id="t-sub">Submit (⏎)</div>
+    <div role="tooltip" id="t-cont">Continue (Enter)</div>
+    <div role="tooltip" id="t-cmt">Comment (⌘M)</div>
+    <div role="tooltip" id="t-dis">Click to disable tool</div>
+    <div role="tooltip" id="t-en">Click to enable tool</div>
+    <div role="tooltip" id="t-blk">Blocked by organization policy</div>
+    <div role="tooltip" id="t-copy">Copied to clipboard</div>
+    <div role="tooltip" id="t-unarch">Unarchive</div>
+    <div role="tooltip" id="t-mute">Mute Antigravity</div>
+    <div role="tooltip" id="t-mplug">Managed by the GitHub plugin</div>
+    <div role="tooltip" id="t-b1">2 rules exceeded the rules budget and were demoted from full inline content to a file-path pointer.</div>
+    <div role="tooltip" id="t-b2">All tools in this MCP server (12,400 tokens) exceeded the customization budget and were excluded from context.</div>
+  `);
+  const doc = dom.window.document;
+  for (const [id, label] of [['t-rec', 'Record Audio'], ['t-stop-rec', 'Stop Recording']]) {
+    const el = doc.getElementById(id);
+    const key = doc.createElement('span');
+    key.className = 'opacity-50';
+    key.textContent = '⇧⌘R';
+    el.append(doc.createTextNode(label), doc.createTextNode(' '), key);
+    dom.window.__AGY_ZH_RUNTIME__.translate(el);
+  }
+  assert.equal(doc.getElementById('btn-cancel-mac').getAttribute('aria-label'), '取消（⌃C）');
+  assert.equal(doc.getElementById('btn-cancel-win').getAttribute('aria-label'), '取消（Ctrl+D）');
+  assert.equal(text(doc, '#t-cancel-mac'), '取消（⌃C）');
+  assert.equal(text(doc, '#t-cancel-win'), '取消（Ctrl+D）');
+  assert.equal(text(doc, '#t-rec'), '录制音频 ⇧⌘R');
+  assert.equal(text(doc, '#t-stop-rec'), '停止录制 ⇧⌘R');
+  assert.equal(text(doc, '#t-stop-send'), '停止录制并发送');
+  assert.equal(text(doc, '#sc-1'), '⌘⏎ 立即发送');
+  assert.equal(text(doc, '#sc-2'), '⌥⏎ 在当前轮次后排队发送');
+  assert.equal(text(doc, '#sc-3'), '⌥⏎ 输入为空时发送队列中的下一条');
+  assert.equal(text(doc, '#t-sub'), '提交（⏎）');
+  assert.equal(text(doc, '#t-cont'), '继续（Enter）');
+  assert.equal(text(doc, '#t-cmt'), '评论（⌘M）');
+  assert.equal(text(doc, '#t-dis'), '点击禁用工具');
+  assert.equal(text(doc, '#t-en'), '点击启用工具');
+  assert.equal(text(doc, '#t-blk'), '组织策略已禁止');
+  assert.equal(text(doc, '#t-copy'), '已复制到剪贴板');
+  assert.equal(text(doc, '#t-unarch'), '取消归档');
+  assert.equal(text(doc, '#t-mute'), '静音 Antigravity');
+  assert.equal(text(doc, '#t-mplug'), '由插件“GitHub”管理');
+  assert.equal(text(doc, '#t-b1'), '2 条规则超出了规则预算，已从完整内联内容降级为文件路径指针。');
+  assert.equal(text(doc, '#t-b2'), '此 MCP 服务器中的所有工具（12,400 个 token）超出了自定义预算，已从上下文中排除。');
   dom.window.close();
 });

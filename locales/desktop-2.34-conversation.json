@@ -717,7 +717,7 @@
     "target": "推荐",
     "context": "Antigravity 2.34.0 内联问答卡片选项中的推荐徽标",
     "scope": "generic",
-    "selector": "[data-testid^=\"inline-card-option-\"] span.rounded-full.text-primary.shrink-0",
+    "selector": "[data-testid^=\"inline-card-option-\"] span.text-primary.shrink-0:is(.rounded-full, .text-xs.font-medium)",
     "selectorMode": "self",
     "contentBoundary": "[data-testid^=\"inline-card-option-\"]",
     "kind": "text",
@@ -874,7 +874,7 @@
     "target": "是，在本次对话中允许",
     "context": "Antigravity 2.34.0 权限请求授权范围选项（自定义权限当前对话生效）",
     "scope": "permission-request",
-    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] > span.text-compact.leading-5.break-words.flex-1.min-w-0",
+    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] > span.text-compact.leading-5.break-words.flex-1.min-w-0, [data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0",
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true

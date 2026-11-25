@@ -1,0 +1,666 @@
+[
+  {
+    "id": "v235.settings.enable-sounds-for-agent",
+    "source": "Enable sounds for agent",
+    "target": "启用智能体提示音",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.enable-notifications-for-agent",
+    "source": "Enable notifications for agent",
+    "target": "启用智能体通知",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.conversation-steps",
+    "source": "Conversation steps",
+    "target": "会话步骤",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.custom-context-menus",
+    "source": "Custom context menus",
+    "target": "自定义上下文菜单",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.screen-reader-mode",
+    "source": "Screen reader mode",
+    "target": "屏幕阅读器模式",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.conversation-width",
+    "source": "Conversation width",
+    "target": "会话宽度",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.terminal-placement",
+    "source": "Terminal placement",
+    "target": "终端位置",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.markdown-artifact-width",
+    "source": "Markdown artifact width",
+    "target": "Markdown 产物宽度",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.context-and-quota-indicator",
+    "source": "Context and quota indicator",
+    "target": "上下文与用量指示器",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.open-links-in",
+    "source": "Open links in",
+    "target": "打开链接的位置",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.download-location",
+    "source": "Download location",
+    "target": "下载位置",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.enable-browser-agent",
+    "source": "Enable browser agent",
+    "target": "启用浏览器智能体",
+    "context": "Antigravity 2.35.1 浏览器设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.browser-js-execution-policy",
+    "source": "Browser JavaScript execution policy",
+    "target": "浏览器 JavaScript 执行策略",
+    "context": "Antigravity 2.35.1 浏览器设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.browser-js-always-proceed",
+    "source": "Always Proceed",
+    "target": "自动执行",
+    "context": "Antigravity 2.35.1 浏览器 JavaScript 执行策略下拉选项（句首大写设置标签关联）",
+    "scope": "settings",
+    "settingLabel": "Browser JavaScript execution policy",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.include-jetski-default-customizations",
+    "source": "Include Jetski default customizations",
+    "target": "包含 Jetski 默认自定义配置",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.prevent-sleep",
+    "source": "Prevent sleep",
+    "target": "防止休眠",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.keep-in-menu-bar",
+    "source": "Keep in menu bar",
+    "target": "保留在菜单栏",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.automatic-check-for-updates",
+    "source": "Automatic check for updates",
+    "target": "自动检查更新",
+    "context": "Antigravity 2.35.1 常规设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.delete-all-remote-agents-data",
+    "source": "Delete all Remote Agents data",
+    "target": "删除所有远程智能体数据",
+    "context": "Antigravity 2.35.1 账号设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.enable-telemetry",
+    "source": "Enable telemetry",
+    "target": "启用遥测",
+    "context": "Antigravity 2.35.1 账号设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.marketing-emails",
+    "source": "Marketing emails",
+    "target": "推广邮件",
+    "context": "Antigravity 2.35.1 账号设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.your-plan-arg",
+    "source": "Your plan: {0}",
+    "target": "您的订阅方案：{0}",
+    "context": "Antigravity 2.35.1 账号设置页订阅方案行",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.your-plan",
+    "source": "Your plan",
+    "target": "您的订阅方案",
+    "context": "Antigravity 2.35.1 账号设置页订阅方案标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.your-plan-prefix",
+    "source": "Your plan: ",
+    "target": "您的订阅方案：",
+    "context": "Antigravity 2.35.1 账号设置页订阅方案前缀",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.google-one-referral",
+    "source": "Google One referral",
+    "target": "Google One 推荐",
+    "context": "Antigravity 2.35.1 账号设置页 Google One 推荐标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.project-required",
+    "source": "Project required",
+    "target": "需要项目",
+    "context": "Antigravity 2.35.1 账号设置页许可证提示",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.license-required",
+    "source": "License required",
+    "target": "需要许可证",
+    "context": "Antigravity 2.35.1 账号设置页许可证提示",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.notification-settings",
+    "source": "Notification settings",
+    "target": "通知设置",
+    "context": "Antigravity 2.35.1 通知设置行标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.device-name",
+    "source": "Device name",
+    "target": "设备名称",
+    "context": "Antigravity 2.35.1 常规设置页设备名称标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.browsing-data",
+    "source": "Browsing data",
+    "target": "浏览数据",
+    "context": "Antigravity 2.35.1 浏览器设置页浏览数据标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.browsing-data-cookies-note",
+    "source": "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing data → Clear.",
+    "target": "内置浏览器为各个网站保存的 Cookie。删除网站的 Cookie 通常会使您退出该网站的登录状态。其他网站数据（本地存储、IndexedDB、缓存）仅在“浏览数据 → 清除”时一并清空。",
+    "context": "Antigravity 2.35.1 浏览器设置页网站 Cookie 详情说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.browser-actuation-rules",
+    "source": "Browser actuation rules",
+    "target": "浏览器操作规则",
+    "context": "Antigravity 2.35.1 浏览器设置页操作规则标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.operating-system",
+    "source": "Operating system",
+    "target": "操作系统",
+    "context": "Antigravity 2.35.1 关于设置页操作系统标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.host-environment",
+    "source": "Host environment",
+    "target": "宿主环境",
+    "context": "Antigravity 2.35.1 关于设置页宿主环境标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.user-type",
+    "source": "User type",
+    "target": "用户类型",
+    "context": "Antigravity 2.35.1 关于设置页用户类型标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.enable-ai-credit-overages",
+    "source": "Enable AI credit overages",
+    "target": "模型配额用尽后使用 AI 点数",
+    "context": "Antigravity 2.35.1 账号设置页 AI 点数超额开关标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.available-ai-credits",
+    "source": "Available AI credits: {0}",
+    "target": "可用 AI 点数：{0}",
+    "context": "Antigravity 2.35.1 账号设置页可用 AI 点数",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.vscode-keyboard-shortcuts",
+    "source": "VS Code keyboard shortcuts",
+    "target": "VS Code 键盘快捷键",
+    "context": "Antigravity 2.35.1 快捷键设置页 VS Code 快捷键开关标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.build-with-google-plugins",
+    "source": "Build With Google plugins",
+    "target": "使用 Google 插件开发",
+    "context": "Antigravity 2.35.1 设置页插件目录入口标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.manage-hooks",
+    "source": "Manage hooks",
+    "target": "管理钩子",
+    "context": "Antigravity 2.35.1 开发者设置页管理钩子标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.font-size",
+    "source": "Font size",
+    "target": "字号",
+    "context": "Antigravity 2.35.1 外观设置页字号下拉标签",
+    "scope": "settings",
+    "selector": "[id^=\"dropdown-label-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.new-automation",
+    "source": "New automation",
+    "target": "新建自动化",
+    "context": "Antigravity 2.35.1 自动化触发器新建按钮标题",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.cog-repo-desc",
+    "source": "Git-on-Borg repository used when creating a new Cog workspace from your initial prompt (e.g., chromium/chromium/src or android/platform/superproject).",
+    "target": "根据初始提示创建新 Cog 工作区时使用的 Git-on-Borg 仓库（例如 chromium/chromium/src 或 android/platform/superproject）。",
+    "context": "Antigravity 2.35.1 常规设置页默认 Cog 仓库说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.cog-repo-placeholder",
+    "source": "e.g., chromium/chromium/src",
+    "target": "例如：chromium/chromium/src",
+    "context": "Antigravity 2.35.1 常规设置页默认 Cog 仓库输入框占位提示",
+    "scope": "settings",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.model-selection",
+    "source": "Model selection",
+    "target": "模型选择",
+    "context": "Antigravity 2.35.1 Orchestrator 模型选择模式开关标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.model-selection-desc",
+    "source": "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.",
+    "target": "默认模式使用服务端管理的路由和 Orchestrator 额度；自定义模式可为编排与执行固定指定模型。",
+    "context": "Antigravity 2.35.1 Orchestrator 模型选择模式说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.orchestrator-model-selection-aria",
+    "source": "Orchestrator model selection",
+    "target": "Orchestrator 模型选择",
+    "context": "Antigravity 2.35.1 Orchestrator 模型选择按钮组无障碍标签",
+    "scope": "settings",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.settings.default-gemini-pro",
+    "source": "Default (Gemini Pro)",
+    "target": "默认（Gemini Pro）",
+    "context": "Antigravity 2.35.1 Orchestrator 默认模型选项",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.title",
+    "source": "Dictation languages",
+    "target": "听写语言",
+    "context": "Antigravity 2.35.1 语音听写语言设置标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.description",
+    "source": "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.",
+    "target": "将语音听写限制为按优先级排列的所选语言。留空则自动检测。",
+    "context": "Antigravity 2.35.1 语音听写语言设置说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.reset",
+    "source": "Reset to auto",
+    "target": "重置为自动检测",
+    "context": "Antigravity 2.35.1 语音听写语言重置按钮",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.auto-detect",
+    "source": "Auto-detect (browser defaults)",
+    "target": "自动检测（浏览器默认）",
+    "context": "Antigravity 2.35.1 语音听写语言自动检测占位胶囊",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.selected-aria",
+    "source": "Selected dictation languages",
+    "target": "已选听写语言",
+    "context": "Antigravity 2.35.1 已选听写语言列表无障碍标签",
+    "scope": "settings",
+    "selector": "[data-testid=\"dictation-languages-pills\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.search-placeholder",
+    "source": "Search languages to add (e.g. English, Spanish, 中文, yue)...",
+    "target": "搜索要添加的语言（如 English、Spanish、中文、yue）...",
+    "context": "Antigravity 2.35.1 听写语言搜索框占位提示",
+    "scope": "settings",
+    "selector": "[data-testid=\"dictation-languages-search-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.toggle-list-aria",
+    "source": "Toggle language list",
+    "target": "展开或收起语言列表",
+    "context": "Antigravity 2.35.1 听写语言列表切换按钮无障碍标签",
+    "scope": "settings",
+    "selector": "[data-testid=\"dictation-languages-toggle\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.options-aria",
+    "source": "Dictation language options",
+    "target": "听写语言选项",
+    "context": "Antigravity 2.35.1 听写语言弹窗无障碍标签",
+    "scope": "settings",
+    "selector": "[data-testid=\"dictation-languages-popover\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.available-aria",
+    "source": "Available dictation languages",
+    "target": "可选听写语言",
+    "context": "Antigravity 2.35.1 可选听写语言列表框无障碍标签",
+    "scope": "settings",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.no-match",
+    "source": "No matching languages for \"{0}\"",
+    "target": "没有与“{0}”匹配的语言",
+    "context": "Antigravity 2.35.1 听写语言搜索无结果提示",
+    "scope": "settings",
+    "selector": "[data-testid=\"dictation-languages-popover\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\"\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.dictation.reorder-hint",
+    "source": "Click items to multi-select · Drag or ‹/› pills to reorder",
+    "target": "点击选项可多选 · 拖拽标签或点击 ‹/› 可调整优先级顺序",
+    "context": "Antigravity 2.35.1 听写语言弹窗底部操作提示",
+    "scope": "settings",
+    "selector": "[data-testid=\"dictation-languages-popover\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.title",
+    "source": "Plugin permissions",
+    "target": "插件权限",
+    "context": "Antigravity 2.35.1 权限设置与插件详情页插件权限标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permissions-row\"], [data-testid=\"plugin-detail\"], [data-testid=\"settings-surface\"], .max-w-2xl.mx-auto.flex-col.gap-4",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.desc",
+    "source": "Changes plugins can make without asking.",
+    "target": "插件无需询问即可执行的操作。",
+    "context": "Antigravity 2.35.1 工具权限页插件权限行说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.allowed-by-you",
+    "source": "Allowed by you",
+    "target": "您已允许的权限",
+    "context": "Antigravity 2.35.1 插件权限页用户授权分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permissions-allowed\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.allowed-empty",
+    "source": "Nothing is always allowed. You'll be asked before this plugin makes changes.",
+    "target": "暂无始终允许的操作。此插件在做出更改前会向您询问。",
+    "context": "Antigravity 2.35.1 插件权限页暂无授权空状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permissions-allowed\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.included",
+    "source": "Included with plugin",
+    "target": "插件内置权限",
+    "context": "Antigravity 2.35.1 插件权限页内置权限分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permissions-included\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.included-desc",
+    "source": "These come with the plugin and can't be revoked.",
+    "target": "这些权限随插件自带，无法撤销。",
+    "context": "Antigravity 2.35.1 插件权限页内置权限分区说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permissions-included\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.revoke-all",
+    "source": "Revoke all",
+    "target": "全部撤销",
+    "context": "Antigravity 2.35.1 插件权限分组及确认弹窗全部撤销按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permission-group\"], [data-testid=\"confirm-revoke-all\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.revoke-all-body",
+    "source": "All {0} will be revoked. The plugin will ask before doing this again.",
+    "target": "将撤销全部 {0} 项授权。之后插件再次执行此类操作时会先询问您。",
+    "context": "Antigravity 2.35.1 撤销插件权限分组确认弹窗说明",
+    "scope": "dialog",
+    "selector": "[data-testid=\"plugin-permission-revoke-all-modal\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.always-allowed",
+    "source": "Always allowed",
+    "target": "始终允许",
+    "context": "Antigravity 2.35.1 插件权限行全局授权状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permission-row\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.allowed-in-project",
+    "source": "Allowed in {0}",
+    "target": "已在 {0} 中允许",
+    "context": "Antigravity 2.35.1 插件权限行项目内授权状态，保留项目名",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permission-row\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.name-unavailable",
+    "source": "Name unavailable",
+    "target": "名称不可用",
+    "context": "Antigravity 2.35.1 插件权限行未知资源名称默认占位",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permission-name\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-permission-name\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-perms.any-resource",
+    "source": "Any resource",
+    "target": "任意资源",
+    "context": "Antigravity 2.35.1 插件权限行任意资源范围默认标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-permission-name\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-permission-name\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.mcp.error-signin",
+    "source": "Error signing in to MCP server: {0}",
+    "target": "登录 MCP 服务器出错：{0}",
+    "context": "Antigravity 2.35.1 MCP 服务器登录失败错误提示；保留原始错误详情",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.mcp.error-start-unsupported",
+    "source": "Error starting sign-in: this host can't start it",
+    "target": "无法启动登录：当前宿主不支持发起登录",
+    "context": "Antigravity 2.35.1 插件账号或 MCP 宿主无法启动登录提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.mcp.error-start",
+    "source": "Error starting sign-in: {0}",
+    "target": "启动登录出错：{0}",
+    "context": "Antigravity 2.35.1 启动登录失败错误提示；保留原始错误详情",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  }
+]

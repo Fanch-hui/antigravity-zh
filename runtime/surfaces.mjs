@@ -139,9 +139,33 @@ const protectedSelectors = [
   '[data-testid="plugin-nav-items"] [data-entry-key]',
   '[data-testid="plugins-submenu-item"]',
   '[data-testid="image-strip-viewer-caption"]',
-  '[data-testid="planner-response-debug-error"]'
+  '[data-testid="planner-response-debug-error"]',
+  '[data-testid="inline-card-freeform-answer"]',
+  '[data-testid^="inline-permission-scope-"] strong',
+  '[data-testid="plugin-permission-name"]',
+  '[data-testid="plugin-permission-group"] button > span.truncate',
+  '[data-testid="plugin-permission-default-row"]',
+  '[data-testid="plugin-permissions-allowed"] > div > div.px-1.pt-1.text-xs.font-medium.text-muted-foreground',
+  '[data-testid="plugin-grant-card"]',
+  '[data-testid="coordinator-hover-card-title"]',
+  '[data-testid="coordinator-hover-card-description"]',
+  '[data-testid="sidebar-agent-hover-card-title"]',
+  '[data-testid="sidebar-agent-hover-card-description"]',
+  '[data-testid="sidebar-agent-hover-card-status"] > span.truncate.text-muted-foreground',
+  '[data-testid^="sidebar-agent-row-"] span.truncate',
+  '[data-testid="coordinators-show-item"]',
+  '[data-testid^="conversation-project-"]',
+  '[data-testid^="filter-custom-"]',
+  '[data-testid^="dictation-language-option-"]',
+  '[data-testid^="dictation-language-pill-"] > span',
+  '[data-testid="doc-row-title"]',
+  '[data-testid="quote-scope-pill"]',
+  '[data-testid="skill-scope-item-pill"]',
+  '[data-testid^="trigger-cel-self-"]',
+  '[data-testid="sidebar-wsl-label"]',
+  '[data-testid="trigger-event-filter-error"]'
 ].join(',');
-const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"]), [data-testid="inline-card"] [role="radiogroup"], [data-testid="inline-card"] [role="group"], [data-testid="subagent-permission-source"], [data-testid="plugin-sidebar-more-button"], [data-testid="image-strip-tile"], [data-testid="image-strip-viewer-thumbnail"], [data-testid="coordinator-worker-stop"]';
+const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"]), [data-testid="inline-card"] [role="radiogroup"], [data-testid="inline-card"] [role="group"], [data-testid="subagent-permission-source"], [data-testid="plugin-sidebar-more-button"], [data-testid="image-strip-tile"], [data-testid="image-strip-viewer-thumbnail"], [data-testid="coordinator-worker-stop"], [data-testid="inline-card-dismiss"], [data-testid="permission-trigger-command"], [data-testid="plugin-permission-row"], [data-testid="plugin-permission-row"] button, [data-testid="plugin-permission-group"] button[aria-label], [data-testid="plugin-permission-default-row"], [data-testid="plugin-grant-card"], [data-testid^="sidebar-agent-row-"], [data-testid^="filter-custom-"], [data-testid^="trigger-cel-self-"], [data-testid^="dictation-language-pill-"] button';
 const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"]';
 const scopes = {
   settings: settingsSelector,
@@ -218,7 +242,19 @@ const staticSurface = [
   '[data-testid="inline-card"][data-inline-card-state="answered"] > span.text-muted-foreground',
   '[data-testid="task-deadline-remaining"]',
   '[data-testid="conversation-hover-card-kind"]',
-  '[data-testid="conversation-row-draft"]'
+  '[data-testid="conversation-row-draft"]',
+  '[data-testid="inline-card-settled-label"]',
+  '[data-testid="inline-card"][data-inline-card-state="cleared"]',
+  '[data-testid="inline-card"][data-inline-card-state="expired"] > span',
+  '[data-testid="permission-trigger-command"]',
+  '[data-testid="plugin-permissions-allowed"]',
+  '[data-testid="plugin-permissions-included"]',
+  '[data-testid="plugin-permission-revoke-all-modal"]',
+  '[data-testid="coordinator-hover-card-counts"]',
+  '[data-testid="sidebar-agent-hover-card-status"]',
+  '[data-testid="dictation-languages-popover"]',
+  '[data-testid="dictation-languages-pills"]',
+  '[data-testid="voice-settings-dictation-languages"]'
 ].join(',');
 const controls = 'button, label, select, option, [role="button"], [role="tab"], [role="checkbox"], [role="switch"], [role="menuitem"], [role="option"]';
 const commandMenu = {
@@ -234,7 +270,7 @@ const contentBoundaries = [
   { owner: 'body:has([data-testid="voice-settings-mic"] [role="combobox"][aria-expanded="true"]) [data-select-popup]', selector: 'body:has([data-testid="voice-settings-mic"] [role="combobox"][aria-expanded="true"]) [data-select-popup] [role="option"] .truncate', kind: 'text' },
   { owner: '[role="tooltip"] [class~="max-w-[200px]"]', selector: '[role="tooltip"] [class~="max-w-[200px]"]', kind: 'text' },
   { owner: '[data-testid="user-input-step"]', selector: '[data-testid="user-input-step"] [data-testid="revert-button"]', kind: 'attribute', attributes: ['aria-label'] },
-  { owner: '[data-testid="user-input-step"]', selector: '[data-testid="user-input-step"] :is([data-testid="user-message-actions"], .user-input-buttons-container) > span[data-screenshot-volatile].text-muted-foreground.select-none.px-1.mr-1.self-center.whitespace-nowrap', kind: 'text' },
+  { owner: '[data-testid="user-input-step"]', selector: '[data-testid="user-input-step"] :is([data-testid="user-message-actions"], .user-input-buttons-container) > span[data-screenshot-volatile].text-muted-foreground.select-none.px-1:is(.mr-1, .me-1).self-center.whitespace-nowrap', kind: 'text' },
   { owner: '[data-testid="side-question-question"]', selector: '[data-testid="side-question-question"] > span.shrink-0', kind: 'text' },
   { owner: '[data-testid="side-question-tab-header-title"]', selector: '[data-testid="side-question-tab-header-title"] > [data-testid="side-question-tab-header-prefix"]', kind: 'text' },
   { owner: '[data-testid="side-question-tab-header-title"]', selector: '[data-testid="side-question-tab-header-title"]', kind: 'text' },
@@ -265,13 +301,17 @@ const contentBoundaries = [
   { owner: '[data-testid="plugin-source-caution-modal"] > .flex.items-start', selector: '[data-testid="plugin-source-caution-modal"] > .flex.items-start span.inline-flex.rounded-full', kind: 'text' },
   { owner: '[data-testid="plugin-source-caution-modal"] > ul > li', selector: '[data-testid="plugin-source-caution-modal"] > ul > li span.inline-flex.rounded-full', kind: 'text' },
   { owner: '[data-testid^="bundle-card-"] > .min-w-0.flex.flex-col.gap-2', selector: '[data-testid^="bundle-card-"] > .min-w-0.flex.flex-col.gap-2 > .flex.items-center.gap-3.min-w-0 > .flex.items-center.gap-2.min-w-0 > span.inline-flex.rounded-full', kind: 'text' },
-  { owner: '[data-testid^="inline-card-option-"]', selector: '[data-testid^="inline-card-option-"] span.rounded-full.text-primary.shrink-0', kind: 'text' },
+  { owner: '[data-testid^="inline-card-option-"]', selector: '[data-testid^="inline-card-option-"] span.text-primary.shrink-0:is(.rounded-full, .text-xs.font-medium)', kind: 'text' },
   { owner: '[data-testid="inline-card"][data-inline-card-state="answered"] > span.font-medium.break-words', selector: '[data-testid="inline-card"][data-inline-card-state="answered"] > span.font-medium.break-words', kind: 'text' },
   { owner: '[data-testid="inline-card-error"]', selector: '[data-testid="inline-card-error"]', kind: 'text' },
   { owner: '[data-testid="model-selector-orchestrator-model"]', selector: '[data-testid="model-selector-orchestrator-model"]', kind: 'text' },
   { owner: '[data-testid="orchestrator-model"] [id^="orchestrator-picker-value-"]', selector: '[data-testid="orchestrator-model"] [id^="orchestrator-picker-value-"] > span.min-w-0.truncate', kind: 'text' },
   { owner: '[data-testid="orchestrator-executor-model"] [id^="orchestrator-picker-value-"]', selector: '[data-testid="orchestrator-executor-model"] [id^="orchestrator-picker-value-"] > span.min-w-0.truncate', kind: 'text' },
   { owner: '[data-testid="marketplace-category-chip"]', selector: '[data-testid="marketplace-category-chip"] > button', kind: 'attribute', attributes: ['aria-label'] },
+  { owner: '[data-testid="plugin-permission-name"]', selector: '[data-testid="plugin-permission-name"]', kind: 'text' },
+  { owner: '[data-testid="plugin-grant-card"]', selector: '[data-testid="plugin-grant-card"] button', kind: 'text' },
+  { owner: '[data-testid^="location-cloud"]:not(:has(> span.flex.min-w-0.flex-col))', selector: '[data-testid="location-cloud"]:not([data-env-id]):not(:has(> span.flex.min-w-0.flex-col))', kind: 'text' },
+  { owner: '[data-testid^="location-cloud"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', selector: '[data-testid="location-cloud"]:not([data-env-id]) > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', kind: 'text' },
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

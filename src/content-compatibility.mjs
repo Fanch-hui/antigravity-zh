@@ -148,7 +148,8 @@ export function checkFixedControlCompatibility(source, queries, closing) {
     requireRule('revert-control', valid);
   }
   if (marker('user-message-actions').length) {
-    const times = matching('span', 'text-muted-foreground select-none px-1 mr-1 self-center whitespace-nowrap');
+    const times = matching('span', 'text-muted-foreground select-none px-1 self-center whitespace-nowrap')
+      .filter(node => node.classes.has('mr-1') || node.classes.has('me-1'));
     const valid = marker('user-message-actions').some(owner => times.some(node => {
       const value = content(node).match(/^,\s*([\w$]+)\s*$/)?.[1];
       if (!value || !/["']data-screenshot-volatile["']\s*:\s*!0/.test(node.props)) return false;
@@ -259,10 +260,11 @@ export function checkAdditionalContentCompatibility(source, queries, closing) {
   if (marker('location-local').length) {
     const local = marker('location-local').some(owner => matching('span', 'flex items-baseline min-w-0')
       .some(body => contains(owner, body) && matching('span', 'truncate').some(node => childOf(body, node))));
-    const cloud = matching(null, '').some(node => /["']data-testid["']\s*:\s*[\w$]+\.id===\s*["']default["']\s*\?\s*["']location-cloud["']\s*:\s*`location-cloud-\$\{/.test(node.props)
+    const dynamicCloud = matching(null, '').some(node => /["']data-testid["']\s*:\s*[\w$]+\.id===\s*["']default["']\s*\?\s*["']location-cloud["']\s*:\s*`location-cloud-\$\{/.test(node.props)
       && /["']data-env-id["']\s*:\s*[\w$]+\.id/.test(node.props)
       && /^,\s*[\w$]+\.name\s*$/.test(content(node)));
-    requireRule('location-content', local && cloud);
+    const staticCloud = marker('location-cloud').some(node => /^,\s*["']Remote["']\s*$/.test(content(node)));
+    requireRule('location-content', local && (dynamicCloud || staticCloud));
   }
 
   if (source.includes('"plugin-connection-local"') || marker('plugin-connection-cloud').length) {

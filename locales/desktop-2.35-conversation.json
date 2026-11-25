@@ -1,0 +1,998 @@
+[
+  {
+    "id": "v235.inline-perm.badge",
+    "source": "Permission",
+    "target": "权限",
+    "context": "Antigravity 2.35.1 内联权限卡片顶部徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-badge\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.decision-aria",
+    "source": "Permission decision",
+    "target": "权限决策",
+    "context": "Antigravity 2.35.1 内联权限卡片决策按钮组无障碍标签",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [role=\"group\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.command-prefix",
+    "source": "Command:",
+    "target": "命令：",
+    "context": "Antigravity 2.35.1 权限卡片触发命令前缀，命令行值保留原文",
+    "scope": "generic",
+    "selector": "[data-testid=\"permission-trigger-command\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.yes-allow-task",
+    "source": "Yes, allow for this task",
+    "target": "是，在当前任务中允许",
+    "context": "Antigravity 2.35.1 权限请求授权范围选项（当前任务生效）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.yes-allow-in-conversation",
+    "source": "Yes, allow in this conversation",
+    "target": "是，在此对话中允许",
+    "context": "Antigravity 2.35.1 权限请求授权范围选项（当前对话生效）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.yes-always-allow-project",
+    "source": "Yes, always allow in this project",
+    "target": "是，在此项目中始终允许",
+    "context": "Antigravity 2.35.1 权限请求授权范围选项（当前项目生效）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-allow-downloads-from",
+    "source": "Yes, allow downloads from",
+    "target": "是，允许下载来自",
+    "context": "Antigravity 2.35.1 富文本权限选项分段前缀（保留加粗来源值）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-always-allow-downloads-from",
+    "source": "Yes, always allow downloads from",
+    "target": "是，始终允许下载来自",
+    "context": "Antigravity 2.35.1 富文本权限选项分段前缀（保留加粗来源值）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-always-allow",
+    "source": "Yes, always allow",
+    "target": "是，始终允许",
+    "context": "Antigravity 2.35.1 富文本权限选项分段前缀（保留加粗网址或来源值）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-save-rule-for",
+    "source": "Yes, save rule for '",
+    "target": "是，保存规则‘",
+    "context": "Antigravity 2.35.1 富文本权限选项分段前缀（保留加粗规则值）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-and-always-allow-for",
+    "source": "Yes, and always allow '",
+    "target": "是，并始终允许‘",
+    "context": "Antigravity 2.35.1 富文本权限选项分段前缀（保留加粗规则值）",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-for-this-run",
+    "source": "for this run",
+    "target": "（本次运行）",
+    "context": "Antigravity 2.35.1 富文本权限选项分段后缀",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-in-this-conversation",
+    "source": "in this conversation",
+    "target": "（在此对话中）",
+    "context": "Antigravity 2.35.1 富文本权限选项分段后缀",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-quote-in-this-conversation",
+    "source": "' in this conversation",
+    "target": "’（在此对话中）",
+    "context": "Antigravity 2.35.1 富文本权限选项分段后缀",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-quote-globally",
+    "source": "' globally",
+    "target": "’（全局）",
+    "context": "Antigravity 2.35.1 富文本权限选项分段后缀",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-perm.part-quote-end",
+    "source": "'",
+    "target": "’",
+    "context": "Antigravity 2.35.1 富文本权限选项结尾引号",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"inline-permission-card\"] [data-testid^=\"inline-permission-scope-\"] span.break-words.min-w-0:has(> strong.font-semibold.text-foreground), [data-testid=\"ask-question-option-text\"]:has(> strong.font-semibold.text-foreground)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-card.no-longer-active",
+    "source": "No longer active",
+    "target": "已不再活跃",
+    "context": "Antigravity 2.35.1 已清除内联卡片状态提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"][data-inline-card-state=\"cleared\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-card.dismissed",
+    "source": "Dismissed",
+    "target": "已忽略",
+    "context": "Antigravity 2.35.1 已忽略内联卡片状态标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-settled-label\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-card.answered-in-chat",
+    "source": "Answered in chat",
+    "target": "已在对话中回答",
+    "context": "Antigravity 2.35.1 已在对话中回答内联卡片状态标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-settled-label\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-card.freeform-placeholder",
+    "source": "Type your own answer",
+    "target": "输入您自己的回答",
+    "context": "Antigravity 2.35.1 内联问答卡片自由输入占位提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-freeform-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-card.freeform-aria",
+    "source": "Type your own answer",
+    "target": "输入您自己的回答",
+    "context": "Antigravity 2.35.1 内联问答卡片自由输入无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card-freeform-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.inline-card.chosen-sr",
+    "source": "Chosen",
+    "target": "已选择",
+    "context": "Antigravity 2.35.1 决策卡片已选选项屏幕阅读器提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-card\"] span.sr-only, [data-testid=\"inline-permission-card\"] span.sr-only",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugin-grant.manage-permissions",
+    "source": "Manage permissions",
+    "target": "管理权限",
+    "context": "Antigravity 2.35.1 会话内插件授权卡片管理权限按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-grant-card\"] button",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"plugin-grant-card\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.location.remote-plain",
+    "source": "Remote",
+    "target": "远程",
+    "context": "Antigravity 2.35.1 位置选择器静态远程菜单项",
+    "scope": "menu",
+    "selector": "[data-testid=\"location-cloud\"]:not([data-env-id]):not(:has(> span.flex.min-w-0.flex-col))",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"location-cloud\"]:not(:has(> span.flex.min-w-0.flex-col))",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.location.remote-with-desc",
+    "source": "Remote",
+    "target": "远程",
+    "context": "Antigravity 2.35.1 位置选择器带描述的静态远程菜单项",
+    "scope": "menu",
+    "selector": "[data-testid=\"location-cloud\"]:not([data-env-id]) > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"location-cloud\"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v235.project.clone-from-remote",
+    "source": "Clone from Remote",
+    "target": "从远程克隆",
+    "context": "Antigravity 2.35.1 项目选择器新建远程项目按钮提示",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v235.project.clone-from-local",
+    "source": "Clone from This Computer",
+    "target": "从此电脑克隆",
+    "context": "Antigravity 2.35.1 项目选择器从此电脑克隆按钮提示",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v235.project.search-repositories",
+    "source": "Search Repositories…",
+    "target": "搜索仓库…",
+    "context": "Antigravity 2.35.1 GitHub 仓库选择器搜索框占位提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-github-repos-search\"] > input",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v235.project.search-hosts",
+    "source": "Search Hosts…",
+    "target": "搜索主机…",
+    "context": "Antigravity 2.35.1 SSH 主机选择器搜索框占位提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-ssh-host-search\"] > input",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.cloud-conversation",
+    "source": "Cloud Conversation",
+    "target": "云端会话",
+    "context": "Antigravity 2.35.1 云端会话标签或按钮",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.cloud-conversation-aria",
+    "source": "Cloud conversation",
+    "target": "云端会话",
+    "context": "Antigravity 2.35.1 云端会话图标无障碍标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.create-agent",
+    "source": "Create Agent",
+    "target": "创建智能体",
+    "context": "Antigravity 2.35.1 侧栏创建智能体按钮",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.new-agent-aria",
+    "source": "New agent",
+    "target": "新建智能体",
+    "context": "Antigravity 2.35.1 新建智能体菜单按钮无障碍标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.for-me",
+    "source": "For Me",
+    "target": "供我使用",
+    "context": "Antigravity 2.35.1 新建智能体菜单个人选项",
+    "scope": "menu",
+    "selector": "[data-testid=\"new-agent-personal-option\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.for-me-desc",
+    "source": "Personal agent running as you",
+    "target": "以您的身份运行的个人智能体",
+    "context": "Antigravity 2.35.1 新建智能体菜单个人选项说明",
+    "scope": "menu",
+    "selector": "[data-testid=\"new-agent-personal-option\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.for-my-team",
+    "source": "For My Team",
+    "target": "供团队使用",
+    "context": "Antigravity 2.35.1 新建智能体菜单团队选项",
+    "scope": "menu",
+    "selector": "[data-testid=\"new-agent-team-option\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.for-my-team-desc",
+    "source": "Shared agent for your team",
+    "target": "供团队共享的智能体",
+    "context": "Antigravity 2.35.1 新建智能体菜单团队选项说明",
+    "scope": "menu",
+    "selector": "[data-testid=\"new-agent-team-option\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.coordinators-options-aria",
+    "source": "Coordinators Options",
+    "target": "协调者选项",
+    "context": "Antigravity 2.35.1 侧栏协调者更多按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"coordinators-more-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.inbox",
+    "source": "Inbox",
+    "target": "收件箱",
+    "context": "Antigravity 2.35.1 侧栏收件箱模式分段开关选项",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-inbox-mode\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.inbox-mode-aria",
+    "source": "Inbox Mode",
+    "target": "收件箱模式",
+    "context": "Antigravity 2.35.1 自定义侧栏收件箱模式分段开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-inbox-mode\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.resolved",
+    "source": "Resolved",
+    "target": "已解决",
+    "context": "Antigravity 2.35.1 侧栏收件箱模式已解决标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-inbox-mode\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.resolve",
+    "source": "Resolve",
+    "target": "标记为已解决",
+    "context": "Antigravity 2.35.1 会话操作标记为已解决菜单项与提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-resolve-button\"], [data-testid=\"conversation-resolve-menu-item\"], .compact-tooltip[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.return-to-inbox",
+    "source": "Return to Inbox",
+    "target": "移回收件箱",
+    "context": "Antigravity 2.35.1 会话操作移回收件箱菜单项与提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-resolve-button\"], [data-testid=\"conversation-resolve-menu-item\"], .compact-tooltip[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.moved-to-resolved",
+    "source": "Moved to Resolved.",
+    "target": "已移至“已解决”。",
+    "context": "Antigravity 2.35.1 会话移至已解决通知提示",
+    "scope": "notification",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.auto-resolve",
+    "source": "Auto-Resolve",
+    "target": "自动解决",
+    "context": "Antigravity 2.35.1 自定义侧栏自动解决标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-sidebar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.auto-resolve-info",
+    "source": "Move idle Inbox conversations to Resolved automatically after the selected time.",
+    "target": "在所选时间后自动将空闲的收件箱会话移至“已解决”。",
+    "context": "Antigravity 2.35.1 自定义侧栏自动解决说明提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.working-section",
+    "source": "Working Section",
+    "target": "运行中分区",
+    "context": "Antigravity 2.35.1 自定义侧栏运行中分区标签及无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-sidebar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.working-section-aria",
+    "source": "Working Section",
+    "target": "运行中分区",
+    "context": "Antigravity 2.35.1 自定义侧栏运行中分区开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-fold-working\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.working-section-info",
+    "source": "Keep running conversations in a separate Working section instead of in the Inbox.",
+    "target": "将运行中的会话保留在独立的“运行中”分区，而非收件箱内。",
+    "context": "Antigravity 2.35.1 自定义侧栏运行中分区说明提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.auto-pin-info",
+    "source": "Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.",
+    "target": "发送消息时自动置顶会话。可按需取消置顶以保持已置顶列表精简。",
+    "context": "Antigravity 2.35.1 自定义侧栏自动置顶说明提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.auto-resolve-never",
+    "source": "Never",
+    "target": "从不",
+    "context": "Antigravity 2.35.1 自定义侧栏自动解决时间选项从不",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-auto-resolve\"], [data-testid^=\"customize-auto-resolve-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.auto-resolve-days",
+    "source": "{0} days",
+    "target": "{0} 天",
+    "context": "Antigravity 2.35.1 自定义侧栏自动解决天数选项",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-auto-resolve\"], [data-testid^=\"customize-auto-resolve-\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.show-automations",
+    "source": "Show Automations",
+    "target": "显示自动化任务",
+    "context": "Antigravity 2.35.1 自定义侧栏显示自动化任务开关",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.show-automations-aria",
+    "source": "Show Automations",
+    "target": "显示自动化任务",
+    "context": "Antigravity 2.35.1 自定义侧栏显示自动化任务开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-filter-scheduled\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.show-plugins",
+    "source": "Show Plugins",
+    "target": "显示插件",
+    "context": "Antigravity 2.35.1 自定义侧栏显示插件开关",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.show-plugins-aria",
+    "source": "Show Plugins",
+    "target": "显示插件",
+    "context": "Antigravity 2.35.1 自定义侧栏显示插件开关无障碍标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-filter-plugins\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.subtitle-label",
+    "source": "Subtitle",
+    "target": "副标题",
+    "context": "Antigravity 2.35.1 自定义侧栏显示配置副标题行",
+    "scope": "dialog",
+    "selector": "[data-testid=\"customize-sidebar-modal\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.new-project",
+    "source": "New {0}...",
+    "target": "新建{0}...",
+    "context": "Antigravity 2.35.1 会话右键菜单新建项目或工作区",
+    "scope": "menu",
+    "selector": "[data-testid=\"conversation-projects-new\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:Project|Workspace)"
+    },
+    "captureMappings": {
+      "0": {
+        "Project": "项目",
+        "Workspace": "工作区"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.remove-from-project",
+    "source": "Remove from {0}",
+    "target": "从{0}中移除",
+    "context": "Antigravity 2.35.1 会话右键菜单从项目或工作区移除",
+    "scope": "menu",
+    "selector": "[data-testid=\"conversation-projects-remove\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:Project|Workspace)"
+    },
+    "captureMappings": {
+      "0": {
+        "Project": "项目",
+        "Workspace": "工作区"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.move-to-project",
+    "source": "Move to {0}",
+    "target": "移至{0}",
+    "context": "Antigravity 2.35.1 会话右键菜单移至项目或工作区子菜单",
+    "scope": "menu",
+    "selector": "[data-testid=\"conversation-projects-submenu\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:Project|Workspace)"
+    },
+    "captureMappings": {
+      "0": {
+        "Project": "项目",
+        "Workspace": "工作区"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.confirm-remove-project",
+    "source": "Remove this conversation from its {0}?",
+    "target": "确定要将此会话从其所属{0}中移除吗？",
+    "context": "Antigravity 2.35.1 移动会话归属确认弹窗",
+    "scope": "dialog",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:project|workspace)"
+    },
+    "captureMappings": {
+      "0": {
+        "project": "项目",
+        "workspace": "工作区"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.confirm-move-project",
+    "source": "Move this conversation to \"{0}\"?",
+    "target": "确定要将此会话移至“{0}”吗？",
+    "context": "Antigravity 2.35.1 移动会话到指定项目确认弹窗，保留目标名称",
+    "scope": "dialog",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\"\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.confirm-move-btn",
+    "source": "Move",
+    "target": "移动",
+    "context": "Antigravity 2.35.1 移动会话确认弹窗确认按钮",
+    "scope": "dialog",
+    "selector": "[data-testid=\"confirm-move-conversation-project\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.chat.continue-current-workspace",
+    "source": "Continue in Current Workspace",
+    "target": "在当前工作区继续",
+    "context": "Antigravity 2.35.1 继续新会话工作区选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v235.chat.continue-shared-workspace",
+    "source": "Continue in Shared Workspace",
+    "target": "在共享工作区继续",
+    "context": "Antigravity 2.35.1 继续新会话工作区选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v235.chat.continue-new-workspace",
+    "source": "Continue in New Workspace",
+    "target": "在新工作区继续",
+    "context": "Antigravity 2.35.1 继续新会话工作区选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v235.chat.continue-new-convo-aria",
+    "source": "Continue as a new conversation",
+    "target": "作为新会话继续",
+    "context": "Antigravity 2.35.1 作为新会话继续按钮无障碍标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.history.loading-messages",
+    "source": "Loading messages…",
+    "target": "正在加载消息…",
+    "context": "Antigravity 2.35.1 会话消息加载状态",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.history.loading-newer",
+    "source": "Loading newer messages…",
+    "target": "正在加载更新的消息…",
+    "context": "Antigravity 2.35.1 会话较新消息加载状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"load-newer-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.waiting-admin",
+    "source": "Waiting for approval to grant administrator access",
+    "target": "正在等待批准授予管理员权限",
+    "context": "Antigravity 2.35.1 智能体等待管理员授权状态提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.waiting-on-you",
+    "source": "{0} waiting on you",
+    "target": "{0} 等候您处理",
+    "context": "Antigravity 2.35.1 侧栏智能体等待计数无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"attention-count\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.active",
+    "source": "Active",
+    "target": "运行中",
+    "context": "Antigravity 2.35.1 侧栏智能体悬停卡片状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidebar-agent-hover-card-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.provisioning",
+    "source": "Provisioning",
+    "target": "正在配置",
+    "context": "Antigravity 2.35.1 侧栏智能体悬停卡片状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidebar-agent-hover-card-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.updating",
+    "source": "Updating",
+    "target": "更新中",
+    "context": "Antigravity 2.35.1 侧栏智能体悬停卡片状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidebar-agent-hover-card-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.stalled",
+    "source": "Stalled",
+    "target": "已停滞",
+    "context": "Antigravity 2.35.1 侧栏智能体悬停卡片状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidebar-agent-hover-card-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.waiting-count",
+    "source": "{0} waiting",
+    "target": "{0} 个等待中",
+    "context": "Antigravity 2.35.1 侧栏智能体悬停卡片等待数量",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidebar-agent-hover-card-status\"] > span",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.coord-blocked",
+    "source": "blocked",
+    "target": "已阻塞",
+    "context": "Antigravity 2.35.1 协调者悬停卡片计数状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"coordinator-hover-card-counts\"] span.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.coord-ready",
+    "source": "ready",
+    "target": "已就绪",
+    "context": "Antigravity 2.35.1 协调者悬停卡片计数状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"coordinator-hover-card-counts\"] span.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.coord-running",
+    "source": "running",
+    "target": "运行中",
+    "context": "Antigravity 2.35.1 协调者悬停卡片计数状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"coordinator-hover-card-counts\"] span.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agent-status.coord-failed",
+    "source": "failed",
+    "target": "已失败",
+    "context": "Antigravity 2.35.1 协调者悬停卡片计数状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"coordinator-hover-card-counts\"] span.text-muted-foreground",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.sidebar.no-agents",
+    "source": "No agents",
+    "target": "暂无智能体",
+    "context": "Antigravity 2.35.1 侧栏智能体分组空状态",
+    "scope": "generic",
+    "selector": "[data-sidebar-section-drop-id] > span.select-none.opacity-30",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.chat.failed-send-queued",
+    "source": "Failed to send queued message",
+    "target": "发送排队消息失败",
+    "context": "Antigravity 2.35.1 排队消息发送失败标题提示",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v235.chat.open-with-tooltip",
+    "source": "Open with",
+    "target": "打开方式",
+    "context": "Antigravity 2.35.1 打开方式下拉按钮提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.app.menu-aria",
+    "source": "Application Menu",
+    "target": "应用菜单",
+    "context": "Antigravity 2.35.1 标题栏应用标志菜单按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"app-logo-menu-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.trigger.add-target",
+    "source": "Add target",
+    "target": "添加目标",
+    "context": "Antigravity 2.35.1 触发器事件筛选添加目标按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"trigger-add-filter\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.trigger.self-heading",
+    "source": "Self",
+    "target": "自身（Self）",
+    "context": "Antigravity 2.35.1 触发器 CEL 表达式编辑区 Self 预设分组标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"trigger-cel-section\"] span.text-muted-foreground.select-none",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v235.trigger.self-presets-aria",
+    "source": "Self-watch target presets",
+    "target": "自身监听目标预设",
+    "context": "Antigravity 2.35.1 触发器 CEL Self 预设行无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"trigger-cel-self-row\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.trigger.identity-placeholder",
+    "source": "Search by name or username",
+    "target": "按名称或用户名搜索",
+    "context": "Antigravity 2.35.1 触发器身份选择器搜索占位提示",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v235.trigger.identity-aria",
+    "source": "Search identities",
+    "target": "搜索身份",
+    "context": "Antigravity 2.35.1 触发器身份选择器搜索框无障碍标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v235.trigger.identity-empty",
+    "source": "No matching identities",
+    "target": "没有匹配的身份",
+    "context": "Antigravity 2.35.1 触发器身份选择器空状态",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugins.from-plugin-name-cap",
+    "source": "From {0}",
+    "target": "来自 {0}",
+    "context": "Antigravity 2.35.1 来源插件标识（首字母大写，保留插件名）",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-card\"], [data-testid=\"ask-question-header-text\"], [data-testid=\"plugin-detail\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugins.from-a-plugin-cap",
+    "source": "From a plugin",
+    "target": "来自插件",
+    "context": "Antigravity 2.35.1 未知来源插件标识（首字母大写）",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-card\"], [data-testid=\"ask-question-header-text\"], [data-testid=\"plugin-detail\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugins.from-plugin-name",
+    "source": "from {0}",
+    "target": "来自 {0}",
+    "context": "Antigravity 2.35.1 来源插件标识（保留插件名）",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-card\"], [data-testid=\"ask-question-header-text\"], [data-testid=\"plugin-detail\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v235.plugins.from-a-plugin",
+    "source": "from a plugin",
+    "target": "来自插件",
+    "context": "Antigravity 2.35.1 未知来源插件标识",
+    "scope": "generic",
+    "selector": "[data-testid=\"inline-permission-card\"], [data-testid=\"ask-question-header-text\"], [data-testid=\"plugin-detail\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v235.agents-pane.computer-label",
+    "source": "Computer",
+    "target": "电脑",
+    "context": "Antigravity 2.35.1 Agents 面板电脑标签",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane]",
+    "reviewed": true
+  }
+]

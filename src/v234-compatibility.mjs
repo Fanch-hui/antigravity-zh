@@ -4,24 +4,94 @@ export function checkV234ContentCompatibility(source, queries, closing) {
   const requireRule = (name, valid) => { if (!valid) missing.push(name); };
   const content = node => source.slice(node.propsEnd + 1, closing(source, node.open, '(', ')'));
   const escape = name => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const componentName = node => source.slice(node.open + 1).match(/^\s*([\w$]+)/)?.[1];
+  const callsWithTestId = pattern => matching(null, '').filter(node => pattern.test(node.props));
 
-  if (marker('inline-card-details').length || marker('inline-card-risk').length) {
-    const details = marker('inline-card-details').some(owner =>
+  function componentBody(name, paramsPattern) {
+    if (!name) return null;
+    const match = new RegExp(`(?:\\b${escape(name)}\\s*=\\s*\\(\\s*\\{([^}]*)\\}\\s*\\)\\s*=>|function\\s+${escape(name)}\\s*\\(\\s*\\{([^}]*)\\}\\s*\\)\\s*\\{)`).exec(source);
+    if (!match) return null;
+    const params = match[1] ?? match[2] ?? '';
+    if (paramsPattern && !paramsPattern.test(params)) return null;
+    const start = match.index;
+    const arrow = source.indexOf('=>', start);
+    const bodyStart = match[2] !== undefined ? match.index + match[0].length - 1 : source.indexOf('(', arrow);
+    const openChar = source[bodyStart] === '{' ? '{' : '(';
+    const end = closing(source, bodyStart, openChar, openChar === '{' ? '}' : ')');
+    return end > bodyStart ? { params, start: bodyStart, end, slice: source.slice(bodyStart, end + 1) } : null;
+  }
+
+  function sharedDetailsComponent(calls) {
+    return calls.some(call => {
+      const body = componentBody(componentName(call), /\btestId\s*:\s*([\w$]+)/);
+      const testIdVar = body?.params.match(/\btestId\s*:\s*([\w$]+)/)?.[1];
+      if (!body || !testIdVar) return false;
+      const inBody = node => node.open >= body.start && node.open < body.end;
+      const list = matching('dl', '').some(dl => inBody(dl)
+        && new RegExp(`["']data-testid["']\\s*:\\s*${escape(testIdVar)}\\b`).test(dl.props));
+      const dt = matching('dt', '').some(node => inBody(node) && /(?:\.label\b|^,\s*[\w$]+\s*$)/.test(content(node)));
+      const dd = matching('dd', 'font-mono').some(node => inBody(node) && /(?:\.value\b|^,\s*[\w$]+\s*$)/.test(content(node)));
+      return list && dt && dd;
+    });
+  }
+
+  function sharedOptionComponent(calls) {
+    return calls.some(call => {
+      const body = componentBody(componentName(call), /\btestId\s*:\s*([\w$]+)/);
+      const testIdVar = body?.params.match(/\btestId\s*:\s*([\w$]+)/)?.[1];
+      const labelVar = body?.params.match(/\blabel\s*:\s*([\w$]+)/)?.[1];
+      if (!body || !testIdVar || !labelVar) return false;
+      const inBody = node => node.open >= body.start && node.open < body.end;
+      return matching('button', '').some(button => inBody(button)
+        && new RegExp(`["']data-testid["']\\s*:\\s*${escape(testIdVar)}\\b`).test(button.props)
+        && matching('span', 'break-words min-w-0').some(span => contains(button, span)
+          && new RegExp(`^,\\s*${escape(labelVar)}\\s*$`).test(content(span))));
+    });
+  }
+
+  function sharedErrorComponent(calls) {
+    return calls.some(call => {
+      const body = componentBody(componentName(call), /\btestId\s*:\s*([\w$]+)/);
+      const testIdVar = body?.params.match(/\btestId\s*:\s*([\w$]+)/)?.[1];
+      return Boolean(body && testIdVar && matching('div', 'text-error').some(node =>
+        node.open >= body.start && node.open < body.end
+        && /(?:["']role["']|\brole)\s*:\s*["']alert["']/.test(node.props)
+        && new RegExp(`["']data-testid["']\\s*:\\s*${escape(testIdVar)}\\b`).test(node.props)));
+    });
+  }
+
+  if (marker('inline-card-details').length || marker('inline-card-risk').length
+    || source.includes('"inline-card-details"') || source.includes('"inline-card-freeform-answer"')) {
+    const legacyDetails = marker('inline-card-details').some(owner =>
       matching('dt', '').some(dt => contains(owner, dt) && /\.label\b/.test(content(dt)))
       && matching('dd', 'font-mono').some(dd => contains(owner, dd) && /\.value\b/.test(content(dd))));
-    const risk = marker('inline-card-risk').some(owner =>
+    const sharedDetails = sharedDetailsComponent(callsWithTestId(/\btestId\s*:\s*["']inline-card-details["']/));
+    const risk = !marker('inline-card-risk').length || marker('inline-card-risk').some(owner =>
       matching('span', '').some(node => contains(owner, node) && /\.risk\b/.test(content(node))));
-    const options = marker('inline-card-option-', true).some(button =>
+    const legacyOptions = marker('inline-card-option-', true).some(button =>
       matching('span', 'rounded-full text-primary shrink-0').some(badge =>
         contains(button, badge) && /^,\s*["']Recommended["']\s*$/.test(content(badge))));
+    const sharedOptionCalls = callsWithTestId(/\btestId\s*:\s*`inline-card-option-\$\{/);
+    const sharedOptions = sharedOptionComponent(sharedOptionCalls)
+      && sharedOptionCalls.some(call => matching('span', 'text-xs font-medium text-primary shrink-0').some(badge =>
+        badge.start > call.start && badge.start < closing(source, call.open, '(', ')')
+        && /^,\s*["']Recommended["']\s*$/.test(content(badge))))
+      && (!source.includes('"inline-card-freeform-answer"')
+        || sharedOptionComponent(callsWithTestId(/\btestId\s*:\s*["']inline-card-freeform-answer["']/)));
     const answered = marker('inline-card').some(card =>
       /["']data-inline-card-state["']\s*:\s*["']answered["']/.test(card.props)
-      && matching('span', 'font-medium break-words').some(node => childOf(card, node)));
-    requireRule('inline-card-content', details && risk && options && answered && marker('inline-card-error').length > 0);
+      && matching('span', 'font-medium break-words').some(node => childOf(card, node)))
+      || marker('inline-card-settled-label').length > 0;
+    const errorReady = marker('inline-card-error').length > 0
+      || sharedErrorComponent(callsWithTestId(/\btestId\s*:\s*["']inline-card-error["']/));
+    const dismissReady = !source.includes('"inline-card-dismiss"') || marker('inline-card-dismiss').some(node =>
+      /["']aria-label["']\s*:\s*`Dismiss: \$\{/.test(node.props));
+    requireRule('inline-card-content', (legacyDetails || sharedDetails) && risk
+      && (legacyOptions || sharedOptions) && answered && errorReady && dismissReady);
   }
 
   if (marker('inline-permission-card').length) {
-    const valid = marker('inline-permission-card').some(card =>
+    const legacyValid = marker('inline-permission-card').some(card =>
       marker('inline-permission-scope-', true).some(button => contains(card, button)
         && matching('span', 'text-compact leading-5 break-words flex-1 min-w-0').some(node =>
           childOf(button, node) && /^,\s*[\w$]+\.label\s*$/.test(content(node))))
@@ -29,7 +99,24 @@ export function checkV234ContentCompatibility(source, queries, closing) {
       && marker('subagent-permission-source').some(node => contains(card, node))
       && matching('p', 'm-0 text-sm text-muted-foreground leading-relaxed break-words').some(node =>
         contains(card, node) && /\.reason\b/.test(content(node))));
-    requireRule('inline-permission-content', valid);
+    const scopeCalls = callsWithTestId(/\btestId\s*:\s*`inline-permission-scope-\$\{/);
+    const errorCalls = callsWithTestId(/\btestId\s*:\s*["']inline-permission-error["']/);
+    const sharedValid = marker('inline-permission-card').some(card => {
+      const hasScopes = scopeCalls.some(call => contains(card, call) && /\.labelParts\b|\.label\b/.test(call.props))
+        && sharedOptionComponent(scopeCalls);
+      const hasError = errorCalls.some(call => contains(card, call)) && sharedErrorComponent(errorCalls);
+      const hasSource = marker('subagent-permission-source').some(node => contains(card, node));
+      const hasReason = matching('p', 'm-0 text-sm text-muted-foreground leading-relaxed break-words').some(node => {
+        if (!contains(card, node)) return false;
+        const body = content(node);
+        if (/\.reason\b/.test(body)) return true;
+        const variable = body.match(/^,\s*([\w$]+)\s*$/)?.[1];
+        return Boolean(variable && new RegExp(`\\b${escape(variable)}\\s*=\\s*[\\w$]+\\.reasonText\\b`)
+          .test(source.slice(Math.max(0, node.start - 2500), node.start)));
+      });
+      return hasScopes && hasError && hasSource && hasReason;
+    });
+    requireRule('inline-permission-content', legacyValid || sharedValid);
   }
 
   if (marker('orchestrator-picker-row').length) {
@@ -40,7 +127,7 @@ export function checkV234ContentCompatibility(source, queries, closing) {
     const settingsCalls = matching(null, '').filter(node =>
       /\btestId\s*:\s*["']orchestrator-(?:executor-)?model["']/.test(node.props));
     const settingsPicker = settingsCalls.length >= 2 && settingsCalls.some(call => {
-      const component = source.slice(call.open + 1).match(/^\s*([\w$]+)/)?.[1];
+      const component = componentName(call);
       const declaration = component && new RegExp(
         `(?:var|const|function)\\s+${escape(component)}\\s*=?\\s*\\(\\s*\\{[^}]*\\btestId\\s*:\\s*([\\w$]+)[^}]*\\}\\)`
       ).exec(source);

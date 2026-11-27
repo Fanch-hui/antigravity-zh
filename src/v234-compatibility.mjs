@@ -14,8 +14,11 @@ export function checkV234ContentCompatibility(source, queries, closing) {
     const params = match[1] ?? match[2] ?? '';
     if (paramsPattern && !paramsPattern.test(params)) return null;
     const start = match.index;
-    const arrow = source.indexOf('=>', start);
-    const bodyStart = match[2] !== undefined ? match.index + match[0].length - 1 : source.indexOf('(', arrow);
+    const arrowEnd = match.index + match[0].length;
+    // 2.36 arrow components may use a block body (`=> { var c = ...; return ... }`).
+    const arrowBody = arrowEnd + source.slice(arrowEnd).search(/\S/);
+    const bodyStart = match[2] !== undefined ? arrowEnd - 1
+      : source[arrowBody] === '{' ? arrowBody : source.indexOf('(', arrowEnd);
     const openChar = source[bodyStart] === '{' ? '{' : '(';
     const end = closing(source, bodyStart, openChar, openChar === '{' ? '}' : ')');
     return end > bodyStart ? { params, start: bodyStart, end, slice: source.slice(bodyStart, end + 1) } : null;

@@ -133,3 +133,14 @@ test('2.35.1 compatibility checks pass for updated and newly added content struc
     assert(checkUiCompatibility(source.replace(before, after)).missing.includes(rule), `${rule}: ${before}`);
   }
 });
+
+test('2.36 shared inline-card details component may use a block-bodied arrow', () => {
+  const rows = 'a.map(({label:c,value:d})=>A.createElement(A.Fragment,null,A.createElement("dt",{},c),A.createElement("dd",{className:"font-mono"},d)))';
+  const expression = `var Details=({rows:a,testId:b})=>${element('dl', '', rows, '"data-testid":b')}`;
+  const blockBody = `var Details=({rows:a,testId:b})=>{var v=A.useContext(V);\nreturn ${element('dl', '', rows, '"data-testid":b')}}`;
+  const source = v235Fixture().replace(expression, blockBody);
+  assert.notEqual(source, v235Fixture());
+  assert.deepEqual(checkUiCompatibility(source), { compatible: true, missing: [] });
+  assert(checkUiCompatibility(source.replace('className:"font-mono"', 'className:"text-xs"'))
+    .missing.includes('inline-card-content'));
+});

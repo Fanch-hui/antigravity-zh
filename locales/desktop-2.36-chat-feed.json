@@ -1,0 +1,1727 @@
+[
+  {
+    "id": "v236.feed.open-linked-conversation-aria",
+    "source": "Open linked conversation",
+    "target": "打开关联会话",
+    "context": "Antigravity 2.36.0 动态卡片图标按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] span.ml-auto > button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.nav",
+    "source": "Feeds",
+    "target": "动态",
+    "context": "Antigravity 2.36.0 侧栏动态流入口文字与无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feeds-button\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.nav-tooltip",
+    "source": "Feeds",
+    "target": "动态",
+    "context": "Antigravity 2.36.0 侧栏动态流入口按钮提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.title",
+    "source": "Feeds",
+    "target": "动态",
+    "context": "Antigravity 2.36.0 动态流页面标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feeds-view\"] header > h1",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.needing-input-title",
+    "source": "{0} needing your input",
+    "target": "{0} 项需要你的输入",
+    "context": "Antigravity 2.36.0 侧栏动态流入口徽标提示：等待输入的会话数量",
+    "scope": "generic",
+    "selector": "[data-testid=\"feeds-button\"] [title], [data-testid=\"feeds-button\"] [aria-label]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.needing-input-aria",
+    "source": "{0} needing your input",
+    "target": "{0} 项需要你的输入",
+    "context": "Antigravity 2.36.0 侧栏动态流入口徽标无障碍名称：等待输入的会话数量",
+    "scope": "generic",
+    "selector": "[data-testid=\"feeds-button\"] [title], [data-testid=\"feeds-button\"] [aria-label]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.reset-cleared",
+    "source": "Reset ({0} cleared)",
+    "target": "重置（已清除 {0} 项）",
+    "context": "Antigravity 2.36.0 动态流页头：恢复已清除的动态项（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feeds-view\"] header button",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.filter-aria",
+    "source": "Filter feed",
+    "target": "筛选动态",
+    "context": "Antigravity 2.36.0 动态流状态筛选按钮组无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed\"] > [role=\"group\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.filter-needs-you",
+    "source": "Needs you",
+    "target": "待你处理",
+    "context": "Antigravity 2.36.0 动态流状态筛选按钮标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed\"] > [role=\"group\"] > button > span:not(.tabular-nums)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.filter-unread",
+    "source": "Unread",
+    "target": "未读",
+    "context": "Antigravity 2.36.0 动态流状态筛选按钮标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed\"] > [role=\"group\"] > button > span:not(.tabular-nums)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.filter-working",
+    "source": "Working",
+    "target": "进行中",
+    "context": "Antigravity 2.36.0 动态流状态筛选按钮标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed\"] > [role=\"group\"] > button > span:not(.tabular-nums)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.filter-earlier",
+    "source": "Earlier",
+    "target": "更早",
+    "context": "Antigravity 2.36.0 动态流状态筛选按钮标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed\"] > [role=\"group\"] > button > span:not(.tabular-nums)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.status-needs-you",
+    "source": "Needs you",
+    "target": "待你处理",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板的状态徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] span.inline-flex.rounded-full.text-xs.font-medium, [data-testid=\"feed-details\"] header span.inline-flex.rounded-full.text-xs.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.status-working",
+    "source": "Working",
+    "target": "进行中",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板的状态徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] span.inline-flex.rounded-full.text-xs.font-medium, [data-testid=\"feed-details\"] header span.inline-flex.rounded-full.text-xs.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.status-unread",
+    "source": "Unread",
+    "target": "未读",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板的状态徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] span.inline-flex.rounded-full.text-xs.font-medium, [data-testid=\"feed-details\"] header span.inline-flex.rounded-full.text-xs.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.status-done",
+    "source": "Done",
+    "target": "已完成",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板的状态徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] span.inline-flex.rounded-full.text-xs.font-medium, [data-testid=\"feed-details\"] header span.inline-flex.rounded-full.text-xs.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.callout-waiting",
+    "source": "Waiting on you",
+    "target": "等待你处理",
+    "context": "Antigravity 2.36.0 动态详情面板状态提示标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.text-sm.font-medium.text-foreground > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.callout-progress",
+    "source": "In progress",
+    "target": "进行中",
+    "context": "Antigravity 2.36.0 动态详情面板状态提示标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.text-sm.font-medium.text-foreground > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.callout-review",
+    "source": "Ready to review",
+    "target": "可供审阅",
+    "context": "Antigravity 2.36.0 动态详情面板状态提示标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.text-sm.font-medium.text-foreground > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.callout-done",
+    "source": "Done",
+    "target": "已完成",
+    "context": "Antigravity 2.36.0 动态详情面板状态提示标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.text-sm.font-medium.text-foreground > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.empty-caught-up",
+    "source": "You're all caught up",
+    "target": "你已全部处理完毕",
+    "context": "Antigravity 2.36.0 动态流空状态标题：没有任何动态项",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-caught-up\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.empty-filtered",
+    "source": "Nothing in this view",
+    "target": "此视图中没有内容",
+    "context": "Antigravity 2.36.0 动态流空状态标题：当前筛选下没有内容",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-caught-up\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.empty-working-one",
+    "source": "{0} agent is working quietly in the background. Anything that needs your input will show up here.",
+    "target": "{0} 个智能体正在后台安静地工作。需要你处理的事项会显示在这里。",
+    "context": "Antigravity 2.36.0 动态流空状态说明：仅 1 个智能体在后台工作",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-caught-up\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.empty-working-many",
+    "source": "{0} agents are working quietly in the background. Anything that needs your input will show up here.",
+    "target": "{0} 个智能体正在后台安静地工作。需要你处理的事项会显示在这里。",
+    "context": "Antigravity 2.36.0 动态流空状态说明：多个智能体在后台工作",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-caught-up\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.empty-nothing",
+    "source": "Nothing needs your attention right now. New deliverables, docs, and agent updates will appear here.",
+    "target": "目前没有需要你关注的事项。新的交付物、文档和智能体更新会显示在这里。",
+    "context": "Antigravity 2.36.0 动态流空状态说明：没有待处理事项",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-caught-up\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.empty-handled",
+    "source": "Everything here is handled. Switch back to All to see the rest of your stream.",
+    "target": "此处的内容都已处理。切换回“全部”可查看其余动态。",
+    "context": "Antigravity 2.36.0 动态流空状态说明：当前筛选下的内容都已处理",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-caught-up\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.empty-show-all",
+    "source": "Show all ({0})",
+    "target": "显示全部（{0}）",
+    "context": "Antigravity 2.36.0 动态流空状态按钮：回到全部视图（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-caught-up\"] button",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.empty-restore",
+    "source": "Restore {0} cleared",
+    "target": "恢复 {0} 项已清除内容",
+    "context": "Antigravity 2.36.0 动态流空状态按钮：恢复已清除的动态项（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-caught-up\"] button",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-approve-proceed",
+    "source": "Approve & proceed",
+    "target": "批准并继续",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-comment-plan",
+    "source": "Comment on plan",
+    "target": "评论计划",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-open-doc",
+    "source": "Open doc",
+    "target": "打开文档",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-open-link",
+    "source": "Open link",
+    "target": "打开链接",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-inspect",
+    "source": "Inspect",
+    "target": "查看",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-mark-done",
+    "source": "Mark done",
+    "target": "标记为完成",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-approve-run",
+    "source": "Approve & run",
+    "target": "批准并运行",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-review-details",
+    "source": "Review details",
+    "target": "查看详情",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-run-now",
+    "source": "Run now",
+    "target": "立即运行",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-parent-thread",
+    "source": "Parent thread",
+    "target": "父会话",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-respond",
+    "source": "Respond",
+    "target": "回复",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-looks-good",
+    "source": "Looks good",
+    "target": "没问题",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.button-pause",
+    "source": "Pause",
+    "target": "暂停",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板中的固定操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card\"] div.flex-wrap button, [data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-open-conversation",
+    "source": "Open conversation",
+    "target": "打开会话",
+    "context": "Antigravity 2.36.0 动态详情面板页头的打开会话按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-open-parent",
+    "source": "Open parent",
+    "target": "打开父级",
+    "context": "Antigravity 2.36.0 动态详情面板页头的打开父级按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-open-parent-conversation",
+    "source": "Open parent conversation",
+    "target": "打开父会话",
+    "context": "Antigravity 2.36.0 动态详情面板中子智能体来源的打开父会话按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.pick",
+    "source": "Pick →",
+    "target": "选择 →",
+    "context": "Antigravity 2.36.0 动态卡片问题选项悬停提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-blocker\"] button > span[aria-hidden=\"true\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.reply-needs-you",
+    "source": "Reply, or approve with changes…",
+    "target": "回复，或附带修改意见后批准…",
+    "context": "Antigravity 2.36.0 动态卡片内联回复框占位文字与无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-reply-placeholder\"] > span:first-child, [data-testid=\"feed-reply\"] textarea",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.reply-working",
+    "source": "Steer while it works…",
+    "target": "在处理过程中引导…",
+    "context": "Antigravity 2.36.0 动态卡片内联回复框占位文字与无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-reply-placeholder\"] > span:first-child, [data-testid=\"feed-reply\"] textarea",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.reply-unread",
+    "source": "Ask for a follow-up…",
+    "target": "提出后续要求…",
+    "context": "Antigravity 2.36.0 动态卡片内联回复框占位文字与无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-reply-placeholder\"] > span:first-child, [data-testid=\"feed-reply\"] textarea",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.reply-earlier",
+    "source": "Pick this back up…",
+    "target": "继续处理这件事…",
+    "context": "Antigravity 2.36.0 动态卡片内联回复框占位文字与无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-reply-placeholder\"] > span:first-child, [data-testid=\"feed-reply\"] textarea",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-needs-permission-card",
+    "source": "Needs permission to continue.",
+    "target": "需要权限才能继续。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-ms-feedback-card",
+    "source": "Ready for your review and sign-off.",
+    "target": "已准备就绪，等待你审阅并确认。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-ms-feedback-details",
+    "source": "Ready for your review and sign-off.",
+    "target": "已准备就绪，等待你审阅并确认。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-ms-doc-card",
+    "source": "Document created and ready to review.",
+    "target": "文档已创建，可供审阅。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-ms-doc-details",
+    "source": "Document created and ready to review.",
+    "target": "文档已创建，可供审阅。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-ms-site-card",
+    "source": "Published site ready to view.",
+    "target": "站点已发布，可供查看。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-ms-site-details",
+    "source": "Published site ready to view.",
+    "target": "站点已发布，可供查看。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-ms-deliverable-card",
+    "source": "Deliverable ready to review.",
+    "target": "交付物已就绪，可供审阅。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-ms-deliverable-details",
+    "source": "Deliverable ready to review.",
+    "target": "交付物已就绪，可供审阅。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-auto-waiting-card",
+    "source": "Scheduled run is waiting for your input.",
+    "target": "定时运行正在等待你的输入。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-auto-waiting-details",
+    "source": "Scheduled run is waiting for your input.",
+    "target": "定时运行正在等待你的输入。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-auto-running-card",
+    "source": "Scheduled automation is running now.",
+    "target": "定时自动化任务正在运行。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-auto-running-details",
+    "source": "Scheduled automation is running now.",
+    "target": "定时自动化任务正在运行。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-auto-finished-card",
+    "source": "Scheduled run finished.",
+    "target": "定时运行已完成。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-auto-finished-details",
+    "source": "Scheduled run finished.",
+    "target": "定时运行已完成。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-cred-expired-card",
+    "source": "Cloud automation credentials expired — re-authorize to resume scheduled runs.",
+    "target": "云端自动化凭据已过期 — 请重新授权以恢复定时运行。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-cred-expired-details",
+    "source": "Cloud automation credentials expired — re-authorize to resume scheduled runs.",
+    "target": "云端自动化凭据已过期 — 请重新授权以恢复定时运行。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-cred-expiring-card",
+    "source": "Cloud automation credentials expire soon — renew to keep runs going.",
+    "target": "云端自动化凭据即将过期 — 请续期以保持运行。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-cred-expiring-details",
+    "source": "Cloud automation credentials expire soon — renew to keep runs going.",
+    "target": "云端自动化凭据即将过期 — 请续期以保持运行。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-swarm-blocked-card",
+    "source": "Subagent is blocked and needs your decision.",
+    "target": "子智能体已被阻塞，需要你作出决定。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-swarm-blocked-details",
+    "source": "Subagent is blocked and needs your decision.",
+    "target": "子智能体已被阻塞，需要你作出决定。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-swarm-failed-card",
+    "source": "Subagent stopped with an error before finishing.",
+    "target": "子智能体因错误提前停止，未能完成。",
+    "context": "Antigravity 2.36.0 动态卡片中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-swarm-failed-details",
+    "source": "Subagent stopped with an error before finishing.",
+    "target": "子智能体因错误提前停止，未能完成。",
+    "context": "Antigravity 2.36.0 动态详情面板中由程序生成的固定摘要（摘要文本属于受保护叶节点，仅放行固定摘要）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-run-failed-card",
+    "source": "Run failed: {0}",
+    "target": "运行失败：{0}",
+    "context": "Antigravity 2.36.0 动态卡片摘要：定时运行失败，保留错误信息",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-automation-error-card",
+    "source": "Automation error: {0}",
+    "target": "自动化任务出错：{0}",
+    "context": "Antigravity 2.36.0 动态卡片摘要：自动化任务出错，保留错误信息",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-latest-reply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-latest-reply\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-run-failed-details",
+    "source": "Run failed: {0}",
+    "target": "运行失败：{0}",
+    "context": "Antigravity 2.36.0 动态详情面板摘要：定时运行失败，保留错误信息",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.headline-automation-error-details",
+    "source": "Automation error: {0}",
+    "target": "自动化任务出错：{0}",
+    "context": "Antigravity 2.36.0 动态详情面板摘要：自动化任务出错，保留错误信息",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] div.rounded-xl.border.p-3 > p",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.working-fallback",
+    "source": "Working…",
+    "target": "正在处理…",
+    "context": "Antigravity 2.36.0 动态卡片处理中的无具体步骤时的占位（流光文本节点位于受保护的当前步骤内）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-now-doing\"] span.shimmer-text-content",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-now-doing\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.steps-done-aria",
+    "source": "{0} of {1} steps done",
+    "target": "已完成 {0}/{1} 步",
+    "context": "Antigravity 2.36.0 动态卡片处理进度条无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-step-progress\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.view-plan",
+    "source": "View plan",
+    "target": "查看计划",
+    "context": "Antigravity 2.36.0 动态卡片计划区的查看计划提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-plan\"] span.text-primary > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.artifact-link",
+    "source": "Link",
+    "target": "链接",
+    "context": "Antigravity 2.36.0 动态卡片产物行副标题：链接类产物",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.artifact-artifact",
+    "source": "Artifact",
+    "target": "产物",
+    "context": "Antigravity 2.36.0 动态卡片产物行副标题：文件类产物",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.artifact-link-more",
+    "source": "Link · +{0} more",
+    "target": "链接 · 另有 {0} 项",
+    "context": "Antigravity 2.36.0 动态卡片产物行副标题：链接类产物及更多产物数量（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.artifact-artifact-more",
+    "source": "Artifact · +{0} more",
+    "target": "产物 · 另有 {0} 项",
+    "context": "Antigravity 2.36.0 动态卡片产物行副标题：文件类产物及更多产物数量（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.completing-approved",
+    "source": "Approved — continuing",
+    "target": "已批准 — 继续执行",
+    "context": "Antigravity 2.36.0 动态卡片处理完成后的撤销提示条",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-completing-bar\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.completing-skipped",
+    "source": "Skipped command",
+    "target": "已跳过命令",
+    "context": "Antigravity 2.36.0 动态卡片处理完成后的撤销提示条",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-completing-bar\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.completing-doc-reviewed",
+    "source": "Doc reviewed",
+    "target": "文档已审阅",
+    "context": "Antigravity 2.36.0 动态卡片处理完成后的撤销提示条",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-completing-bar\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.completing-marked-done",
+    "source": "Marked done",
+    "target": "已标记为完成",
+    "context": "Antigravity 2.36.0 动态卡片处理完成后的撤销提示条",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-completing-bar\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.completing-run-cleared",
+    "source": "Run cleared",
+    "target": "运行已清除",
+    "context": "Antigravity 2.36.0 动态卡片处理完成后的撤销提示条",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-completing-bar\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.completing-subagent-cleared",
+    "source": "Subagent cleared",
+    "target": "子智能体已清除",
+    "context": "Antigravity 2.36.0 动态卡片处理完成后的撤销提示条",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-completing-bar\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.completing-answered",
+    "source": "Answered: “{0}”",
+    "target": "已回答：“{0}”",
+    "context": "Antigravity 2.36.0 动态卡片选项回答后的撤销提示条，保留回答内容",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-completing-bar\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.completing-running",
+    "source": "Running “{0}” now",
+    "target": "正在运行“{0}”",
+    "context": "Antigravity 2.36.0 动态卡片立即运行自动化任务后的撤销提示条，保留任务名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-completing-bar\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.meta-stf",
+    "source": "{0}{1} {2} · {3} {4} · {5} {6}",
+    "target": "{0}{1}{2} · {3}{4} · {5}{6}",
+    "context": "Antigravity 2.36.0 动态卡片元信息行：工作区名称之后的子智能体、任务、文件数量（S 子智能体，T 任务，F 文件）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:[^\\n]*? · )?",
+      "1": "[0-9]+",
+      "2": "subagents?",
+      "3": "[0-9]+",
+      "4": "tasks?",
+      "5": "[0-9]+",
+      "6": "files?"
+    },
+    "captureMappings": {
+      "2": {
+        "subagent": " 个子智能体",
+        "subagents": " 个子智能体"
+      },
+      "4": {
+        "task": " 个任务",
+        "tasks": " 个任务"
+      },
+      "6": {
+        "file": " 个文件",
+        "files": " 个文件"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.meta-st",
+    "source": "{0}{1} {2} · {3} {4}",
+    "target": "{0}{1}{2} · {3}{4}",
+    "context": "Antigravity 2.36.0 动态卡片元信息行：工作区名称之后的子智能体、任务、文件数量（S 子智能体，T 任务，F 文件）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:[^\\n]*? · )?",
+      "1": "[0-9]+",
+      "2": "subagents?",
+      "3": "[0-9]+",
+      "4": "tasks?"
+    },
+    "captureMappings": {
+      "2": {
+        "subagent": " 个子智能体",
+        "subagents": " 个子智能体"
+      },
+      "4": {
+        "task": " 个任务",
+        "tasks": " 个任务"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.meta-sf",
+    "source": "{0}{1} {2} · {3} {4}",
+    "target": "{0}{1}{2} · {3}{4}",
+    "context": "Antigravity 2.36.0 动态卡片元信息行：工作区名称之后的子智能体、任务、文件数量（S 子智能体，T 任务，F 文件）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:[^\\n]*? · )?",
+      "1": "[0-9]+",
+      "2": "subagents?",
+      "3": "[0-9]+",
+      "4": "files?"
+    },
+    "captureMappings": {
+      "2": {
+        "subagent": " 个子智能体",
+        "subagents": " 个子智能体"
+      },
+      "4": {
+        "file": " 个文件",
+        "files": " 个文件"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.meta-tf",
+    "source": "{0}{1} {2} · {3} {4}",
+    "target": "{0}{1}{2} · {3}{4}",
+    "context": "Antigravity 2.36.0 动态卡片元信息行：工作区名称之后的子智能体、任务、文件数量（S 子智能体，T 任务，F 文件）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:[^\\n]*? · )?",
+      "1": "[0-9]+",
+      "2": "tasks?",
+      "3": "[0-9]+",
+      "4": "files?"
+    },
+    "captureMappings": {
+      "2": {
+        "task": " 个任务",
+        "tasks": " 个任务"
+      },
+      "4": {
+        "file": " 个文件",
+        "files": " 个文件"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.meta-s",
+    "source": "{0}{1} {2}",
+    "target": "{0}{1}{2}",
+    "context": "Antigravity 2.36.0 动态卡片元信息行：工作区名称之后的子智能体、任务、文件数量（S 子智能体，T 任务，F 文件）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:[^\\n]*? · )?",
+      "1": "[0-9]+",
+      "2": "subagents?"
+    },
+    "captureMappings": {
+      "2": {
+        "subagent": " 个子智能体",
+        "subagents": " 个子智能体"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.meta-t",
+    "source": "{0}{1} {2}",
+    "target": "{0}{1}{2}",
+    "context": "Antigravity 2.36.0 动态卡片元信息行：工作区名称之后的子智能体、任务、文件数量（S 子智能体，T 任务，F 文件）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:[^\\n]*? · )?",
+      "1": "[0-9]+",
+      "2": "tasks?"
+    },
+    "captureMappings": {
+      "2": {
+        "task": " 个任务",
+        "tasks": " 个任务"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.meta-f",
+    "source": "{0}{1} {2}",
+    "target": "{0}{1}{2}",
+    "context": "Antigravity 2.36.0 动态卡片元信息行：工作区名称之后的子智能体、任务、文件数量（S 子智能体，T 任务，F 文件）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:[^\\n]*? · )?",
+      "1": "[0-9]+",
+      "2": "files?"
+    },
+    "captureMappings": {
+      "2": {
+        "file": " 个文件",
+        "files": " 个文件"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-untitled-conversation-card-title",
+    "source": "Untitled conversation",
+    "target": "未命名会话",
+    "context": "Antigravity 2.36.0 动态卡片标题中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] h3",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-cloud-automation-card-title",
+    "source": "Cloud automation",
+    "target": "云端自动化任务",
+    "context": "Antigravity 2.36.0 动态卡片标题中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] h3",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-scheduled-run-card-title",
+    "source": "Scheduled run",
+    "target": "定时运行",
+    "context": "Antigravity 2.36.0 动态卡片标题中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] h3",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-subagent-worker-card-title",
+    "source": "Subagent worker",
+    "target": "子智能体工作者",
+    "context": "Antigravity 2.36.0 动态卡片标题中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] h3",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-untitled-conversation-details-title",
+    "source": "Untitled conversation",
+    "target": "未命名会话",
+    "context": "Antigravity 2.36.0 动态详情面板标题中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] > header > h2",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] > header > h2",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-cloud-automation-details-title",
+    "source": "Cloud automation",
+    "target": "云端自动化任务",
+    "context": "Antigravity 2.36.0 动态详情面板标题中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] > header > h2",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] > header > h2",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-scheduled-run-details-title",
+    "source": "Scheduled run",
+    "target": "定时运行",
+    "context": "Antigravity 2.36.0 动态详情面板标题中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] > header > h2",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] > header > h2",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-subagent-worker-details-title",
+    "source": "Subagent worker",
+    "target": "子智能体工作者",
+    "context": "Antigravity 2.36.0 动态详情面板标题中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] > header > h2",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] > header > h2",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-scheduled-automation-card-meta",
+    "source": "Scheduled automation",
+    "target": "定时自动化任务",
+    "context": "Antigravity 2.36.0 动态卡片元信息行中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-cloud-trigger-card-meta",
+    "source": "Cloud trigger",
+    "target": "云端触发器",
+    "context": "Antigravity 2.36.0 动态卡片元信息行中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-scheduled-run-card-meta",
+    "source": "Scheduled run",
+    "target": "定时运行",
+    "context": "Antigravity 2.36.0 动态卡片元信息行中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-parent-conversation-card-meta",
+    "source": "Parent conversation",
+    "target": "父会话",
+    "context": "Antigravity 2.36.0 动态卡片元信息行中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-card-body\"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-scheduled-automation-details-label",
+    "source": "Scheduled automation",
+    "target": "定时自动化任务",
+    "context": "Antigravity 2.36.0 动态详情面板页头来源标签中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] > header span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] > header span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-cloud-trigger-details-label",
+    "source": "Cloud trigger",
+    "target": "云端触发器",
+    "context": "Antigravity 2.36.0 动态详情面板页头来源标签中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] > header span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] > header span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-scheduled-run-details-label",
+    "source": "Scheduled run",
+    "target": "定时运行",
+    "context": "Antigravity 2.36.0 动态详情面板页头来源标签中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] > header span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] > header span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-parent-conversation-details-label",
+    "source": "Parent conversation",
+    "target": "父会话",
+    "context": "Antigravity 2.36.0 动态详情面板页头来源标签中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] > header span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] > header span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-parent-conversation-parent-inline",
+    "source": "Parent conversation",
+    "target": "父会话",
+    "context": "Antigravity 2.36.0 动态详情面板子智能体来源说明中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] section > p > span.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] section > p > span.font-medium",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.fallback-parent-conversation-lower-parent-inline",
+    "source": "parent conversation",
+    "target": "父会话",
+    "context": "Antigravity 2.36.0 动态详情面板子智能体来源说明中缺少名称时的程序占位文案（名称属于受保护叶节点，仅放行固定占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] section > p > span.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"feed-details\"] section > p > span.font-medium",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.subagent-group-completed",
+    "source": "Completed",
+    "target": "已完成",
+    "context": "Antigravity 2.36.0 会话概览子智能体分组标题：已完成",
+    "scope": "generic",
+    "selector": "[data-testid=\"subagent-group-title\"] span.agy-hover-label",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.subagent-group-cancelled",
+    "source": "Cancelled",
+    "target": "已取消",
+    "context": "Antigravity 2.36.0 会话概览子智能体分组标题：已取消",
+    "scope": "generic",
+    "selector": "[data-testid=\"subagent-group-title\"] span.agy-hover-label",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.latest-screenshot",
+    "source": "Latest screenshot",
+    "target": "最新截图",
+    "context": "Antigravity 2.36.0 动态卡片与详情面板截图说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-image-preview-trigger\"] div.border-t",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.latest-screenshot-aria",
+    "source": "View Latest screenshot full screen",
+    "target": "全屏查看最新截图",
+    "context": "Antigravity 2.36.0 动态截图预览按钮无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-image-preview-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.screenshot-for-aria",
+    "source": "View Screenshot for {0} full screen",
+    "target": "全屏查看 {0} 的截图",
+    "context": "Antigravity 2.36.0 动态截图预览按钮无障碍名称，保留标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-image-preview-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.full-screen",
+    "source": "Full screen",
+    "target": "全屏",
+    "context": "Antigravity 2.36.0 动态截图预览悬停提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-image-preview-trigger\"] > span[aria-hidden=\"true\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-aria",
+    "source": "Details for {0}",
+    "target": "{0} 的详情",
+    "context": "Antigravity 2.36.0 动态详情面板无障碍名称，保留标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-collapse",
+    "source": "Collapse panel",
+    "target": "收起面板",
+    "context": "Antigravity 2.36.0 动态详情面板展开状态下的收起按钮无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details-expand\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-expand",
+    "source": "Expand panel",
+    "target": "展开面板",
+    "context": "Antigravity 2.36.0 动态详情面板的展开按钮无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details-expand\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-back-split",
+    "source": "Back to split view",
+    "target": "返回分栏视图",
+    "context": "Antigravity 2.36.0 动态详情面板收起按钮的提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-expand-full",
+    "source": "Expand full view",
+    "target": "展开为完整视图",
+    "context": "Antigravity 2.36.0 动态详情面板展开按钮的提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-close",
+    "source": "Close details",
+    "target": "关闭详情",
+    "context": "Antigravity 2.36.0 动态详情面板关闭按钮无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] header button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-resize",
+    "source": "Resize details panel",
+    "target": "调整详情面板大小",
+    "context": "Antigravity 2.36.0 动态详情面板拖拽手柄无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details-resize-handle\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-heading-deliverable",
+    "source": "Deliverable",
+    "target": "交付物",
+    "context": "Antigravity 2.36.0 动态详情面板分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-heading-run-error",
+    "source": "Run error",
+    "target": "运行错误",
+    "context": "Antigravity 2.36.0 动态详情面板分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-heading-subagent-worker",
+    "source": "Subagent worker",
+    "target": "子智能体工作者",
+    "context": "Antigravity 2.36.0 动态详情面板分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-heading-screenshot",
+    "source": "Screenshot",
+    "target": "屏幕截图",
+    "context": "Antigravity 2.36.0 动态详情面板分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-heading-steps",
+    "source": "Steps",
+    "target": "步骤",
+    "context": "Antigravity 2.36.0 动态详情面板分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.details-spawned-from",
+    "source": "{0} spawned from .",
+    "target": "{0} 由以下会话派生：",
+    "context": "Antigravity 2.36.0 动态详情面板子智能体来源说明（前后文本节点拼接，中间保留父会话名称）",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-details\"] section > p.text-compact.text-secondary-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "captureMappings": {
+      "0": {
+        "Worker": "工作者"
+      }
+    },
+    "reviewed": true
+  }
+]

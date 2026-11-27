@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "v236.chat.reaction-picker-trigger",
+    "source": "Add Reaction",
+    "target": "添加回应",
+    "context": "Antigravity 2.36.0 团队聊天消息悬浮操作的表情回应按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"reaction-picker-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-picker-popup",
+    "source": "Add reaction",
+    "target": "添加回应",
+    "context": "Antigravity 2.36.0 团队聊天表情选择浮层无障碍名称",
+    "scope": "generic",
+    "selector": "[aria-label=\"Add reaction\"]:has(button[data-reaction])",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-name-thumbs-up",
+    "source": "thumbs up",
+    "target": "点赞",
+    "context": "Antigravity 2.36.0 团队聊天内置表情回应名称（选择按钮与回应徽标的无障碍名称）",
+    "scope": "generic",
+    "selector": "button[data-reaction], [data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-name-thumbs-down",
+    "source": "thumbs down",
+    "target": "点踩",
+    "context": "Antigravity 2.36.0 团队聊天内置表情回应名称（选择按钮与回应徽标的无障碍名称）",
+    "scope": "generic",
+    "selector": "button[data-reaction], [data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-name-eyes",
+    "source": "eyes",
+    "target": "眼睛",
+    "context": "Antigravity 2.36.0 团队聊天内置表情回应名称（选择按钮与回应徽标的无障碍名称）",
+    "scope": "generic",
+    "selector": "button[data-reaction], [data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-name-heart",
+    "source": "heart",
+    "target": "爱心",
+    "context": "Antigravity 2.36.0 团队聊天内置表情回应名称（选择按钮与回应徽标的无障碍名称）",
+    "scope": "generic",
+    "selector": "button[data-reaction], [data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-remove-count",
+    "source": "{0} ({1}), click to remove your reaction",
+    "target": "{0}（{1}），点击撤销你的回应",
+    "context": "Antigravity 2.36.0 团队聊天自己的多人回应徽标，点击可撤销",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?",
+      "1": "[0-9]+"
+    },
+    "captureMappings": {
+      "0": {
+        "thumbs up": "点赞",
+        "thumbs down": "点踩",
+        "eyes": "眼睛",
+        "heart": "爱心"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-remove",
+    "source": "Remove {0} reaction",
+    "target": "撤销{0}回应",
+    "context": "Antigravity 2.36.0 团队聊天自己的回应徽标，点击可撤销",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "captureMappings": {
+      "0": {
+        "thumbs up": "点赞",
+        "thumbs down": "点踩",
+        "eyes": "眼睛",
+        "heart": "爱心"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-you",
+    "source": "You reacted with {0}",
+    "target": "你回应了{0}",
+    "context": "Antigravity 2.36.0 团队聊天自己的只读回应徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "captureMappings": {
+      "0": {
+        "thumbs up": "点赞",
+        "thumbs down": "点踩",
+        "eyes": "眼睛",
+        "heart": "爱心"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-agent",
+    "source": "{0} reacted with {1}",
+    "target": "{0} 回应了{1}",
+    "context": "Antigravity 2.36.0 团队聊天智能体的回应徽标，保留智能体名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!You reacted with )[^\\n]+?",
+      "1": "[^\\n]+?"
+    },
+    "captureMappings": {
+      "1": {
+        "thumbs up": "点赞",
+        "thumbs down": "点踩",
+        "eyes": "眼睛",
+        "heart": "爱心"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reaction-count",
+    "source": "{0} ({1})",
+    "target": "{0}（{1}）",
+    "context": "Antigravity 2.36.0 团队聊天多人回应徽标的数量描述",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-reaction\"], [data-testid=\"agent-reaction\"], [data-testid=\"session-reaction\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?",
+      "1": "[0-9]+"
+    },
+    "captureMappings": {
+      "0": {
+        "thumbs up": "点赞",
+        "thumbs down": "点踩",
+        "eyes": "眼睛",
+        "heart": "爱心"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reply-count-one",
+    "source": "1 reply",
+    "target": "1 条回复",
+    "context": "Antigravity 2.36.0 团队聊天消息下方的话题回复数按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reply-count\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reply-count-many",
+    "source": "{0} replies",
+    "target": "{0} 条回复",
+    "context": "Antigravity 2.36.0 团队聊天消息下方的话题回复数按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reply-count\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.hover-reply-count-one",
+    "source": "1 reply",
+    "target": "1 条回复",
+    "context": "Antigravity 2.36.0 团队聊天链接悬浮预览页脚的回复数（页脚文本属于受保护叶节点，仅放行固定回复数）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-popover\"] span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-hover-popover\"] span.truncate.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.hover-reply-count-many",
+    "source": "{0} replies",
+    "target": "{0} 条回复",
+    "context": "Antigravity 2.36.0 团队聊天链接悬浮预览页脚的回复数（页脚文本属于受保护叶节点，仅放行固定回复数）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-popover\"] span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-hover-popover\"] span.truncate.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.pill-reply-one",
+    "source": "· 1 reply",
+    "target": "· 1 条回复",
+    "context": "Antigravity 2.36.0 团队聊天折叠链接预览胶囊末尾的回复数（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-pill\"] span.text-sm.text-muted-foreground:not(.uppercase)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.pill-reply-many",
+    "source": "· {0} replies",
+    "target": "· {0} 条回复",
+    "context": "Antigravity 2.36.0 团队聊天折叠链接预览胶囊末尾的回复数（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-pill\"] span.text-sm.text-muted-foreground:not(.uppercase)",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-badge-thread",
+    "source": "THREAD",
+    "target": "话题",
+    "context": "Antigravity 2.36.0 团队聊天链接预览类型徽标：话题回复",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-badge\"], [data-testid=\"session-ref-pill\"] span.uppercase",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-badge-topic",
+    "source": "TOPIC",
+    "target": "主题",
+    "context": "Antigravity 2.36.0 团队聊天链接预览类型徽标：主题会话",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-badge\"], [data-testid=\"session-ref-pill\"] span.uppercase",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-open-thread",
+    "source": "Open thread",
+    "target": "打开话题",
+    "context": "Antigravity 2.36.0 团队聊天链接预览卡片及悬浮预览的打开话题按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-open\"] > span, [data-testid=\"session-ref-hover-open\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-title-thread-card",
+    "source": "Thread {0}",
+    "target": "话题 {0}",
+    "context": "Antigravity 2.36.0 团队聊天链接预览卡片无标题时的话题回退标题，仅限含数字的标识",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-title\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-title\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?=[A-Za-z_-]*[0-9])[A-Za-z0-9_-]{8,}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-title-topic-card",
+    "source": "Topic {0}",
+    "target": "主题 {0}",
+    "context": "Antigravity 2.36.0 团队聊天链接预览卡片无标题时的主题回退标题，仅限含数字的标识",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-title\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-title\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?=[A-Za-z_-]*[0-9])[A-Za-z0-9_-]{8,}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-title-thread-pill",
+    "source": "Thread {0}",
+    "target": "话题 {0}",
+    "context": "Antigravity 2.36.0 团队聊天折叠链接预览胶囊无标题时的话题回退标题，仅限含数字的标识",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-pill\"] span.max-w-52",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-pill\"] span.max-w-52",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?=[A-Za-z_-]*[0-9])[A-Za-z0-9_-]{8,}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-title-topic-pill",
+    "source": "Topic {0}",
+    "target": "主题 {0}",
+    "context": "Antigravity 2.36.0 团队聊天折叠链接预览胶囊无标题时的主题回退标题，仅限含数字的标识",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-pill\"] span.max-w-52",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-pill\"] span.max-w-52",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?=[A-Za-z_-]*[0-9])[A-Za-z0-9_-]{8,}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-title-thread-hover",
+    "source": "Thread {0}",
+    "target": "话题 {0}",
+    "context": "Antigravity 2.36.0 团队聊天链接悬浮预览标题栏无标题时的话题回退标题，仅限含数字的标识",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-popover\"] > div:first-child > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-hover-popover\"] > div:first-child > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?=[A-Za-z_-]*[0-9])[A-Za-z0-9_-]{8,}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-title-topic-hover",
+    "source": "Topic {0}",
+    "target": "主题 {0}",
+    "context": "Antigravity 2.36.0 团队聊天链接悬浮预览标题栏无标题时的主题回退标题，仅限含数字的标识",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-popover\"] > div:first-child > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-hover-popover\"] > div:first-child > span.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?=[A-Za-z_-]*[0-9])[A-Za-z0-9_-]{8,}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-context-gc",
+    "source": "Group chat · Thread",
+    "target": "群聊 · 话题",
+    "context": "Antigravity 2.36.0 团队聊天话题链接悬浮预览标题栏：群聊中的话题",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-popover\"] > div:first-child > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-hover-popover\"] > div:first-child > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-context-dm",
+    "source": "DM · Thread",
+    "target": "私信 · 话题",
+    "context": "Antigravity 2.36.0 团队聊天话题链接悬浮预览标题栏：私信中的话题",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-popover\"] > div:first-child > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-ref-hover-popover\"] > div:first-child > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-open-thread-aria",
+    "source": "Open thread: {0}",
+    "target": "打开话题：{0}",
+    "context": "Antigravity 2.36.0 团队聊天话题链接预览胶囊与卡片触发器的无障碍名称，保留标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-pill\"], [data-testid=\"session-ref-card-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-open-aria",
+    "source": "Open: {0}",
+    "target": "打开：{0}",
+    "context": "Antigravity 2.36.0 团队聊天主题链接预览胶囊与卡片触发器的无障碍名称，保留标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-pill\"], [data-testid=\"session-ref-card-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-open-thread-button-aria",
+    "source": "Open thread {0}",
+    "target": "打开话题 {0}",
+    "context": "Antigravity 2.36.0 团队聊天话题链接预览打开按钮的无障碍名称，保留标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-open\"], [data-testid=\"session-ref-hover-open\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-copy-link-aria",
+    "source": "Copy link to {0}",
+    "target": "复制 {0} 的链接",
+    "context": "Antigravity 2.36.0 团队聊天链接预览复制链接按钮的无障碍名称，保留标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-copy\"], [data-testid=\"session-ref-copy-link\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-copied-link-aria",
+    "source": "Copied link to {0}",
+    "target": "已复制 {0} 的链接",
+    "context": "Antigravity 2.36.0 团队聊天链接预览链接复制成功后的无障碍名称，保留标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-copy\"], [data-testid=\"session-ref-copy-link\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-copy-link",
+    "source": "Copy link",
+    "target": "复制链接",
+    "context": "Antigravity 2.36.0 团队聊天链接预览卡片与悬浮预览的复制链接按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-copy\"], [data-testid=\"session-ref-copy-link\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-loading-preview",
+    "source": "Loading preview…",
+    "target": "正在加载预览…",
+    "context": "Antigravity 2.36.0 团队聊天链接悬浮预览加载状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-hover-loading\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-show-previews",
+    "source": "Show link previews",
+    "target": "显示链接预览",
+    "context": "Antigravity 2.36.0 团队聊天消息下方折叠链接预览后的展开按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-toggle-previews\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.ref-hide-previews",
+    "source": "Hide link previews",
+    "target": "隐藏链接预览",
+    "context": "Antigravity 2.36.0 团队聊天消息下方展开链接预览后的收起按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-ref-toggle-previews\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.menu-reply-in-thread",
+    "source": "Reply in Thread",
+    "target": "在话题中回复",
+    "context": "Antigravity 2.36.0 团队聊天消息右键菜单：在话题中回复",
+    "scope": "generic",
+    "selector": "[data-testid=\"context-menu-popup\"] [role=\"menuitem\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reply-in-thread-aria",
+    "source": "Reply in thread to {0}",
+    "target": "在话题中回复 {0}",
+    "context": "Antigravity 2.36.0 团队聊天消息悬浮操作按钮无障碍名称，保留发送者名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reply-in-thread\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.reply-in-thread-tooltip",
+    "source": "Reply in thread",
+    "target": "在话题中回复",
+    "context": "Antigravity 2.36.0 团队聊天消息悬浮操作按钮的提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.open-conversation-tooltip",
+    "source": "Open conversation",
+    "target": "打开会话",
+    "context": "Antigravity 2.36.0 团队聊天消息及动态卡片中打开关联会话按钮的提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.open-linked-conversation-tooltip",
+    "source": "Open linked conversation",
+    "target": "打开关联会话",
+    "context": "Antigravity 2.36.0 动态卡片中打开关联会话按钮的提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.open-conversation-aria",
+    "source": "Open conversation",
+    "target": "打开会话",
+    "context": "Antigravity 2.36.0 团队聊天消息悬浮操作与动态卡片图标按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-open-trajectory\"], [data-testid=\"feed-card\"] span.ml-auto > button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.fyi-title",
+    "source": "Sent as a quiet FYI (delivered on next turn without waking agent)",
+    "target": "以静默知会方式发送（在下一轮对话时送达，不会唤醒智能体）",
+    "context": "Antigravity 2.36.0 团队聊天静默知会消息徽标的完整说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-message-fyi-badge\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.fyi-label",
+    "source": "FYI",
+    "target": "供参考",
+    "context": "Antigravity 2.36.0 团队聊天静默知会消息徽标文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-message-fyi-badge\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.speaker-you",
+    "source": "You",
+    "target": "你",
+    "context": "Antigravity 2.36.0 团队聊天自己消息的发送者标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-speaker-label\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.speaker-you-suffix",
+    "source": "{0} (You)",
+    "target": "{0}（你）",
+    "context": "Antigravity 2.36.0 团队聊天群聊中自己消息的发送者标签，保留用户名",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-speaker-label\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.speaker-former-user",
+    "source": "Former user",
+    "target": "已离开的用户",
+    "context": "Antigravity 2.36.0 团队聊天群聊中已不存在用户的发送者标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-speaker-label\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-placeholder",
+    "source": "Search messages…",
+    "target": "搜索消息…",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索框占位文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-aria-default",
+    "source": "Search messages in this chat",
+    "target": "在此聊天中搜索消息",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索框无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-aria-custom",
+    "source": "Search messages",
+    "target": "搜索消息",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索框在自定义占位文字下的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-count-none",
+    "source": "No matches",
+    "target": "无匹配项",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索计数按钮：没有匹配",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-count\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-count-failed",
+    "source": "Search failed",
+    "target": "搜索失败",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索计数按钮：搜索失败",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-count\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-count-one",
+    "source": "1 match",
+    "target": "1 个匹配项",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索计数按钮：单个匹配",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-count\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-count-many",
+    "source": "{0} matches",
+    "target": "{0} 个匹配项",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索计数按钮：多个或更多匹配，+ 表示还有下一页",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-count\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+\\+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-list-hide",
+    "source": "Hide matching messages list",
+    "target": "隐藏匹配的消息列表",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索计数按钮提示：收起结果列表",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-count\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-list-show",
+    "source": "Show matching messages list",
+    "target": "显示匹配的消息列表",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索计数按钮提示：展开结果列表",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-count\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-prev-tooltip",
+    "source": "Previous (older) match (Shift+Enter)",
+    "target": "上一个匹配项（较早） (Shift+Enter)",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索上一个匹配项按钮的提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-next-tooltip",
+    "source": "Next (newer) match (Enter)",
+    "target": "下一个匹配项（较新） (Enter)",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索下一个匹配项按钮的提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-close-tooltip",
+    "source": "Close search (Esc)",
+    "target": "关闭搜索 (Esc)",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索关闭按钮的提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-close-aria",
+    "source": "Close search",
+    "target": "关闭搜索",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索关闭按钮无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search\"] button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-older-one",
+    "source": "Searching {0} loaded message — older history available",
+    "target": "正在搜索已加载的 {0} 条消息，还有更早的历史记录",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索：仅搜索已加载的 1 条消息（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-older-banner\"] > div > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-older-many",
+    "source": "Searching {0} loaded messages — older history available",
+    "target": "正在搜索已加载的 {0} 条消息，还有更早的历史记录",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索：仅搜索已加载的多条消息（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-older-banner\"] > div > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-load-older",
+    "source": "Load older",
+    "target": "加载更早的消息",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索：加载更早历史消息按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-load-older\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-loading",
+    "source": "Loading…",
+    "target": "正在加载…",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索：更早历史消息加载中",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-load-older\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-searching-messages",
+    "source": "Searching messages…",
+    "target": "正在搜索消息…",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索结果区加载状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-loading\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-page-filtered",
+    "source": "No matches on this page.",
+    "target": "此页没有匹配项。",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索结果当前页无匹配",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-page-filtered\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-results-aria",
+    "source": "Search results",
+    "target": "搜索结果",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索结果列表无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-results\"] > ul",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-in-thread",
+    "source": "In thread",
+    "target": "话题中",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索结果的话题回复徽标（无根消息正文时的占位）",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-thread-badge\"]:is([title=\"Thread reply\"], [title=\"话题回复\"]) > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"agent-remote-session-search-thread-badge\"] > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-thread-reply-title",
+    "source": "Thread reply",
+    "target": "话题回复",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索结果话题徽标提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-thread-badge\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-thread-title",
+    "source": "Thread: {0}",
+    "target": "话题：{0}",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索结果话题徽标提示，保留根消息摘要",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-thread-badge\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-load-more",
+    "source": "Load more results",
+    "target": "加载更多结果",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索结果分页按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-load-more\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-loading-more",
+    "source": "Loading more results…",
+    "target": "正在加载更多结果…",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索结果分页加载中",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-load-more\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-empty",
+    "source": "No messages matching “{0}”.",
+    "target": "没有匹配“{0}”的消息。",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索无结果，保留搜索词（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-empty\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]*?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.search-empty-loaded",
+    "source": "No messages matching “{0}” in loaded messages.",
+    "target": "已加载的消息中没有匹配“{0}”的内容。",
+    "context": "Antigravity 2.36.0 团队聊天消息内搜索在已加载消息中无结果，保留搜索词（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-remote-session-search-empty\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]*?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.icon-alert",
+    "source": "Alert",
+    "target": "提醒",
+    "context": "Antigravity 2.36.0 协调者图标选择器中新增图标的无障碍名称，仅限精确图标选项",
+    "scope": "generic",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.icon-diff",
+    "source": "Diff",
+    "target": "差异",
+    "context": "Antigravity 2.36.0 协调者图标选择器中新增图标的无障碍名称，仅限精确图标选项",
+    "scope": "generic",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.icon-rocket",
+    "source": "Rocket",
+    "target": "火箭",
+    "context": "Antigravity 2.36.0 协调者图标选择器中新增图标的无障碍名称，仅限精确图标选项",
+    "scope": "generic",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.icon-bug",
+    "source": "Bug",
+    "target": "缺陷",
+    "context": "Antigravity 2.36.0 协调者图标选择器中新增图标的无障碍名称，仅限精确图标选项",
+    "scope": "generic",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.icon-idea",
+    "source": "Idea",
+    "target": "创意",
+    "context": "Antigravity 2.36.0 协调者图标选择器中新增图标的无障碍名称，仅限精确图标选项",
+    "scope": "generic",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.icon-bolt",
+    "source": "Bolt",
+    "target": "闪电",
+    "context": "Antigravity 2.36.0 协调者图标选择器中新增图标的无障碍名称，仅限精确图标选项",
+    "scope": "generic",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.icon-package",
+    "source": "Package",
+    "target": "软件包",
+    "context": "Antigravity 2.36.0 协调者图标选择器中新增图标的无障碍名称，仅限精确图标选项",
+    "scope": "generic",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.icon-document",
+    "source": "Document",
+    "target": "文档",
+    "context": "Antigravity 2.36.0 协调者图标选择器中新增图标的无障碍名称，仅限精确图标选项",
+    "scope": "generic",
+    "selector": "[data-testid^=\"coordinator-icon-option-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-searching-older",
+    "source": "Searching older messages",
+    "target": "正在搜索更早的消息",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-loading-messages",
+    "source": "Loading messages",
+    "target": "正在加载消息",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-loading-newer",
+    "source": "Loading newer messages",
+    "target": "正在加载更新的消息",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-load-older-failed",
+    "source": "Couldn't load older messages. Try again.",
+    "target": "无法加载更早的消息，请重试。",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-link-copied",
+    "source": "Link copied to clipboard",
+    "target": "链接已复制到剪贴板",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-copied",
+    "source": "Copied to clipboard",
+    "target": "已复制到剪贴板",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-loaded-older",
+    "source": "Loaded older messages",
+    "target": "已加载更早的消息",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-no-more-older",
+    "source": "No more older messages",
+    "target": "没有更早的消息",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.announce-capped",
+    "source": "No visible messages in last {0} steps. Activate Load older messages to continue.",
+    "target": "最近 {0} 步中没有可见消息。请触发“加载更早的消息”以继续。",
+    "context": "Antigravity 2.36.0 屏幕阅读器实时播报区文案（仅辅助技术可见）",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-new-personal",
+    "source": "New Personal Agent",
+    "target": "新建个人智能体",
+    "context": "Antigravity 2.36.0 侧栏 Agents 分区新建菜单：个人智能体",
+    "scope": "generic",
+    "selector": "[data-testid=\"new-agent-personal-option\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-new-team",
+    "source": "New Team Agent",
+    "target": "新建团队智能体",
+    "context": "Antigravity 2.36.0 侧栏 Agents 分区新建菜单：团队智能体",
+    "scope": "generic",
+    "selector": "[data-testid=\"new-agent-team-option\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-non-admin",
+    "source": "Non-admin",
+    "target": "非管理员",
+    "context": "Antigravity 2.36.0 侧栏智能体显示管理菜单中智能体行的非管理员标记",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidebar-agents-show-item\"] span.shrink-0.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-filter-placeholder",
+    "source": "Filter agents…",
+    "target": "筛选智能体…",
+    "context": "Antigravity 2.36.0 侧栏智能体显示管理菜单搜索框占位文字与无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"agents-visibility-search\"] input",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-search-placeholder",
+    "source": "Search by name or identity…",
+    "target": "按名称或身份搜索…",
+    "context": "Antigravity 2.36.0 侧栏智能体显示管理菜单搜索框占位文字与无障碍名称（智能体较多时）",
+    "scope": "generic",
+    "selector": "[data-testid=\"agents-visibility-search\"] input",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-filter-aria",
+    "source": "Filter agents",
+    "target": "筛选智能体",
+    "context": "Antigravity 2.36.0 侧栏智能体显示管理菜单搜索框无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"agents-visibility-search\"] input",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-show-in-sidebar-count",
+    "source": "Show in Sidebar ({0}/{1})",
+    "target": "在侧边栏显示（{0}/{1}）",
+    "context": "Antigravity 2.36.0 侧栏智能体显示管理菜单分组标题，附带已显示数量",
+    "scope": "menu",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-hide-non-admin",
+    "source": "Hide non-admin ({0})",
+    "target": "隐藏非管理员（{0}）",
+    "context": "Antigravity 2.36.0 侧栏智能体显示管理菜单：隐藏非管理员智能体（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"agents-hide-non-admin-btn\"], [data-testid=\"agents-hide-non-admin-btn\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-show-all-hidden",
+    "source": "Show all ({0} hidden)",
+    "target": "全部显示（{0} 个已隐藏）",
+    "context": "Antigravity 2.36.0 侧栏智能体显示管理菜单：恢复显示被隐藏的智能体（文本节点拼接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"agents-show-all-btn\"], [data-testid=\"agents-show-all-btn\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.chat.agents-options-aria",
+    "source": "Agents Options",
+    "target": "智能体选项",
+    "context": "Antigravity 2.36.0 侧栏 Agents 分区更多选项按钮无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"coordinators-more-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  }
+]

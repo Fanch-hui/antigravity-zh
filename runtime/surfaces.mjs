@@ -1,3 +1,50 @@
+// 2.36 动态流、团队聊天与链接预览中的动态叶节点：会话标题、摘要、产物名、消息正文均按内容保护。
+const feedLeaves = {
+  cardTitle: '[data-testid="feed-card-body"] h3',
+  cardMeta: '[data-testid="feed-card-body"] div.min-w-0.flex-1 > div.text-sm.text-muted-foreground > span.truncate',
+  cardArtifactName: '[data-testid="feed-card-body"] div.min-w-0.flex-1 > div.truncate.text-compact.font-medium.text-foreground',
+  cardArtifactDetail: '[data-testid="feed-card-body"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground',
+  cardLatest: '[data-testid="feed-card-latest-reply"]',
+  cardNowDoing: '[data-testid="feed-card-now-doing"]',
+  cardOption: '[data-testid="feed-card-blocker"] button > span.min-w-0.flex-1',
+  detailsTitle: '[data-testid="feed-details"] > header > h2',
+  detailsLabel: '[data-testid="feed-details"] > header span.truncate',
+  detailsParent: '[data-testid="feed-details"] section > p > span.font-medium',
+  detailsLatest: '[data-testid="feed-details"] div.rounded-xl.border.p-3 > p',
+  detailsArtifactName: '[data-testid="feed-details"] div.min-w-0.flex-1 > div.truncate.text-compact.font-medium.text-foreground',
+  detailsArtifactDetail: '[data-testid="feed-details"] div.min-w-0.flex-1 > div.truncate.text-sm.text-muted-foreground',
+  detailsFooterName: '[data-testid="feed-details"] > footer > span.truncate',
+  detailsSteps: '[data-testid="feed-details-step-plan"] > :not(h3)',
+  detailsPlan: '[data-testid="feed-details-plan-content"]',
+};
+const chatLeaves = {
+  searchSender: '[data-testid="agent-remote-session-search-result"] span.truncate.font-medium',
+  searchSnippet: '[data-testid="agent-remote-session-search-result"] p',
+  searchThread: '[data-testid="agent-remote-session-search-thread-badge"] > span.truncate',
+  searchErrorRow: 'div[data-testid="agent-remote-session-search-error"] > span.min-w-0.truncate',
+  searchErrorMore: 'span[data-testid="agent-remote-session-search-error"]',
+  agentName: '[data-testid="sidebar-agents-show-item"] span.truncate',
+  messageContent: '[data-testid="teammate-message-content"]',
+  refTitle: '[data-testid="session-ref-title"]',
+  refSnippet: '[data-testid="session-ref-snippet"]',
+  refCardMeta: '[data-testid="session-ref-card-trigger"] span.truncate.text-sm.text-muted-foreground',
+  refPillTitle: '[data-testid="session-ref-pill"] span.max-w-52',
+  refHoverTitle: '[data-testid="session-ref-hover-popover"] > div:first-child > span.truncate',
+  refHoverMeta: '[data-testid="session-ref-hover-popover"] span.truncate.text-sm.text-muted-foreground',
+  refHoverBody: '[data-testid="session-ref-hover-popover"] p',
+  refHoverMessages: '[data-testid="session-ref-hover-messages"]',
+};
+const threadBadgeText = '[data-testid="agent-remote-session-search-thread-badge"]:is([title="Thread reply"], [title="话题回复"]) > span.truncate';
+// 受保护叶节点中仅放行程序生成的固定兜底文案：每条词条对应一个精确选择器。
+const feedChatBoundaries = [
+  feedLeaves.cardTitle, feedLeaves.cardMeta, feedLeaves.cardLatest, feedLeaves.cardArtifactDetail,
+  feedLeaves.detailsTitle, feedLeaves.detailsLabel, feedLeaves.detailsParent, feedLeaves.detailsLatest,
+  chatLeaves.refTitle, chatLeaves.refPillTitle, chatLeaves.refHoverTitle, chatLeaves.refHoverMeta,
+].map(selector => ({ owner: selector, selector, kind: 'text' })).concat([
+  { owner: feedLeaves.cardNowDoing, selector: `${feedLeaves.cardNowDoing} span.shimmer-text-content`, kind: 'text' },
+  { owner: chatLeaves.searchThread, selector: threadBadgeText, kind: 'text' },
+]);
+
 const protectedSelectors = [
   'script', 'style', 'noscript', 'iframe', 'webview', 'pre', 'code', 'kbd', 'samp', '[data-slot-in]', '[data-slot-out]',
   '[contenteditable]:not([contenteditable="false"])', '.monaco-editor', '.xterm',
@@ -163,10 +210,14 @@ const protectedSelectors = [
   '[data-testid="skill-scope-item-pill"]',
   '[data-testid^="trigger-cel-self-"]',
   '[data-testid="sidebar-wsl-label"]',
-  '[data-testid="trigger-event-filter-error"]'
+  '[data-testid="trigger-event-filter-error"]',
+  '[data-testid^="credential-row-"] span.font-medium.text-foreground',
+  '[data-testid="delete-credential-modal"] strong',
+  ...Object.values(feedLeaves),
+  ...Object.values(chatLeaves)
 ].join(',');
 const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"]), [data-testid="inline-card"] [role="radiogroup"], [data-testid="inline-card"] [role="group"], [data-testid="subagent-permission-source"], [data-testid="plugin-sidebar-more-button"], [data-testid="image-strip-tile"], [data-testid="image-strip-viewer-thumbnail"], [data-testid="coordinator-worker-stop"], [data-testid="inline-card-dismiss"], [data-testid="permission-trigger-command"], [data-testid="plugin-permission-row"], [data-testid="plugin-permission-row"] button, [data-testid="plugin-permission-group"] button[aria-label], [data-testid="plugin-permission-default-row"], [data-testid="plugin-grant-card"], [data-testid^="sidebar-agent-row-"], [data-testid^="filter-custom-"], [data-testid^="trigger-cel-self-"], [data-testid^="dictation-language-pill-"] button';
-const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"]';
+const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"], [data-testid="settings-search-results"]';
 const scopes = {
   settings: settingsSelector,
   menu: '[role="menu"], [role="menuitem"], [role="option"], [role="listbox"], [data-testid="context-menu-popup"], [data-testid="menu-option-label"], [data-testid="menu-option-description"], [data-testid^="title-menu-bar"]',
@@ -174,7 +225,7 @@ const scopes = {
   'permission-request': '[data-testid="interaction-takeover-card"] > div > .outline-none.flex.flex-col.gap-2.no-focus-ring.no-focus-agent-input:has([data-testid="ask-question-header-text"] > .flex.flex-col.w-full.min-w-0.pb-1), [data-testid="inline-permission-card"]',
   changes: '[data-testid="file-diff-accordion-toggle"], [data-testid^="diff-view-mode-"], [data-testid="review-changes-loading"]',
   dialog: `[role="dialog"], [role="alertdialog"], .entrance-auth-panel, [data-testid="onboarding-brand-shell"], ${settingsSelector}`,
-  notification: '[role="status"], [role="alert"], [data-testid="toast-notification"]',
+  notification: '[role="status"], [role="alert"], [data-testid="toast-notification"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive',
   'work-feedback': [
     '.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate',
     '.w-full[class~="my-0.5"] > .relative > button.group.flex.items-center.gap-1.w-full.text-left.px-2.min-h-8.py-1.rounded-lg.tabular-nums.select-none[aria-expanded]',
@@ -310,8 +361,15 @@ const contentBoundaries = [
   { owner: '[data-testid="marketplace-category-chip"]', selector: '[data-testid="marketplace-category-chip"] > button', kind: 'attribute', attributes: ['aria-label'] },
   { owner: '[data-testid="plugin-permission-name"]', selector: '[data-testid="plugin-permission-name"]', kind: 'text' },
   { owner: '[data-testid="plugin-grant-card"]', selector: '[data-testid="plugin-grant-card"] button', kind: 'text' },
+  { owner: '[data-testid="plugin-grant-card"]', selector: '[data-testid="plugin-grant-card"] > div.flex.min-w-0.flex-col > span.text-xs.text-muted-foreground', kind: 'text' },
+  { owner: '[data-testid^="trigger-cel-self-"]', selector: '[data-testid^="trigger-cel-self-"] > span', kind: 'text' },
+  { owner: '[data-testid="credential-auth-pill"]', selector: '[data-testid="credential-auth-pill"]', kind: 'text' },
+  { owner: '[data-testid="credential-plugin-pill"]', selector: '[data-testid="credential-plugin-pill"]', kind: 'text' },
+  { owner: 'textarea[data-testid="credential-secret-input"]', selector: 'textarea[data-testid="credential-secret-input"]', kind: 'attribute', attributes: ['placeholder'] },
+  { owner: '[data-testid="credential-dotenv-textarea"]', selector: '[data-testid="credential-dotenv-textarea"]', kind: 'attribute', attributes: ['aria-label'] },
   { owner: '[data-testid^="location-cloud"]:not(:has(> span.flex.min-w-0.flex-col))', selector: '[data-testid="location-cloud"]:not([data-env-id]):not(:has(> span.flex.min-w-0.flex-col))', kind: 'text' },
   { owner: '[data-testid^="location-cloud"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', selector: '[data-testid="location-cloud"]:not([data-env-id]) > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', kind: 'text' },
+  ...feedChatBoundaries,
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "v236.settings.credentials-nav",
+    "source": "Environment",
+    "target": "环境凭据",
+    "context": "Antigravity 2.36.0 设置侧栏“凭据”页导航项，与“Environments”页区分",
+    "selector": "[data-testid=\"settings-nav-item-Credentials\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.credentials-title",
+    "source": "Environment",
+    "target": "环境凭据",
+    "context": "Antigravity 2.36.0 设置“凭据”页标题，与“Environments”页区分",
+    "scope": "settings",
+    "selector": "h2.m-0.font-medium.truncate.flex-1.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.credentials-description-full",
+    "source": "Configure global network secrets and environment variables for your remote environments.",
+    "target": "为您的远程环境配置全局网络密钥和环境变量。",
+    "context": "Antigravity 2.36.0 设置环境凭据页说明（已启用环境变量）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.credentials-description-secrets",
+    "source": "Configure global network secrets for your remote environments.",
+    "target": "为您的远程环境配置全局网络密钥。",
+    "context": "Antigravity 2.36.0 设置环境凭据页说明（仅网络密钥）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.env-vars-heading",
+    "source": "Environment variables",
+    "target": "环境变量",
+    "context": "Antigravity 2.36.0 环境凭据页环境变量分组标题",
+    "selector": "[data-testid=\"environment-env-vars-section\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.network-secrets-heading",
+    "source": "Network secrets",
+    "target": "网络密钥",
+    "context": "Antigravity 2.36.0 环境凭据页网络密钥分组标题",
+    "selector": "[data-testid=\"environment-network-secrets-section\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.env-vars-subtitle",
+    "source": "Available directly inside your environment. Code running in the environment can read these values.",
+    "target": "可直接在您的环境中使用。环境中运行的代码可以读取这些值。",
+    "context": "Antigravity 2.36.0 环境变量分组说明：值对环境内代码可见",
+    "selector": "[data-testid=\"environment-env-vars-section\"] div.text-sm.text-muted-foreground.leading-relaxed",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.network-secrets-subtitle",
+    "source": "Kept outside your environment and sent only on requests to allowed hosts.",
+    "target": "保存在您的环境之外，仅在向允许的主机发起请求时发送。",
+    "context": "Antigravity 2.36.0 网络密钥分组说明：密钥不进入环境，仅发往允许的主机",
+    "selector": "[data-testid=\"environment-network-secrets-section\"] div.text-sm.text-muted-foreground.leading-relaxed",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.add-env-var",
+    "source": "+ Add variable",
+    "target": "+ 添加变量",
+    "context": "Antigravity 2.36.0 环境变量分组添加按钮",
+    "selector": "[data-testid=\"add-env-var-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.add-network-secret",
+    "source": "+ Add secret",
+    "target": "+ 添加密钥",
+    "context": "Antigravity 2.36.0 网络密钥分组添加按钮",
+    "selector": "[data-testid=\"add-network-secret-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.empty-env-project",
+    "source": "No environment variables saved for this project yet.",
+    "target": "此项目尚未保存环境变量。",
+    "context": "Antigravity 2.36.0 项目环境页环境变量空状态",
+    "selector": "[data-testid=\"environment-env-vars-section\"] div.p-3.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.empty-env-global",
+    "source": "No global environment variables saved yet.",
+    "target": "尚未保存全局环境变量。",
+    "context": "Antigravity 2.36.0 全局环境变量空状态",
+    "selector": "[data-testid=\"environment-env-vars-section\"] div.p-3.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.empty-secret-project",
+    "source": "No network secrets saved for this project yet.",
+    "target": "此项目尚未保存网络密钥。",
+    "context": "Antigravity 2.36.0 项目环境页网络密钥空状态",
+    "selector": "[data-testid=\"environment-network-secrets-section\"] div.p-3.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.empty-secret-global",
+    "source": "No global network secrets saved yet.",
+    "target": "尚未保存全局网络密钥。",
+    "context": "Antigravity 2.36.0 全局网络密钥空状态",
+    "selector": "[data-testid=\"environment-network-secrets-section\"] div.p-3.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.row-replace",
+    "source": "Replace",
+    "target": "替换",
+    "context": "Antigravity 2.36.0 凭据行替换按钮（轮换密钥值）",
+    "selector": "[data-testid^=\"credential-rotate-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.row-replace-aria",
+    "source": "Replace {0}",
+    "target": "替换 {0}",
+    "context": "Antigravity 2.36.0 凭据行替换按钮无障碍标签，名称保持原文",
+    "selector": "[data-testid^=\"credential-rotate-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.row-configure-aria",
+    "source": "Configure {0}",
+    "target": "配置 {0}",
+    "context": "Antigravity 2.36.0 插件凭据行配置按钮无障碍标签，名称保持原文",
+    "selector": "[data-testid^=\"credential-rotate-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.row-delete-aria",
+    "source": "Delete {0}",
+    "target": "删除 {0}",
+    "context": "Antigravity 2.36.0 凭据行删除按钮无障碍标签，名称保持原文",
+    "selector": "[data-testid^=\"credential-delete-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.row-user-detail",
+    "source": "{0} · user: {1}",
+    "target": "{0} · 用户：{1}",
+    "context": "Antigravity 2.36.0 凭据行摘要中的 Basic 认证用户名前缀，主机与变量名保持原文",
+    "selector": "[data-testid^=\"credential-row-\"] span.text-sm.text-muted-foreground.whitespace-pre-wrap",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-banner-title",
+    "source": "Environment error",
+    "target": "环境凭据错误",
+    "context": "Antigravity 2.36.0 环境凭据页错误横幅标题",
+    "selector": "[data-testid=\"credentials-error-banner\"] span.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-save-failed",
+    "source": "Failed to save credential.",
+    "target": "保存凭据失败。",
+    "context": "Antigravity 2.36.0 保存凭据失败的兜底错误",
+    "selector": "[data-testid=\"credential-modal-error\"], [data-testid=\"credentials-error-banner\"] > div > span:not([class])",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-delete-failed",
+    "source": "Failed to delete credential.",
+    "target": "删除凭据失败。",
+    "context": "Antigravity 2.36.0 删除凭据失败的兜底错误",
+    "selector": "[data-testid=\"credential-modal-error\"], [data-testid=\"credentials-error-banner\"] > div > span:not([class])",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.modal-title-add-env",
+    "source": "Add Environment Variable",
+    "target": "添加环境变量",
+    "context": "Antigravity 2.36.0 凭据弹窗标题",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"credential-modal\"])",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.modal-title-add-secret",
+    "source": "Add Network Secret",
+    "target": "添加网络密钥",
+    "context": "Antigravity 2.36.0 凭据弹窗标题",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"credential-modal\"])",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.modal-title-replace-env",
+    "source": "Replace environment variable: {0}",
+    "target": "替换环境变量：{0}",
+    "context": "Antigravity 2.36.0 凭据弹窗标题，名称保持原文",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"credential-modal\"])",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.modal-title-replace-secret",
+    "source": "Replace secret: {0}",
+    "target": "替换密钥：{0}",
+    "context": "Antigravity 2.36.0 凭据弹窗标题，名称保持原文",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"credential-modal\"])",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.modal-title-add-prefilled",
+    "source": "Add {0}: {1}",
+    "target": "添加{0}：{1}",
+    "context": "Antigravity 2.36.0 插件预填的凭据弹窗标题，名称保持原文",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"credential-modal\"])",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "environment variable|network secret"
+    },
+    "captureMappings": {
+      "0": {
+        "environment variable": "环境变量",
+        "network secret": "网络密钥"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.kind-network-secret",
+    "source": "Network Secret",
+    "target": "网络密钥",
+    "context": "Antigravity 2.36.0 凭据类型下拉选项及当前值",
+    "selector": "[data-testid=\"credential-kind-select\"], [data-testid=\"credential-kind-option-http_secret\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.kind-env-var",
+    "source": "Environment Variable",
+    "target": "环境变量",
+    "context": "Antigravity 2.36.0 凭据类型下拉选项及当前值",
+    "selector": "[data-testid=\"credential-kind-select\"], [data-testid=\"credential-kind-option-raw_secret\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.raw-secret-warning",
+    "source": "Code in the environment can read this value directly. Use Network Secrets for API keys instead.",
+    "target": "环境中的代码可以直接读取此值。API 密钥请改用网络密钥。",
+    "context": "Antigravity 2.36.0 环境变量明文可读的安全提示（重点校审）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"raw-secret-warning\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.paste-hint",
+    "source": "Paste a single KEY=VALUE line or fill fields below",
+    "target": "粘贴单行 KEY=VALUE，或填写下方字段",
+    "context": "Antigravity 2.36.0 凭据弹窗 .env 粘贴提示",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] span.text-xs.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.paste-dotenv",
+    "source": "Paste .env",
+    "target": "粘贴 .env",
+    "context": "Antigravity 2.36.0 凭据弹窗 .env 粘贴开关",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-paste-dotenv-toggle\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.parse-dotenv",
+    "source": "Parse .env",
+    "target": "解析 .env",
+    "context": "Antigravity 2.36.0 凭据弹窗 .env 解析按钮",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-dotenv-apply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-key",
+    "source": "Key",
+    "target": "键名",
+    "context": "Antigravity 2.36.0 环境变量弹窗键名字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-raw-env\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-new-value",
+    "source": "New value",
+    "target": "新值",
+    "context": "Antigravity 2.36.0 替换环境变量弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-raw-val\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-value",
+    "source": "Value",
+    "target": "值",
+    "context": "Antigravity 2.36.0 新增环境变量弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-raw-val\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-new-secret-value",
+    "source": "New secret value",
+    "target": "新密钥值",
+    "context": "Antigravity 2.36.0 替换网络密钥弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-secret\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-secret-value",
+    "source": "Secret value",
+    "target": "密钥值",
+    "context": "Antigravity 2.36.0 新增网络密钥弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-secret\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-allowed-hosts",
+    "source": "Allowed hosts",
+    "target": "允许的主机",
+    "context": "Antigravity 2.36.0 凭据弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-hosts\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-header-name",
+    "source": "Header name",
+    "target": "请求头名称",
+    "context": "Antigravity 2.36.0 凭据弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-header-name\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-cookie-name",
+    "source": "Cookie name",
+    "target": "Cookie 名称",
+    "context": "Antigravity 2.36.0 凭据弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-header-name\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-query-param",
+    "source": "Query param",
+    "target": "查询参数名",
+    "context": "Antigravity 2.36.0 凭据弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-header-name\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-header-prefix",
+    "source": "Header prefix (optional)",
+    "target": "请求头前缀（可选）",
+    "context": "Antigravity 2.36.0 凭据弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-header-prefix\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-username",
+    "source": "Username (optional)",
+    "target": "用户名（可选）",
+    "context": "Antigravity 2.36.0 凭据弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-basic-user\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-env-var",
+    "source": "Env var (optional)",
+    "target": "环境变量（可选）",
+    "context": "Antigravity 2.36.0 凭据弹窗字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] label[for=\"cred-env\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-auth-format",
+    "source": "Auth format",
+    "target": "认证格式",
+    "context": "Antigravity 2.36.0 凭据弹窗认证格式字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] #cred-location-label",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.label-scope",
+    "source": "Scope",
+    "target": "作用范围",
+    "context": "Antigravity 2.36.0 凭据弹窗作用范围字段标签",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal\"] #cred-scope-label",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.auth-custom-header",
+    "source": "Custom Header",
+    "target": "自定义请求头",
+    "context": "Antigravity 2.36.0 认证格式下拉选项及当前值（Bearer、Basic、Cookie、Query 为技术名称保持原文）",
+    "selector": "[data-testid=\"credential-location-select\"], [data-testid=\"credential-location-option-header\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.scope-global",
+    "source": "Global (all projects)",
+    "target": "全局（所有项目）",
+    "context": "Antigravity 2.36.0 凭据作用范围选项及当前值",
+    "selector": "[data-testid=\"credential-scope-select\"], [data-testid=\"credential-scope-display\"], [data-testid^=\"credential-scope-option-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.scope-project",
+    "source": "Project: {0}",
+    "target": "项目：{0}",
+    "context": "Antigravity 2.36.0 凭据作用范围选项及当前值，项目名保持原文",
+    "selector": "[data-testid=\"credential-scope-select\"], [data-testid=\"credential-scope-display\"], [data-testid^=\"credential-scope-option-\"]",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.placeholder-name-env",
+    "source": "e.g. App Environment",
+    "target": "例如：App Environment",
+    "context": "Antigravity 2.36.0 环境变量名称输入框示例",
+    "selector": "[data-testid=\"credential-label-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.placeholder-name-secret",
+    "source": "e.g. Service API Key",
+    "target": "例如：Service API Key",
+    "context": "Antigravity 2.36.0 网络密钥名称输入框示例",
+    "selector": "[data-testid=\"credential-label-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.placeholder-secret",
+    "source": "Paste secret key (hidden after saving)",
+    "target": "粘贴密钥（保存后将隐藏）",
+    "context": "Antigravity 2.36.0 网络密钥值输入框占位提示",
+    "selector": "[data-testid=\"credential-secret-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.placeholder-header-prefix",
+    "source": "e.g. Api-Token ",
+    "target": "例如：Api-Token ",
+    "context": "Antigravity 2.36.0 请求头前缀输入框示例",
+    "selector": "[data-testid=\"credential-header-prefix-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.save-replace-variable",
+    "source": "Replace Variable",
+    "target": "替换变量",
+    "context": "Antigravity 2.36.0 凭据弹窗保存按钮",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-save\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.save-replace-secret",
+    "source": "Replace Secret",
+    "target": "替换密钥",
+    "context": "Antigravity 2.36.0 凭据弹窗保存按钮",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-save\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.save-variable",
+    "source": "Save Variable",
+    "target": "保存变量",
+    "context": "Antigravity 2.36.0 凭据弹窗保存按钮",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-save\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.save-secret",
+    "source": "Save Secret",
+    "target": "保存密钥",
+    "context": "Antigravity 2.36.0 凭据弹窗保存按钮",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-save\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-no-dotenv",
+    "source": "No KEY=VALUE entries found in .env text.",
+    "target": "在 .env 文本中未找到 KEY=VALUE 条目。",
+    "context": "Antigravity 2.36.0 凭据弹窗校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-name-required",
+    "source": "Name is required.",
+    "target": "名称不能为空。",
+    "context": "Antigravity 2.36.0 凭据弹窗校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-key-required",
+    "source": "Key is required.",
+    "target": "键名不能为空。",
+    "context": "Antigravity 2.36.0 凭据弹窗校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-value-required",
+    "source": "Value is required.",
+    "target": "值不能为空。",
+    "context": "Antigravity 2.36.0 凭据弹窗校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-secret-required",
+    "source": "Secret value is required.",
+    "target": "密钥值不能为空。",
+    "context": "Antigravity 2.36.0 凭据弹窗校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-host-required",
+    "source": "At least one allowed host is required.",
+    "target": "至少需要一个允许的主机。",
+    "context": "Antigravity 2.36.0 凭据弹窗校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-field-required",
+    "source": "{0} is required.",
+    "target": "{0}不能为空。",
+    "context": "Antigravity 2.36.0 凭据弹窗 Cookie 或查询参数名称校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "Cookie name|Query param"
+    },
+    "captureMappings": {
+      "0": {
+        "Cookie name": "Cookie 名称",
+        "Query param": "查询参数名"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-key-format",
+    "source": "Key can only use letters, numbers, and underscores, and cannot start with a number or $.",
+    "target": "键名只能包含字母、数字和下划线，且不能以数字或 $ 开头。",
+    "context": "Antigravity 2.36.0 凭据弹窗校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-env-name-format",
+    "source": "Environment variable name can only use letters, numbers, and underscores, and cannot start with a number or $.",
+    "target": "环境变量名只能包含字母、数字和下划线，且不能以数字或 $ 开头。",
+    "context": "Antigravity 2.36.0 凭据弹窗校验错误",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-reserved",
+    "source": "Environment variable \"{0}\" is reserved by the system and cannot be used. Choose a different {1}.",
+    "target": "环境变量“{0}”为系统保留，无法使用。请更换其他{1}。",
+    "context": "Antigravity 2.36.0 凭据弹窗保留变量名错误，变量名保持原文",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "1": "key|name"
+    },
+    "captureMappings": {
+      "1": {
+        "key": "键名",
+        "name": "名称"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-used-other-kind-labeled",
+    "source": "Environment variable \"{0}\" is already used by {1} (\"{2}\") in this scope. Choose a different {3} or delete the existing credential.",
+    "target": "环境变量“{0}”已被此作用范围内的{1}“{2}”占用。请更换其他{3}，或删除现有凭据。",
+    "context": "Antigravity 2.36.0 凭据弹窗变量名冲突错误（另一种凭据类型，带名称）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "1": "an Environment Variable|a Network Secret",
+      "3": "key|name"
+    },
+    "captureMappings": {
+      "1": {
+        "an Environment Variable": "环境变量",
+        "a Network Secret": "网络密钥"
+      },
+      "3": {
+        "key": "键名",
+        "name": "名称"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-used-other-kind",
+    "source": "Environment variable \"{0}\" is already used by {1} in this scope. Choose a different {2} or delete the existing credential.",
+    "target": "环境变量“{0}”已被此作用范围内的{1}占用。请更换其他{2}，或删除现有凭据。",
+    "context": "Antigravity 2.36.0 凭据弹窗变量名冲突错误（另一种凭据类型，无名称）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "1": "an Environment Variable|a Network Secret",
+      "2": "key|name"
+    },
+    "captureMappings": {
+      "1": {
+        "an Environment Variable": "环境变量",
+        "a Network Secret": "网络密钥"
+      },
+      "2": {
+        "key": "键名",
+        "name": "名称"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-used-same-kind-labeled",
+    "source": "Environment variable \"{0}\" is already used by \"{1}\" in this scope. Choose a different {2} or replace the existing credential.",
+    "target": "环境变量“{0}”已被此作用范围内的凭据“{1}”占用。请更换其他{2}，或替换现有凭据。",
+    "context": "Antigravity 2.36.0 凭据弹窗变量名冲突错误（同类凭据，带名称）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "2": "key|name"
+    },
+    "captureMappings": {
+      "2": {
+        "key": "键名",
+        "name": "名称"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.error-used-same-kind",
+    "source": "Environment variable \"{0}\" is already used by another credential in this scope. Choose a different {1} or replace the existing credential.",
+    "target": "环境变量“{0}”已被此作用范围内的另一个凭据占用。请更换其他{1}，或替换现有凭据。",
+    "context": "Antigravity 2.36.0 凭据弹窗变量名冲突错误（同类凭据，无名称）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-modal-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "1": "key|name"
+    },
+    "captureMappings": {
+      "1": {
+        "key": "键名",
+        "name": "名称"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.plugin-config-saved-securely",
+    "source": "Saved securely. Secret values are hidden after saving.",
+    "target": "已安全保存。保存后密钥值将被隐藏。",
+    "context": "Antigravity 2.36.0 插件凭据配置弹窗说明",
+    "scope": "dialog",
+    "selector": "[data-testid=\"mcp-config-modal\"] > div.text-secondary-foreground.text-sm.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.delete-title-env",
+    "source": "Delete Environment Variable",
+    "target": "删除环境变量",
+    "context": "Antigravity 2.36.0 删除环境变量确认弹窗标题",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"delete-credential-modal\"])",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.delete-title-secret",
+    "source": "Delete Network Secret",
+    "target": "删除网络密钥",
+    "context": "Antigravity 2.36.0 删除网络密钥确认弹窗标题",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"delete-credential-modal\"])",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.delete-body-env",
+    "source": "Are you sure you want to delete ? Deleted environment variables cannot be recovered.",
+    "target": "确定要删除此环境变量吗？删除后将无法恢复：",
+    "context": "Antigravity 2.36.0 删除环境变量确认正文混合节点，名称在后保持原文（不可恢复提示重点校审）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"delete-credential-modal\"] > div.mb-4.text-sm.text-secondary-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.delete-body-secret",
+    "source": "Are you sure you want to delete ? Deleted secrets cannot be recovered.",
+    "target": "确定要删除此网络密钥吗？删除后将无法恢复：",
+    "context": "Antigravity 2.36.0 删除网络密钥确认正文混合节点，名称在后保持原文（不可恢复提示重点校审）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"delete-credential-modal\"] > div.mb-4.text-sm.text-secondary-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.search-placeholder",
+    "source": "Search settings",
+    "target": "搜索设置",
+    "context": "Antigravity 2.36.0 设置侧栏搜索框占位提示",
+    "selector": "[data-testid=\"settings-search-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.search-aria",
+    "source": "Search settings",
+    "target": "搜索设置",
+    "context": "Antigravity 2.36.0 设置侧栏搜索框无障碍标签",
+    "selector": "[data-testid=\"settings-search-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.search-results-aria",
+    "source": "Settings search results",
+    "target": "设置搜索结果",
+    "context": "Antigravity 2.36.0 设置搜索结果列表无障碍标签",
+    "selector": "[data-testid=\"settings-search-results\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.search-result-credentials",
+    "source": "Environment",
+    "target": "环境凭据",
+    "context": "Antigravity 2.36.0 设置搜索结果中的“凭据”页名称，与“Environments”页区分",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.search-result-credentials-title",
+    "source": "Environment",
+    "target": "环境凭据",
+    "context": "Antigravity 2.36.0 设置搜索结果中“凭据”页名称的悬停标题",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.search-result-environments",
+    "source": "Environments",
+    "target": "环境",
+    "context": "Antigravity 2.36.0 设置搜索结果中的“环境”页名称",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.search-result-environments-title",
+    "source": "Environments",
+    "target": "环境",
+    "context": "Antigravity 2.36.0 设置搜索结果中“环境”页名称的悬停标题",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.search-empty",
+    "source": "No settings match “{0}”",
+    "target": "没有与“{0}”匹配的设置",
+    "context": "Antigravity 2.36.0 设置搜索无结果提示，搜索词保持原文",
+    "selector": "[data-testid=\"settings-search-empty\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.cel-status-incompatible",
+    "source": "Incompatible event type",
+    "target": "事件类型不兼容",
+    "context": "Antigravity 2.36.0 触发器 CEL 区校验状态",
+    "selector": "[data-testid=\"trigger-cel-status\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.cel-status-missing-field",
+    "source": "Missing required field",
+    "target": "缺少必填字段",
+    "context": "Antigravity 2.36.0 触发器 CEL 区校验状态",
+    "selector": "[data-testid=\"trigger-cel-status\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.cel-self-description",
+    "source": "Matches this automation's active identity.",
+    "target": "匹配此自动化任务当前运行所用的身份。",
+    "context": "Antigravity 2.36.0 CEL 自身目标悬停说明",
+    "selector": "[role=\"tooltip\"] div.flex.flex-col.gap-1.text-sm > span.text-secondary-foreground.leading-snug",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.cel-tip-toggles",
+    "source": "Toggles:",
+    "target": "切换：",
+    "context": "Antigravity 2.36.0 CEL 字段与辅助函数悬停说明中的操作前缀，代码保持原文",
+    "selector": "[role=\"tooltip\"] div.flex.flex-col.gap-1.text-sm > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.cel-tip-inserts",
+    "source": "Inserts:",
+    "target": "插入：",
+    "context": "Antigravity 2.36.0 CEL 字段与辅助函数悬停说明中的操作前缀，代码保持原文",
+    "selector": "[role=\"tooltip\"] div.flex.flex-col.gap-1.text-sm > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.event-self-presets-aria",
+    "source": "Self-watch target presets",
+    "target": "自身监听目标预设",
+    "context": "Antigravity 2.36.0 事件字段区自身目标预设分组无障碍标签",
+    "selector": "[data-testid=\"trigger-event-self-row\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.event-self-heading",
+    "source": "Self",
+    "target": "自身（Self）",
+    "context": "Antigravity 2.36.0 事件字段区自身目标预设行标题",
+    "selector": "[data-testid=\"trigger-event-self-row\"] > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.event-self-pill",
+    "source": "Self ({0})",
+    "target": "自身（{0}）",
+    "context": "Antigravity 2.36.0 事件字段区自身目标按钮，字段名保持原文",
+    "selector": "[data-testid^=\"trigger-self-pill-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.event-coverage-count",
+    "source": "Matches {0} of {1} event types",
+    "target": "匹配 {1} 种事件类型中的 {0} 种",
+    "context": "Antigravity 2.36.0 事件类型筛选覆盖范围提示",
+    "selector": "[data-testid=\"trigger-event-type-coverage\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.event-coverage-name",
+    "source": "Matches {0}",
+    "target": "匹配 {0}",
+    "context": "Antigravity 2.36.0 事件类型筛选覆盖范围提示，事件类型名保持原文",
+    "selector": "[data-testid=\"trigger-event-type-coverage\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!\\d+ of \\d+ event types$)[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.event-type-incompatible-aria",
+    "source": "{0} (incompatible with current filter)",
+    "target": "{0}（与当前筛选条件不兼容）",
+    "context": "Antigravity 2.36.0 事件类型按钮无障碍标签，名称保持原文",
+    "selector": "[data-testid^=\"trigger-field-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.event-type-excluded-aria",
+    "source": "{0} (excluded by current filter)",
+    "target": "{0}（已被当前筛选条件排除）",
+    "context": "Antigravity 2.36.0 事件类型按钮无障碍标签，名称保持原文",
+    "selector": "[data-testid^=\"trigger-field-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.filter-menu-target-badge",
+    "source": "target",
+    "target": "目标",
+    "context": "Antigravity 2.36.0 触发器添加筛选菜单中目标字段徽标",
+    "selector": "[data-testid^=\"trigger-add-filter-\"] span.rounded.bg-secondary",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.cel-self-chip",
+    "source": "Self ({0})",
+    "target": "自身（{0}）",
+    "context": "Antigravity 2.36.0 触发器自身匹配字段按钮，字段名保留原文",
+    "selector": "[data-testid^=\"trigger-cel-self-\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "contentBoundary": "[data-testid^=\"trigger-cel-self-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.credential-auth-env",
+    "source": "Env var",
+    "target": "环境变量",
+    "context": "Antigravity 2.36.0 凭据行鉴权类型徽标",
+    "selector": "[data-testid=\"credential-auth-pill\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"credential-auth-pill\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.credential-plugin-pill",
+    "source": "Plugin: {0}",
+    "target": "插件：{0}",
+    "context": "Antigravity 2.36.0 凭据行来源插件徽标，插件名保留原文",
+    "selector": "[data-testid=\"credential-plugin-pill\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "contentBoundary": "[data-testid=\"credential-plugin-pill\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.secret-input-placeholder",
+    "source": "Enter value (hidden after saving; multiline supported)",
+    "target": "输入值（保存后将隐藏；支持多行）",
+    "context": "Antigravity 2.36.0 凭据弹窗值输入框占位提示",
+    "selector": "textarea[data-testid=\"credential-secret-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "contentBoundary": "textarea[data-testid=\"credential-secret-input\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.settings.dotenv-aria",
+    "source": "Paste .env entries",
+    "target": "粘贴 .env 条目",
+    "context": "Antigravity 2.36.0 凭据弹窗 .env 粘贴框无障碍标签",
+    "selector": "[data-testid=\"credential-dotenv-textarea\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "contentBoundary": "[data-testid=\"credential-dotenv-textarea\"]",
+    "reviewed": true
+  }
+]

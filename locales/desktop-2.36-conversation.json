@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "v236.composer.attach-image",
+    "source": "Attach image",
+    "target": "添加图片",
+    "context": "Antigravity 2.36.0 聊天输入框添加图片按钮标签及提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.attachments-disabled",
+    "source": "Attachments are currently disabled",
+    "target": "当前已禁用附件",
+    "context": "Antigravity 2.36.0 聊天输入框附件被禁用时的固定提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.attachments-max",
+    "source": "Maximum {0} attachments reached",
+    "target": "已达到 {0} 个附件的上限",
+    "context": "Antigravity 2.36.0 聊天输入框附件数量上限提示",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.upload-failed",
+    "source": "Upload failed",
+    "target": "上传失败",
+    "context": "Antigravity 2.36.0 聊天输入框附件上传失败默认提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.upload-failed-retry",
+    "source": "Upload failed. Click to retry.",
+    "target": "上传失败。点击重试。",
+    "context": "Antigravity 2.36.0 聊天输入框附件上传失败且可重试的提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.uploading-tooltip",
+    "source": "Uploading {0}…",
+    "target": "正在上传 {0}…",
+    "context": "Antigravity 2.36.0 聊天输入框附件上传中提示，文件名保持原文",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.uploading-status",
+    "source": "Uploading {0}",
+    "target": "正在上传 {0}",
+    "context": "Antigravity 2.36.0 聊天输入框附件上传中状态播报，文件名保持原文",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-composer-attachment\"] span[role=\"status\"] > span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.preview-aria",
+    "source": "Preview {0}",
+    "target": "预览 {0}",
+    "context": "Antigravity 2.36.0 聊天输入框附件预览按钮无障碍标签，文件名保持原文",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-composer-attachment-preview\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.retry-aria",
+    "source": "Retry uploading {0}",
+    "target": "重新上传 {0}",
+    "context": "Antigravity 2.36.0 聊天输入框附件重试按钮无障碍标签，文件名保持原文",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-composer-attachment-retry\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.failed-aria",
+    "source": "Upload failed for {0}",
+    "target": "{0} 上传失败",
+    "context": "Antigravity 2.36.0 聊天输入框附件上传失败图标无障碍标签，文件名保持原文",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-composer-attachment\"] > span[role=\"img\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.mention-aria",
+    "source": "Mention suggestions",
+    "target": "提及建议",
+    "context": "Antigravity 2.36.0 聊天输入框提及候选列表无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-mention-menu\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.sending",
+    "source": "Sending…",
+    "target": "正在发送…",
+    "context": "Antigravity 2.36.0 聊天输入框发送按钮发送中提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.sending-disabled",
+    "source": "Sending is currently disabled",
+    "target": "当前已禁用发送",
+    "context": "Antigravity 2.36.0 聊天输入框发送被禁用时的固定提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.remove-attachments",
+    "source": "Remove attachments before sending",
+    "target": "发送前请移除附件",
+    "context": "Antigravity 2.36.0 聊天输入框附件被禁用但仍有附件时的发送提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.waiting-upload",
+    "source": "Waiting for attachments to finish uploading…",
+    "target": "正在等待附件上传完成…",
+    "context": "Antigravity 2.36.0 聊天输入框附件上传中的发送提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.remove-failed",
+    "source": "Remove or retry failed attachments before sending",
+    "target": "发送前请移除或重试上传失败的附件",
+    "context": "Antigravity 2.36.0 聊天输入框附件上传失败的发送提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.type-message",
+    "source": "Type a message to send",
+    "target": "输入消息后即可发送",
+    "context": "Antigravity 2.36.0 聊天输入框空内容发送提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.composer.type-message-or-image",
+    "source": "Type a message or attach an image to send",
+    "target": "输入消息或添加图片后即可发送",
+    "context": "Antigravity 2.36.0 聊天输入框空内容且支持图片时的发送提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-background",
+    "source": "Waiting on background work",
+    "target": "正在等待后台工作",
+    "context": "Antigravity 2.36.0 排队消息卡片等待后台工作状态（文本及 title）",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-1-subagent",
+    "source": "Waiting on 1 subagent",
+    "target": "正在等待 1 个子智能体",
+    "context": "Antigravity 2.36.0 排队消息卡片等待子智能体状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-subagents",
+    "source": "Waiting on {0} subagents",
+    "target": "正在等待 {0} 个子智能体",
+    "context": "Antigravity 2.36.0 排队消息卡片等待多个子智能体状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-1-task",
+    "source": "Waiting on 1 background task: {0}",
+    "target": "正在等待 1 个后台任务：{0}",
+    "context": "Antigravity 2.36.0 排队消息卡片等待后台任务状态，任务标题保持原文",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-tasks",
+    "source": "Waiting on {0} background tasks: {1}",
+    "target": "正在等待 {0} 个后台任务：{1}",
+    "context": "Antigravity 2.36.0 排队消息卡片等待多个后台任务状态，任务标题保持原文",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-1-subagent-1-task",
+    "source": "Waiting on 1 subagent and 1 background task: {0}",
+    "target": "正在等待 1 个子智能体和 1 个后台任务：{0}",
+    "context": "Antigravity 2.36.0 排队消息卡片等待子智能体与后台任务状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-1-subagent-tasks",
+    "source": "Waiting on 1 subagent and {0} background tasks: {1}",
+    "target": "正在等待 1 个子智能体和 {0} 个后台任务：{1}",
+    "context": "Antigravity 2.36.0 排队消息卡片等待子智能体与后台任务状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-subagents-1-task",
+    "source": "Waiting on {0} subagents and 1 background task: {1}",
+    "target": "正在等待 {0} 个子智能体和 1 个后台任务：{1}",
+    "context": "Antigravity 2.36.0 排队消息卡片等待子智能体与后台任务状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.queue.waiting-subagents-tasks",
+    "source": "Waiting on {0} subagents and {1} background tasks: {2}",
+    "target": "正在等待 {0} 个子智能体和 {1} 个后台任务：{2}",
+    "context": "Antigravity 2.36.0 排队消息卡片等待子智能体与后台任务状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-messages-status\"]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "[0-9]+",
+      "2": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.subagent-approval",
+    "source": "Subagent needs approval",
+    "target": "子智能体需要批准",
+    "context": "Antigravity 2.36.0 悬浮输入框状态：子智能体权限待批准（文本及 title）",
+    "scope": "generic",
+    "selector": "[data-testid=\"aux-pane-floating-composer-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.question-waiting",
+    "source": "Question waiting",
+    "target": "有待回答的问题",
+    "context": "Antigravity 2.36.0 悬浮输入框状态：智能体提问等待回答（文本及 title）",
+    "scope": "generic",
+    "selector": "[data-testid=\"aux-pane-floating-composer-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.unread",
+    "source": "Unread message",
+    "target": "有未读消息",
+    "context": "Antigravity 2.36.0 悬浮输入框状态：有未读回复（文本及 title）",
+    "scope": "generic",
+    "selector": "[data-testid=\"aux-pane-floating-composer-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.restore-aria",
+    "source": "{0} — restore split view",
+    "target": "{0} — 恢复分屏视图",
+    "context": "Antigravity 2.36.0 悬浮输入框状态按钮无障碍标签；已知状态名称翻译，动态工具名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"aux-pane-floating-composer-status\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "captureMappings": {
+      "0": {
+        "Subagent needs approval": "子智能体需要批准",
+        "Question waiting": "有待回答的问题",
+        "Action required": "需要采取行动",
+        "Canceling": "正在取消",
+        "Compacting": "正在压缩",
+        "Unread message": "有未读消息"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.ask-anything",
+    "source": "Ask anything",
+    "target": "随时提问",
+    "context": "Antigravity 2.36.0 悬浮输入框收起态占位文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"aux-pane-floating-composer-trigger\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.attached",
+    "source": "{0} Attached",
+    "target": "已附加 {0} 项",
+    "context": "Antigravity 2.36.0 悬浮输入框附件计数徽标",
+    "scope": "generic",
+    "selector": "[data-testid=\"aux-pane-floating-composer-attachment-badge\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.attached-sr",
+    "source": "Attached",
+    "target": "已附加",
+    "context": "Antigravity 2.36.0 悬浮输入框紧凑模式附件计数的读屏文本",
+    "scope": "generic",
+    "selector": "[data-testid=\"aux-pane-floating-composer-attachment-badge\"] span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.region-aria",
+    "source": "Conversation input",
+    "target": "会话输入",
+    "context": "Antigravity 2.36.0 悬浮输入框展开态区域无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"aux-pane-floating-composer\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v236.floating.scroll-bottom-unread",
+    "source": "Scroll to Bottom ({0} unread)",
+    "target": "滚动到底部（{0} 条未读）",
+    "context": "Antigravity 2.36.0 会话回到底部按钮含未读数的标签及提示",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.perm.allow-this-plugin",
+    "source": "Allow this plugin to {0}?",
+    "target": "是否允许此插件 {0}？",
+    "context": "Antigravity 2.36.0 插件授权请求标题（插件未知名称），操作描述保持原文",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"ask-question-header-text\"] .flex.flex-col.w-full.min-w-0.pb-1:not(:has([data-testid=\"permission-app-header\"])) > span.font-medium.text-foreground, [data-testid=\"inline-permission-card\"] .flex.flex-col.min-w-0.flex-1:not(:has([data-testid=\"permission-app-header\"])) > span.text-compact.font-semibold.text-foreground.leading-snug.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.perm.allow-named-plugin",
+    "source": "Allow the {0} plugin to {1}?",
+    "target": "是否允许 {0} 插件 {1}？",
+    "context": "Antigravity 2.36.0 插件授权请求标题，插件名称与操作描述保持原文",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"ask-question-header-text\"] .flex.flex-col.w-full.min-w-0.pb-1:not(:has([data-testid=\"permission-app-header\"])) > span.font-medium.text-foreground, [data-testid=\"inline-permission-card\"] .flex.flex-col.min-w-0.flex-1:not(:has([data-testid=\"permission-app-header\"])) > span.text-compact.font-semibold.text-foreground.leading-snug.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?",
+      "1": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.perm.allow-the-named",
+    "source": "Allow the {0} to {1}?",
+    "target": "是否允许 {0} {1}？",
+    "context": "Antigravity 2.36.0 插件授权请求标题（名称已以 plugin 结尾），名称与操作描述保持原文",
+    "scope": "permission-request",
+    "selector": "[data-testid=\"ask-question-header-text\"] .flex.flex-col.w-full.min-w-0.pb-1:not(:has([data-testid=\"permission-app-header\"])) > span.font-medium.text-foreground, [data-testid=\"inline-permission-card\"] .flex.flex-col.min-w-0.flex-1:not(:has([data-testid=\"permission-app-header\"])) > span.text-compact.font-semibold.text-foreground.leading-snug.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?",
+      "1": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.agent.waiting-approval",
+    "source": "Waiting for approval to {0}",
+    "target": "正在等待批准{0}",
+    "context": "Antigravity 2.36.0 智能体等待权限批准的状态摘要（无目标）",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "read|write|run|run \\(unsandboxed\\)|use|download from|access"
+    },
+    "captureMappings": {
+      "0": {
+        "read": "读取",
+        "write": "写入",
+        "run": "运行",
+        "run (unsandboxed)": "在沙盒外运行",
+        "use": "使用",
+        "download from": "下载",
+        "access": "访问"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.agent.waiting-approval-target",
+    "source": "Waiting for approval to {0}: {1}",
+    "target": "正在等待批准{0}：{1}",
+    "context": "Antigravity 2.36.0 智能体等待权限批准的状态摘要，目标路径、网址或命令保持原文",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "read|write|run|run \\(unsandboxed\\)|use|download from|access",
+      "1": "[\\s\\S]+"
+    },
+    "captureMappings": {
+      "0": {
+        "read": "读取",
+        "write": "写入",
+        "run": "运行",
+        "run (unsandboxed)": "在沙盒外运行",
+        "use": "使用",
+        "download from": "下载",
+        "access": "访问"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.perm.revoke-all-title",
+    "source": "Revoke all: {0}",
+    "target": "全部撤销：{0}",
+    "context": "Antigravity 2.36.0 插件权限全部撤销确认弹窗标题，插件名称保持原文",
+    "scope": "dialog",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.continue.tooltip",
+    "source": "Continue as a New Conversation",
+    "target": "作为新会话继续",
+    "context": "Antigravity 2.36.0 附加问题标签页继续为新会话按钮提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.continue.battle",
+    "source": "Cannot continue as a new conversation during Battle Mode — end the battle first",
+    "target": "Battle Mode 期间无法作为新会话继续，请先结束 Battle Mode。",
+    "context": "Antigravity 2.36.0 附加问题继续为新会话的固定禁用原因；保留 Battle Mode 名称",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.continue.subagent",
+    "source": "Cannot continue a subagent's side question as a new conversation",
+    "target": "无法将子智能体的附加问题作为新会话继续。",
+    "context": "Antigravity 2.36.0 附加问题继续为新会话的固定禁用原因",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.continue.running",
+    "source": "Cannot continue as a new conversation while side question is running",
+    "target": "附加问题运行期间无法将其作为新会话继续。",
+    "context": "Antigravity 2.36.0 附加问题继续为新会话的固定禁用原因",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.fork.current-folder",
+    "source": "Fork in Current Folder",
+    "target": "在当前文件夹中分叉",
+    "context": "Antigravity 2.36.0 分叉会话菜单：在当前文件夹中分叉",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.fork.current-workspace",
+    "source": "Fork in Current Workspace",
+    "target": "在当前工作区中分叉",
+    "context": "Antigravity 2.36.0 分叉会话菜单：未配置产品文案时的当前工作区回退标签",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.fork.new-worktree",
+    "source": "Fork in New Git Worktree",
+    "target": "在新的 Git worktree 中分叉",
+    "context": "Antigravity 2.36.0 分叉会话菜单：在新的 Git worktree 中分叉",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.fork.worktree-tooltip",
+    "source": "Creates a git worktree of this repository, with a working copy of its own.",
+    "target": "为此仓库创建 Git worktree，并带有独立的工作副本。",
+    "context": "Antigravity 2.36.0 分叉会话菜单新 Git worktree 选项说明",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.fork.worktree-progress",
+    "source": "Creating git worktree for the forked conversation...",
+    "target": "正在为派生对话创建 Git worktree...",
+    "context": "Antigravity 2.36.0 派生对话创建 Git worktree 的进度提示",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.sidebar.hide-agent",
+    "source": "Hide from Sidebar",
+    "target": "从侧边栏隐藏",
+    "context": "Antigravity 2.36.0 侧栏智能体右键菜单：从侧边栏隐藏",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.sidebar.agent-more-aria",
+    "source": "More options for {0}",
+    "target": "{0} 的更多选项",
+    "context": "Antigravity 2.36.0 侧栏智能体更多选项按钮无障碍标签，智能体名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid^=\"sidebar-agent-more-\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.sidebar.needing-input-title",
+    "source": "{0} needing your input",
+    "target": "{0} 项需要您处理",
+    "context": "Antigravity 2.36.0 侧栏头部待处理计数的悬停提示",
+    "scope": "generic",
+    "selector": "span.ml-auto.shrink-0[title$=\"needing your input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.sidebar.needing-input-aria",
+    "source": "{0} needing your input",
+    "target": "{0} 项需要您处理",
+    "context": "Antigravity 2.36.0 侧栏头部待处理计数的无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"attention-count\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.resolved.toast-titled",
+    "source": "Resolved \"{0}\"",
+    "target": "已解决“{0}”",
+    "context": "Antigravity 2.36.0 会话标记已解决的提示标题，会话标题保持原文",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.resolved.toast",
+    "source": "Conversation resolved",
+    "target": "会话已解决",
+    "context": "Antigravity 2.36.0 会话标记已解决的提示标题（无会话标题）",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.subagents.group-starting",
+    "source": "Starting {0} subagents",
+    "target": "正在启动 {0} 个子智能体",
+    "context": "Antigravity 2.36.0 会话内子智能体分组折叠标题（启动中）",
+    "scope": "generic",
+    "selector": "[data-testid=\"subagent-group-collapsible\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.subagents.group-started",
+    "source": "Started {0} subagents",
+    "target": "已启动 {0} 个子智能体",
+    "context": "Antigravity 2.36.0 会话内子智能体分组折叠标题（已启动）",
+    "scope": "generic",
+    "selector": "[data-testid=\"subagent-group-collapsible\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.quota.reached",
+    "source": "Your quota for this model has been reached.",
+    "target": "此模型的配额已用尽。",
+    "context": "Antigravity 2.36.0 会话错误卡片的额度用尽提示（展开区及标题行）",
+    "scope": "generic",
+    "selector": ".flex.flex-col.gap-y-1 > .flex.flex-col.gap-1 > .flex.items-center.justify-between > span.shrink.overflow-hidden.flex.flex-col.gap-1, span.truncate.text-muted-foreground[title]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v236.quota.reached-named",
+    "source": "Your quota for {0} has been reached.",
+    "target": "{0} 的配额已用尽。",
+    "context": "Antigravity 2.36.0 会话错误卡片的额度用尽提示，模型名称保持原值",
+    "scope": "generic",
+    "selector": ".flex.flex-col.gap-y-1 > .flex.flex-col.gap-1 > .flex.items-center.justify-between > span.shrink.overflow-hidden.flex.flex-col.gap-1, span.truncate.text-muted-foreground[title]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.quota.resets-at",
+    "source": "Your quota for {0} resets at {1}.",
+    "target": "{0} 的配额将于今天 {1} 重置。",
+    "context": "Antigravity 2.36.0 会话错误卡片的额度重置提示（当天时间），模型名称与时间保持原值",
+    "scope": "generic",
+    "selector": ".flex.flex-col.gap-y-1 > .flex.flex-col.gap-1 > .flex.items-center.justify-between > span.shrink.overflow-hidden.flex.flex-col.gap-1, span.truncate.text-muted-foreground[title]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?",
+      "1": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.quota.resets-on",
+    "source": "Your quota for {0} resets on {1}.",
+    "target": "{0} 的配额将于 {1} 重置。",
+    "context": "Antigravity 2.36.0 会话错误卡片的额度重置提示（日期），模型名称与日期保持原值",
+    "scope": "generic",
+    "selector": ".flex.flex-col.gap-y-1 > .flex.flex-col.gap-1 > .flex.items-center.justify-between > span.shrink.overflow-hidden.flex.flex-col.gap-1, span.truncate.text-muted-foreground[title]",
+    "selectorMode": "self",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?",
+      "1": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.wallet.title",
+    "source": "Organization prepaid wallet is empty",
+    "target": "组织预付钱包余额为空",
+    "context": "Antigravity 2.36.0 组织预付费余额耗尽通知标题",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.wallet.message",
+    "source": "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.",
+    "target": "您所在组织的 Antigravity 资金已用完。管理员充值前，提示词生成将暂停。",
+    "context": "Antigravity 2.36.0 组织预付费余额耗尽通知正文",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.vm.paused-heading",
+    "source": "Environment paused",
+    "target": "环境已暂停",
+    "context": "Antigravity 2.36.0 变更面板中环境暂停提示标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"vm-paused-notice\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.vm.paused-changes",
+    "source": "Resume it to see its git changes.",
+    "target": "恢复环境以查看其 git 更改。",
+    "context": "Antigravity 2.36.0 变更面板中环境暂停提示说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"vm-paused-notice\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.viewer.rtl-default",
+    "source": "Switch to default text direction",
+    "target": "切换为默认文字方向",
+    "context": "Antigravity 2.36.0 文件查看工具栏文字方向切换按钮（RTL 已启用时）",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.viewer.rtl-switch",
+    "source": "Switch to RTL text direction",
+    "target": "切换为从右到左文字方向",
+    "context": "Antigravity 2.36.0 文件查看工具栏文字方向切换按钮",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.feed.view-full-screen-aria",
+    "source": "View {0} full screen",
+    "target": "全屏查看 {0}",
+    "context": "Antigravity 2.36.0 动态预览图按钮无障碍标签（自定义图片说明），说明保持原值；截图与最新截图标签由 2.36 聊天词库按更具体的模板处理",
+    "scope": "generic",
+    "selector": "[data-testid=\"feed-image-preview-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.menu.viewer-text",
+    "source": "Text viewer",
+    "target": "文本查看器",
+    "context": "Antigravity 2.36.0 打开方式菜单中的内置查看器选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.menu.viewer-image",
+    "source": "Image viewer",
+    "target": "图片查看器",
+    "context": "Antigravity 2.36.0 打开方式菜单中的内置查看器选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.menu.viewer-video",
+    "source": "Video player",
+    "target": "视频播放器",
+    "context": "Antigravity 2.36.0 打开方式菜单中的内置查看器选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.menu.viewer-audio",
+    "source": "Audio player",
+    "target": "音频播放器",
+    "context": "Antigravity 2.36.0 打开方式菜单中的内置查看器选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.menu.viewer-html",
+    "source": "HTML viewer",
+    "target": "HTML 查看器",
+    "context": "Antigravity 2.36.0 打开方式菜单中的内置查看器选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.menu.viewer-notebook",
+    "source": "Notebook viewer",
+    "target": "Notebook 查看器",
+    "context": "Antigravity 2.36.0 打开方式菜单中的内置查看器选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.menu.viewer-pdf",
+    "source": "PDF viewer",
+    "target": "PDF 查看器",
+    "context": "Antigravity 2.36.0 打开方式菜单中的内置查看器选项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v236.menu.no-mcp",
+    "source": "No MCP servers available.",
+    "target": "没有可用的 MCP 服务器。",
+    "context": "Antigravity 2.36.0 自定义页 MCP 服务器空列表提示",
+    "scope": "generic",
+    "selector": "p.pl-3.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.model.plan-locked",
+    "source": "Not available on your plan",
+    "target": "您的套餐不可用",
+    "context": "Antigravity 2.36.0 模型选择器套餐未覆盖模型分组标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-plan-locked-header\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.model.plan-locked-sr",
+    "source": ", not available, opens in your browser",
+    "target": "，不可用，将在浏览器中打开",
+    "context": "Antigravity 2.36.0 模型选择器套餐未覆盖模型项读屏文本",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-plan-locked-item\"] span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.model.upgrade-sr",
+    "source": "(opens in your browser)",
+    "target": "（将在浏览器中打开）",
+    "context": "Antigravity 2.36.0 模型选择器升级入口读屏文本",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-upgrade-for-access\"] span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.plugin.org-required",
+    "source": "Org required",
+    "target": "组织必需",
+    "context": "Antigravity 2.36.0 插件卡片与详情页组织强制安装徽标",
+    "scope": "generic",
+    "selector": "span.inline-flex.items-center.rounded-full.shrink-0[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.plugin.org-recommended",
+    "source": "Org recommended",
+    "target": "组织推荐",
+    "context": "Antigravity 2.36.0 插件卡片与详情页组织推荐徽标",
+    "scope": "generic",
+    "selector": "span.inline-flex.items-center.rounded-full.shrink-0[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.plugin.theme-applied",
+    "source": "Applied",
+    "target": "已应用",
+    "context": "Antigravity 2.36.0 插件主题已应用按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.plugin.theme-applied-aria",
+    "source": "Applied {0}",
+    "target": "已应用 {0}",
+    "context": "Antigravity 2.36.0 插件主题已应用按钮无障碍标签，主题名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.plugin.theme-apply-aria",
+    "source": "Apply {0}",
+    "target": "应用 {0}",
+    "context": "Antigravity 2.36.0 插件主题应用按钮无障碍标签，主题名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.plugin.retry-config-aria",
+    "source": "Retry loading {0} configuration",
+    "target": "重新加载 {0} 配置",
+    "context": "Antigravity 2.36.0 远程插件配置加载失败重试按钮无障碍标签，插件名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"remote-plugin-configure\"] button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.credential.add-env",
+    "source": "Add env secret",
+    "target": "添加环境变量",
+    "context": "Antigravity 2.36.0 聊天内凭据请求卡片添加环境变量按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-credential-card-action\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.credential.add-secret",
+    "source": "Add secret",
+    "target": "添加密钥",
+    "context": "Antigravity 2.36.0 聊天内凭据请求卡片添加密钥按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-credential-card-action\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v236.remote-control.loading-qr",
+    "source": "Loading Remote Control QR code…",
+    "target": "正在加载远程控制二维码…",
+    "context": "Antigravity 2.36.0 远程控制设置二维码加载状态",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v236.form.required-to",
+    "source": "Required to {0}: {1}",
+    "target": "{0}所需：{1}",
+    "context": "Antigravity 2.36.0 自动化编辑器按钮提示：缺失必填项，字段标签保持原值",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "save|create|continue",
+      "1": "[\\s\\S]+"
+    },
+    "captureMappings": {
+      "0": {
+        "save": "保存",
+        "create": "创建",
+        "continue": "继续"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v236.plugin-grant.state",
+    "source": "{0}",
+    "target": "{0}",
+    "context": "Antigravity 2.36.0 会话内插件授权卡片授权范围小字（无管理按钮）",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-grant-card\"] > div.flex.min-w-0.flex-col > span.text-xs.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "Allowed in this conversation|Always allowed in this project|Always allowed"
+    },
+    "captureMappings": {
+      "0": {
+        "Allowed in this conversation": "已在此对话中允许",
+        "Always allowed in this project": "已在此项目中始终允许",
+        "Always allowed": "始终允许"
+      }
+    },
+    "contentBoundary": "[data-testid=\"plugin-grant-card\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v236.plugin-grant.state-with-manage",
+    "source": "{0} ·",
+    "target": "{0} ·",
+    "context": "Antigravity 2.36.0 会话内插件授权卡片授权范围小字（后接管理权限按钮）",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-grant-card\"] > div.flex.min-w-0.flex-col > span.text-xs.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "Allowed in this conversation|Always allowed in this project|Always allowed"
+    },
+    "captureMappings": {
+      "0": {
+        "Allowed in this conversation": "已在此对话中允许",
+        "Always allowed in this project": "已在此项目中始终允许",
+        "Always allowed": "始终允许"
+      }
+    },
+    "contentBoundary": "[data-testid=\"plugin-grant-card\"]",
+    "reviewed": true
+  }
+]

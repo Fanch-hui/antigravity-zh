@@ -793,5 +793,400 @@
       "0": "[^\\n]+"
     },
     "reviewed": true
+  },
+  {
+    "id": "v237.location.trigger-local",
+    "source": "This Computer",
+    "target": "此电脑",
+    "context": "Antigravity 2.37.0 位置选择器触发按钮显示本机名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"location-selector-trigger\"] > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.trigger-remote",
+    "source": "Remote",
+    "target": "远程",
+    "context": "Antigravity 2.37.0 位置选择器触发按钮显示远程环境",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"location-selector-trigger\"] > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.local-title",
+    "source": "This Computer",
+    "target": "此电脑",
+    "context": "Antigravity 2.37.0 位置选择菜单本机选项标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-local\"] span.flex.items-baseline.min-w-0 > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"location-local\"] span.flex.items-baseline.min-w-0 > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.local-desc",
+    "source": "Runs on this machine",
+    "target": "在本机运行",
+    "context": "Antigravity 2.37.0 位置选择菜单本机选项说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-local\"] span.block.whitespace-normal.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.cloud-desc",
+    "source": "Runs in a cloud environment",
+    "target": "在云端环境中运行",
+    "context": "Antigravity 2.37.0 位置选择菜单远程选项说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-cloud\"]:not([data-env-id]) > span.flex.min-w-0.flex-col > span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"location-cloud\"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.trigger-aria-local",
+    "source": "Where the agent runs, current: This Computer",
+    "target": "智能体运行位置，当前：此电脑",
+    "context": "Antigravity 2.37.0 位置选择器触发按钮无障碍标签（当前本机）",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.trigger-aria-remote",
+    "source": "Where the agent runs, current: Remote",
+    "target": "智能体运行位置，当前：远程",
+    "context": "Antigravity 2.37.0 位置选择器触发按钮无障碍标签（当前远程）",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.trigger-aria-local-busy",
+    "source": "Where the agent runs, current: This Computer (Cloning locally…)",
+    "target": "智能体运行位置，当前：此电脑（正在本地克隆…）",
+    "context": "Antigravity 2.37.0 位置选择器触发按钮无障碍标签（当前本机，正在本地克隆）",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.trigger-aria-remote-busy",
+    "source": "Where the agent runs, current: Remote (Cloning locally…)",
+    "target": "智能体运行位置，当前：远程（正在本地克隆…）",
+    "context": "Antigravity 2.37.0 位置选择器触发按钮无障碍标签（当前远程，正在本地克隆）",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.cloning-locally-tooltip",
+    "source": "Cloning locally…",
+    "target": "正在本地克隆…",
+    "context": "Antigravity 2.37.0 位置选择器正在本地克隆悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.location.cloning-locally-menu",
+    "source": "Cloning locally…",
+    "target": "正在本地克隆…",
+    "context": "Antigravity 2.37.0 位置选择器或项目菜单中的正在本地克隆状态文本",
+    "scope": "menu",
+    "selector": "span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.tooltip-applies-btw",
+    "source": "Applies to /btw and messages sent after this turn",
+    "target": "适用于 /btw 及本轮之后发送的消息",
+    "context": "Antigravity 2.37.0 模型选择器按钮悬停提示说明（运行中含 /btw）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.tooltip-applies-after",
+    "source": "Applies to messages sent after this turn",
+    "target": "适用于本轮之后发送的消息",
+    "context": "Antigravity 2.37.0 模型选择器按钮悬停提示说明（本轮之后生效）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.quota-percent-left",
+    "source": "{0}% left",
+    "target": "剩余 {0}%",
+    "context": "Antigravity 2.37.0 模型用量面板各配额分组剩余百分比",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-quota-panel\"] span.flex.items-center > span:is(.text-muted-foreground, .text-warning)",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.sidebar.filters-menu",
+    "source": "Filters",
+    "target": "筛选",
+    "context": "Antigravity 2.37.0 侧栏自定义菜单中的筛选子菜单触发项",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-advanced-filters\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.sidebar.duration-3d",
+    "source": "3 days",
+    "target": "3 天",
+    "context": "Antigravity 2.37.0 侧栏自动归档周期选项（3 天）",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-auto-resolve\"] span, [data-testid^=\"customize-auto-resolve-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.sidebar.duration-7d",
+    "source": "7 days",
+    "target": "7 天",
+    "context": "Antigravity 2.37.0 侧栏自动归档周期选项（7 天）",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-auto-resolve\"] span, [data-testid^=\"customize-auto-resolve-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.sidebar.duration-14d",
+    "source": "14 days",
+    "target": "14 天",
+    "context": "Antigravity 2.37.0 侧栏自动归档周期选项（14 天）",
+    "scope": "generic",
+    "selector": "[data-testid=\"customize-auto-resolve\"] span, [data-testid^=\"customize-auto-resolve-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.titlebar.open-on-phone",
+    "source": "Open on phone",
+    "target": "在手机上打开",
+    "context": "Antigravity 2.37.0 标题栏在手机上打开按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.titlebar.remote-control-tooltip",
+    "source": "Remote Control",
+    "target": "远程控制",
+    "context": "Antigravity 2.37.0 标题栏远程控制按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.themes-open-appearance",
+    "source": "Open Appearance",
+    "target": "打开外观设置",
+    "context": "Antigravity 2.37.0 插件主题区块跳转外观设置按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-themes-open-appearance\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.table.maximize-width",
+    "source": "Maximize Width",
+    "target": "展开宽度",
+    "context": "Antigravity 2.37.0 Markdown 表格选项菜单展开宽度项",
+    "scope": "menu",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.table.minimize-width",
+    "source": "Minimize Width",
+    "target": "收起宽度",
+    "context": "Antigravity 2.37.0 Markdown 表格选项菜单收起宽度项",
+    "scope": "menu",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.project.create-local-or-remote-tip",
+    "source": "Create a project on this computer or remotely.",
+    "target": "在此电脑或远程环境中创建项目。",
+    "context": "Antigravity 2.37.0 新建项目菜单项说明提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.project.create-ssh-tip",
+    "source": "Create a project on a machine you reach over SSH. It opens in that host's own window.",
+    "target": "在通过 SSH 连接的主机上创建项目，并将在该主机的窗口中打开。",
+    "context": "Antigravity 2.37.0 新建 SSH 主机项目菜单项说明提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.shortcuts.jump-prev-prompt",
+    "source": "Jump to Previous Prompt",
+    "target": "跳转到上一条提示",
+    "context": "Antigravity 2.37.0 快捷键弹窗操作名称：跳转到上一条提示",
+    "scope": "dialog",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.shortcuts.jump-next-prompt",
+    "source": "Jump to Next Prompt",
+    "target": "跳转到下一条提示",
+    "context": "Antigravity 2.37.0 快捷键弹窗操作名称：跳转到下一条提示",
+    "scope": "dialog",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.shortcuts.submit-prompt-alt",
+    "source": "Submit Prompt (Alternate to Enter)",
+    "target": "提交提示（Enter 的替代快捷键）",
+    "context": "Antigravity 2.37.0 快捷键弹窗操作名称：备选提交快捷键",
+    "scope": "dialog",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.lsp.close-references",
+    "source": "Close references",
+    "target": "关闭引用",
+    "context": "Antigravity 2.37.0 代码引用浮层关闭按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"lsp-peek-references-close\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v237.terminal.standalone-group",
+    "source": "Standalone terminals",
+    "target": "独立终端",
+    "context": "Antigravity 2.37.0 终端侧栏未关联会话的独立终端分组标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"terminal-group-standalone\"] span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.settings.outside-project-desc",
+    "source": "Agent settings and permissions for conversations outside of projects.",
+    "target": "未归入项目的会话的智能体设置与权限。",
+    "context": "Antigravity 2.37.0 设置页未归入项目的会话页面说明",
+    "scope": "settings",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.settings.outside-project-desc-short",
+    "source": "Settings for conversations outside of projects.",
+    "target": "未归入项目的会话设置。",
+    "context": "Antigravity 2.37.0 设置页未归入项目的会话页面精简说明",
+    "scope": "settings",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.settings.outside-workspace-desc",
+    "source": "Agent settings and permissions for conversations outside of workspaces.",
+    "target": "未归入工作区的会话的智能体设置与权限。",
+    "context": "Antigravity 2.37.0 设置页未归入工作区的会话页面说明",
+    "scope": "settings",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.settings.outside-workspace-desc-short",
+    "source": "Settings for conversations outside of workspaces.",
+    "target": "未归入工作区的会话设置。",
+    "context": "Antigravity 2.37.0 设置页未归入工作区的会话页面精简说明",
+    "scope": "settings",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.composer.drive-install-hint",
+    "source": "Install or enable the Google Drive plugin in Customizations to search files with @drive: or paste Drive links",
+    "target": "在“自定义配置”中安装或启用 Google Drive 插件，即可通过 @drive: 搜索文件或粘贴 Drive 链接",
+    "context": "Antigravity 2.37.0 输入框 @ 菜单未启用 Google Drive 插件时的提示说明",
+    "scope": "menu",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.comments.one",
+    "source": "1 Comment",
+    "target": "1 条批注",
+    "context": "Antigravity 2.37.0 审阅批注按钮计数（1 条）",
+    "scope": "generic",
+    "selector": "button",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.comments.many",
+    "source": "{0} Comments",
+    "target": "{0} 条批注",
+    "context": "Antigravity 2.37.0 审阅批注按钮计数（多条）",
+    "scope": "generic",
+    "selector": "button",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
   }
 ]

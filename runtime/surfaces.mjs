@@ -378,6 +378,7 @@ const contentBoundaries = [
   { owner: '[data-testid="credential-dotenv-textarea"]', selector: '[data-testid="credential-dotenv-textarea"]', kind: 'attribute', attributes: ['aria-label'] },
   { owner: '[data-testid^="location-cloud"]:not(:has(> span.flex.min-w-0.flex-col))', selector: '[data-testid="location-cloud"]:not([data-env-id]):not(:has(> span.flex.min-w-0.flex-col))', kind: 'text' },
   { owner: '[data-testid^="location-cloud"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', selector: '[data-testid="location-cloud"]:not([data-env-id]) > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', kind: 'text' },
+  { owner: '[data-testid^="location-cloud"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', selector: '[data-testid="location-cloud"]:not([data-env-id]) > span.flex.min-w-0.flex-col > span.truncate.text-sm.text-muted-foreground', kind: 'text' },
   ...feedChatBoundaries,
   { owner: '[data-testid^="chat-mention-option-"]', selector: '[data-testid^="chat-mention-option-"] > span.ml-auto.shrink-0.rounded-full', kind: 'text' },
   { owner: '[data-testid="session-reaction-tooltip"]', selector: '[data-testid="session-reaction-tooltip"] > span:not([aria-hidden="true"])', kind: 'text' },
@@ -386,6 +387,8 @@ const contentBoundaries = [
   { owner: '[data-testid="model-selector-plan-name"]', selector: '[data-testid="model-selector-plan-name"]', kind: 'text' },
   { owner: '[data-testid="model-quota-plan-footer"] > span.flex-col > span:first-child', selector: '[data-testid="model-quota-plan-footer"] > span.flex-col > span:first-child', kind: 'text' },
   { owner: '[data-testid="model-selector-panel"] span.truncate.text-left', selector: '[data-testid="model-selector-upgrade-for-access"] > span.truncate.text-left', kind: 'text' },
+  { owner: '[data-testid="location-selector-trigger"] > span.truncate', selector: '[data-testid="location-selector-trigger"] > span.truncate', kind: 'text' },
+  { owner: '[data-testid="location-local"] span.flex.items-baseline.min-w-0 > span.truncate', selector: '[data-testid="location-local"] span.flex.items-baseline.min-w-0 > span.truncate', kind: 'text' },
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

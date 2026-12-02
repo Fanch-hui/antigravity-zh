@@ -289,7 +289,7 @@
     "target": "显示全部",
     "context": "设置侧栏项目列表的展开和收起按钮",
     "scope": "generic",
-    "selector": ".h-full.w-full.flex.flex-col.bg-sidebar > .flex-1.flex.flex-col.gap-1.py-3.overflow-y-auto > .flex.flex-col[class~=\"gap-0.5\"] > button:is(.text-xs,.text-sm).mx-4.py-1[class~=\"hover:underline\"]",
+    "selector": ".h-full.w-full.flex.flex-col.bg-sidebar > .flex-1.flex.flex-col.gap-1:is(.py-3,.pb-3).overflow-y-auto > .flex.flex-col[class~=\"gap-0.5\"] > button:is(.text-xs,.text-sm).mx-4.py-1[class~=\"hover:underline\"]",
     "reviewed": true,
     "origins": [
       {
@@ -306,7 +306,7 @@
     "target": "收起",
     "context": "设置侧栏项目列表的展开和收起按钮",
     "scope": "generic",
-    "selector": ".h-full.w-full.flex.flex-col.bg-sidebar > .flex-1.flex.flex-col.gap-1.py-3.overflow-y-auto > .flex.flex-col[class~=\"gap-0.5\"] > button:is(.text-xs,.text-sm).mx-4.py-1[class~=\"hover:underline\"]",
+    "selector": ".h-full.w-full.flex.flex-col.bg-sidebar > .flex-1.flex.flex-col.gap-1:is(.py-3,.pb-3).overflow-y-auto > .flex.flex-col[class~=\"gap-0.5\"] > button:is(.text-xs,.text-sm).mx-4.py-1[class~=\"hover:underline\"]",
     "reviewed": true,
     "origins": [
       {

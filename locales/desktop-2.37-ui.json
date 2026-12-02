@@ -1,0 +1,797 @@
+[
+  {
+    "id": "v237.chat.mention-section-agents",
+    "source": "Agents",
+    "target": "智能体",
+    "context": "Antigravity 2.37.0 聊天 @ 提及菜单智能体分组标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-mention-section-header\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.mention-section-people",
+    "source": "People",
+    "target": "成员",
+    "context": "Antigravity 2.37.0 聊天 @ 提及菜单成员分组标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-mention-section-header\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.mention-agent-badge",
+    "source": "Agent",
+    "target": "智能体",
+    "context": "Antigravity 2.37.0 聊天 @ 提及候选项中的智能体徽标",
+    "scope": "generic",
+    "selector": "[data-testid^=\"chat-mention-option-\"] > span.ml-auto.shrink-0.rounded-full",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"chat-mention-option-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-tooltip-you",
+    "source": "You",
+    "target": "你",
+    "context": "Antigravity 2.37.0 团队聊天表情回应提示：仅自己回应",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-tooltip\"] > span:not([aria-hidden=\"true\"])",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-reaction-tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-tooltip-one",
+    "source": "1 person",
+    "target": "1 人",
+    "context": "Antigravity 2.37.0 团队聊天表情回应提示：未知身份 1 人回应",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-tooltip\"] > span:not([aria-hidden=\"true\"])",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-reaction-tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-tooltip-many",
+    "source": "{0} people",
+    "target": "{0} 人",
+    "context": "Antigravity 2.37.0 团队聊天表情回应提示：未知身份多人回应",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-tooltip\"] > span:not([aria-hidden=\"true\"])",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-reaction-tooltip\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-header-thumbs-up",
+    "source": "Thumbs up",
+    "target": "点赞",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层标题：点赞",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-details\"] > div:first-child span.truncate.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-header-thumbs-down",
+    "source": "Thumbs down",
+    "target": "点踩",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层标题：点踩",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-details\"] > div:first-child span.truncate.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-header-eyes",
+    "source": "Eyes",
+    "target": "眼睛",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层标题：眼睛",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-details\"] > div:first-child span.truncate.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-header-heart",
+    "source": "Heart",
+    "target": "爱心",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层标题：爱心",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-details\"] > div:first-child span.truncate.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-reactor-you",
+    "source": "You",
+    "target": "你",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层：当前用户主标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-reactor-row\"][data-reactor-kind=\"self\"] > div > span:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-reaction-reactor-row\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-reactor-agent",
+    "source": "Agent",
+    "target": "智能体",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层：智能体角色副标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-reactor-row\"][data-reactor-kind=\"agent\"] > div > span:nth-child(2)",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"session-reaction-reactor-row\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-overflow-and-one",
+    "source": "and 1 other",
+    "target": "以及其他 1 人",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层折叠计数（另有 1 人）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-overflow\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-overflow-and-many",
+    "source": "and {0} others",
+    "target": "以及其他 {0} 人",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层折叠计数（另有 N 人）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-overflow\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-overflow-one",
+    "source": "1 person",
+    "target": "1 人",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层纯人数计数（1 人）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-overflow\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-overflow-many",
+    "source": "{0} people",
+    "target": "{0} 人",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层纯人数计数（N 人）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-overflow\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-toggle-remove",
+    "source": "Remove your reaction",
+    "target": "撤销你的回应",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层撤销按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-details-toggle\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.reaction-toggle-add",
+    "source": "React with {0}",
+    "target": "用 {0} 回应",
+    "context": "Antigravity 2.37.0 团队聊天表情回应详情浮层添加按钮，保留表情符号",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-reaction-details-toggle\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.copy-thread-link-aria",
+    "source": "Copy thread link",
+    "target": "复制话题链接",
+    "context": "Antigravity 2.37.0 团队聊天消息复制话题链接按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-copy-thread-link\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.thread-link-copied-aria",
+    "source": "Thread link copied",
+    "target": "已复制话题链接",
+    "context": "Antigravity 2.37.0 团队聊天消息已复制话题链接按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-copy-thread-link\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.copy-thread-link-tooltip",
+    "source": "Copy thread link",
+    "target": "复制话题链接",
+    "context": "Antigravity 2.37.0 团队聊天消息复制话题链接按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.copied-thread-link-tooltip",
+    "source": "Copied thread link",
+    "target": "已复制话题链接",
+    "context": "Antigravity 2.37.0 团队聊天消息已复制话题链接按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.quoted-message-unloaded",
+    "source": "Quoted message",
+    "target": "引用的消息",
+    "context": "Antigravity 2.37.0 团队聊天尚未加载时的引用消息占位标签",
+    "scope": "generic",
+    "selector": "div[data-testid=\"session-message-quote-block\"][data-quote-unloaded=\"true\"] > span.italic",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.live-thinking",
+    "source": "Thinking…",
+    "target": "正在思考…",
+    "context": "Antigravity 2.37.0 团队聊天实时运行中的思考状态标题（无秒数）",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-live-thinking\"][data-status=\"running\"] button > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.chat.live-thinking-duration",
+    "source": "Thinking for {0}s…",
+    "target": "已思考 {0} 秒…",
+    "context": "Antigravity 2.37.0 团队聊天实时运行中的思考计时标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"session-live-thinking\"][data-status=\"running\"] button > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.signin-unavailable",
+    "source": "Sign-in is currently unavailable.",
+    "target": "当前无法登录。",
+    "context": "Antigravity 2.37.0 插件详情页或弹窗中登录暂时不可用提示",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.retry-signin-aria",
+    "source": "Retry loading sign-in for {0}",
+    "target": "重新加载 {0} 的登录信息",
+    "context": "Antigravity 2.37.0 插件登录不可用时重试按钮无障碍标签，保留插件名称",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-apply",
+    "source": "Apply",
+    "target": "应用",
+    "context": "Antigravity 2.37.0 插件主题应用按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-adding",
+    "source": "Adding...",
+    "target": "正在添加…",
+    "context": "Antigravity 2.37.0 插件主题安装中按钮文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-adding-aria",
+    "source": "Adding {0}",
+    "target": "正在添加 {0}",
+    "context": "Antigravity 2.37.0 插件主题安装中按钮无障碍标签，主题名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-add-apply",
+    "source": "Add & apply",
+    "target": "添加并应用",
+    "context": "Antigravity 2.37.0 插件主题安装并应用按钮文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-add-apply-aria",
+    "source": "Add & apply {0}",
+    "target": "添加并应用 {0}",
+    "context": "Antigravity 2.37.0 插件主题安装并应用按钮无障碍标签，主题名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-enabling",
+    "source": "Enabling...",
+    "target": "正在启用…",
+    "context": "Antigravity 2.37.0 插件主题启用中按钮文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-enabling-aria",
+    "source": "Enabling {0}",
+    "target": "正在启用 {0}",
+    "context": "Antigravity 2.37.0 插件主题启用中按钮无障碍标签，主题名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-enable-apply",
+    "source": "Enable & apply",
+    "target": "启用并应用",
+    "context": "Antigravity 2.37.0 插件主题启用并应用按钮文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.plugin.theme-enable-apply-aria",
+    "source": "Enable & apply {0}",
+    "target": "启用并应用 {0}",
+    "context": "Antigravity 2.37.0 插件主题启用并应用按钮无障碍标签，主题名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-theme-apply\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.composer.connectors-browse",
+    "source": "Browse Connectors",
+    "target": "浏览连接器",
+    "context": "Antigravity 2.37.0 输入框连接器浮层底栏浏览按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"composer-connectors-browse\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.composer.connectors-manage",
+    "source": "Manage",
+    "target": "管理",
+    "context": "Antigravity 2.37.0 输入框连接器浮层底栏管理按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"composer-connectors-manage\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.permissions.from-settings",
+    "source": "From settings",
+    "target": "来自设置",
+    "context": "Antigravity 2.37.0 权限选择菜单默认设置来源标记",
+    "scope": "generic",
+    "selector": "[data-testid=\"permissions-default-tag\"] span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.link.load-title-failed",
+    "source": "Couldn't load link title",
+    "target": "无法加载链接标题",
+    "context": "Antigravity 2.37.0 聊天链接标题解析失败通知标题（无服务商名称）",
+    "scope": "notification",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.link.load-provider-title-failed",
+    "source": "Couldn't load {0} link title",
+    "target": "无法加载 {0} 链接标题",
+    "context": "Antigravity 2.37.0 聊天链接标题解析失败通知标题，保留服务商名称",
+    "scope": "notification",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.link.permission-denied",
+    "source": "You don't have access to this link, so its title couldn't be added.",
+    "target": "你没有访问此链接的权限，因此无法添加其标题。",
+    "context": "Antigravity 2.37.0 聊天链接标题因权限不足失败通知正文（无服务商名称）",
+    "scope": "notification",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.link.provider-permission-denied",
+    "source": "You don't have access to this {0} link, so its title couldn't be added.",
+    "target": "你没有访问此 {0} 链接的权限，因此无法添加其标题。",
+    "context": "Antigravity 2.37.0 聊天链接标题因权限不足失败通知正文，保留服务商名称",
+    "scope": "notification",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.link.timeout",
+    "source": "Timed out fetching the link's title.",
+    "target": "获取链接标题超时。",
+    "context": "Antigravity 2.37.0 聊天链接标题获取超时通知正文（无服务商名称）",
+    "scope": "notification",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.link.provider-timeout",
+    "source": "Timed out fetching the {0} link's title.",
+    "target": "获取 {0} 链接标题超时。",
+    "context": "Antigravity 2.37.0 聊天链接标题获取超时通知正文，保留服务商名称",
+    "scope": "notification",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.link.fetch-failed",
+    "source": "Couldn't fetch the link's title.",
+    "target": "无法获取链接标题。",
+    "context": "Antigravity 2.37.0 聊天链接标题获取失败通知正文（无服务商名称）",
+    "scope": "notification",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.link.provider-fetch-failed",
+    "source": "Couldn't fetch the {0} link's title.",
+    "target": "无法获取 {0} 链接标题。",
+    "context": "Antigravity 2.37.0 聊天链接标题获取失败通知正文，保留服务商名称",
+    "scope": "notification",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.starter-quota-selector",
+    "source": "Starter Quota",
+    "target": "入门配额",
+    "context": "Antigravity 2.37.0 模型选择器底部免费档配额标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-plan-name\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"model-selector-plan-name\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.starter-quota-usage",
+    "source": "Starter Quota",
+    "target": "入门配额",
+    "context": "Antigravity 2.37.0 模型用量面板底部免费档配额标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-quota-plan-footer\"] > span.flex-col > span:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"model-quota-plan-footer\"] > span.flex-col > span:first-child",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.plan-subtitle-pro",
+    "source": "Higher limits on AI Pro",
+    "target": "AI Pro 提供更高额度",
+    "context": "Antigravity 2.37.0 模型选择器与用量面板套餐底栏副标题：升级 AI Pro",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-plan-subtitle\"], [data-testid=\"model-quota-plan-footer\"] > span.flex-col > span:nth-child(2)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.plan-subtitle-pro-trial",
+    "source": "Start paid Pro for Argon & Neon",
+    "target": "开启付费 Pro 方案以使用 Argon 与 Neon",
+    "context": "Antigravity 2.37.0 模型选择器与用量面板套餐底栏副标题：试用用户开启付费 Pro",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-plan-subtitle\"], [data-testid=\"model-quota-plan-footer\"] > span.flex-col > span:nth-child(2)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.plan-subtitle-ultra",
+    "source": "Higher limits on AI Ultra",
+    "target": "AI Ultra 提供更高额度",
+    "context": "Antigravity 2.37.0 模型选择器与用量面板套餐底栏副标题：升级 AI Ultra",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-plan-subtitle\"], [data-testid=\"model-quota-plan-footer\"] > span.flex-col > span:nth-child(2)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.plan-subtitle-highest",
+    "source": "Upgrade for highest rate limits",
+    "target": "升级以获得最高使用限额",
+    "context": "Antigravity 2.37.0 模型选择器与用量面板套餐底栏副标题：Ultra Lite 升级提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-plan-subtitle\"], [data-testid=\"model-quota-plan-footer\"] > span.flex-col > span:nth-child(2)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.plan-footer-upgrade",
+    "source": "Upgrade",
+    "target": "升级",
+    "context": "Antigravity 2.37.0 模型选择器与用量面板套餐底栏升级胶囊按钮",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"model-selector-plan-footer\"], [data-testid=\"model-quota-plan-footer\"]) > span.rounded-full",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.plan-footer-upgrade-ultra",
+    "source": "Upgrade to AI Ultra",
+    "target": "升级到 AI Ultra",
+    "context": "Antigravity 2.37.0 模型选择器与用量面板套餐底栏升级到 AI Ultra 胶囊按钮",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"model-selector-plan-footer\"], [data-testid=\"model-quota-plan-footer\"]) > span.rounded-full",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.plan-footer-sr",
+    "source": "(opens in your browser)",
+    "target": "（将在浏览器中打开）",
+    "context": "Antigravity 2.37.0 模型选择器与用量面板套餐底栏升级入口读屏文本",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"model-selector-plan-footer\"], [data-testid=\"model-quota-plan-footer\"]) span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.model.upgrade-for-access",
+    "source": "Upgrade for access",
+    "target": "升级以获取访问权限",
+    "context": "Antigravity 2.37.0 模型选择器锁定分组底部的升级获取访问权限入口",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-upgrade-for-access\"] > span.truncate.text-left",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"model-selector-panel\"] span.truncate.text-left",
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.edit-in-chat",
+    "source": "Edit in chat",
+    "target": "在聊天中编辑",
+    "context": "Antigravity 2.37.0 远程自动化详情页在聊天中编辑按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"cloud-trigger-detail-edit-in-chat\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.edit-in-chat-tooltip",
+    "source": "Edit in chat",
+    "target": "在聊天中编辑",
+    "context": "Antigravity 2.37.0 远程自动化详情页图标模式编辑按钮悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.edit-in-chat-aria",
+    "source": "Edit {0} in chat",
+    "target": "在聊天中编辑 {0}",
+    "context": "Antigravity 2.37.0 远程自动化详情页图标模式编辑按钮无障碍标签，保留自动化名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"cloud-trigger-detail-edit-in-chat\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.chat-card-aria",
+    "source": "Set up remote automation in chat",
+    "target": "在聊天中设置远程自动化",
+    "context": "Antigravity 2.37.0 自动化列表页聊天引导卡片无障碍区域名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"remote-automation-chat-card\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.chat-card-title",
+    "source": "Set up or change a remote automation in chat",
+    "target": "在聊天中设置或修改远程自动化",
+    "context": "Antigravity 2.37.0 自动化列表页聊天引导卡片标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"remote-automation-chat-card\"] p.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.chat-card-desc",
+    "source": "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.",
+    "target": "描述需要执行的内容与时间，智能体会补充询问细节并为你配置计划任务。",
+    "context": "Antigravity 2.37.0 自动化列表页聊天引导卡片说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"remote-automation-chat-card\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.chat-card-button",
+    "source": "Set up in chat",
+    "target": "在聊天中设置",
+    "context": "Antigravity 2.37.0 自动化列表页聊天引导卡片操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"remote-automation-chat-setup\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.pause-aria",
+    "source": "Pause {0}",
+    "target": "暂停 {0}",
+    "context": "Antigravity 2.37.0 自动化与后台任务详情页启用开关暂停无障碍标签，保留任务名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"cloud-trigger-detail-enable-toggle\"], [data-testid=\"sidecar-detail-enable-toggle\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v237.automation.resume-aria",
+    "source": "Resume {0}",
+    "target": "恢复 {0}",
+    "context": "Antigravity 2.37.0 自动化与后台任务详情页启用开关恢复无障碍标签，保留任务名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"cloud-trigger-detail-enable-toggle\"], [data-testid=\"sidecar-detail-enable-toggle\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  }
+]

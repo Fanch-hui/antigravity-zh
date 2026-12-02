@@ -214,7 +214,16 @@ const protectedSelectors = [
   '[data-testid^="credential-row-"] span.font-medium.text-foreground',
   '[data-testid="delete-credential-modal"] strong',
   ...Object.values(feedLeaves),
-  ...Object.values(chatLeaves)
+  ...Object.values(chatLeaves),
+  '[data-testid^="chat-mention-option-"]',
+  '[data-testid="session-reaction-tooltip"]',
+  '[data-testid="session-reaction-reactor-row"]',
+  'button[data-testid="session-message-quote-block"]',
+  '[data-testid="session-live-thinking-body"]',
+  '[data-testid="session-live-thinking"]:not([data-status="running"])',
+  '[data-testid="session-live-step"]',
+  '[data-testid="model-selector-plan-name"]',
+  '[data-testid="model-quota-plan-footer"] > span.flex-col > span:first-child'
 ].join(',');
 const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"]), [data-testid="inline-card"] [role="radiogroup"], [data-testid="inline-card"] [role="group"], [data-testid="subagent-permission-source"], [data-testid="plugin-sidebar-more-button"], [data-testid="image-strip-tile"], [data-testid="image-strip-viewer-thumbnail"], [data-testid="coordinator-worker-stop"], [data-testid="inline-card-dismiss"], [data-testid="permission-trigger-command"], [data-testid="plugin-permission-row"], [data-testid="plugin-permission-row"] button, [data-testid="plugin-permission-group"] button[aria-label], [data-testid="plugin-permission-default-row"], [data-testid="plugin-grant-card"], [data-testid^="sidebar-agent-row-"], [data-testid^="filter-custom-"], [data-testid^="trigger-cel-self-"], [data-testid^="dictation-language-pill-"] button';
 const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"], [data-testid="settings-search-results"]';
@@ -370,6 +379,13 @@ const contentBoundaries = [
   { owner: '[data-testid^="location-cloud"]:not(:has(> span.flex.min-w-0.flex-col))', selector: '[data-testid="location-cloud"]:not([data-env-id]):not(:has(> span.flex.min-w-0.flex-col))', kind: 'text' },
   { owner: '[data-testid^="location-cloud"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', selector: '[data-testid="location-cloud"]:not([data-env-id]) > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)', kind: 'text' },
   ...feedChatBoundaries,
+  { owner: '[data-testid^="chat-mention-option-"]', selector: '[data-testid^="chat-mention-option-"] > span.ml-auto.shrink-0.rounded-full', kind: 'text' },
+  { owner: '[data-testid="session-reaction-tooltip"]', selector: '[data-testid="session-reaction-tooltip"] > span:not([aria-hidden="true"])', kind: 'text' },
+  { owner: '[data-testid="session-reaction-reactor-row"]', selector: '[data-testid="session-reaction-reactor-row"][data-reactor-kind="self"] > div > span:first-child', kind: 'text' },
+  { owner: '[data-testid="session-reaction-reactor-row"]', selector: '[data-testid="session-reaction-reactor-row"][data-reactor-kind="agent"] > div > span:nth-child(2)', kind: 'text' },
+  { owner: '[data-testid="model-selector-plan-name"]', selector: '[data-testid="model-selector-plan-name"]', kind: 'text' },
+  { owner: '[data-testid="model-quota-plan-footer"] > span.flex-col > span:first-child', selector: '[data-testid="model-quota-plan-footer"] > span.flex-col > span:first-child', kind: 'text' },
+  { owner: '[data-testid="model-selector-panel"] span.truncate.text-left', selector: '[data-testid="model-selector-upgrade-for-access"] > span.truncate.text-left', kind: 'text' },
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

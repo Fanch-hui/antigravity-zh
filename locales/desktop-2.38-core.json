@@ -290,5 +290,27 @@
     "kind": "attribute",
     "attribute": "aria-label",
     "reviewed": true
+  },
+  {
+    "id": "v238.sidebar.plugins-link",
+    "source": "Plugins",
+    "target": "插件",
+    "context": "Antigravity 2.38.0 侧栏插件导航项（渲染为链接，不在通用控件范围内）",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugins-button\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.sidebar.customizations-link",
+    "source": "Customizations",
+    "target": "自定义配置",
+    "context": "Antigravity 2.38.0 侧栏自定义配置导航项（渲染为链接，不在通用控件范围内）",
+    "scope": "generic",
+    "selector": "a[href$=\"/customizations\"]:not([data-testid=\"plugins-button\"]) > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
   }
 ]

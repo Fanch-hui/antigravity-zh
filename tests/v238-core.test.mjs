@@ -121,3 +121,15 @@ test('2.38 侧栏个人与团队智能体分组按钮翻译无障碍标签', () 
     ['个人智能体选项', '团队智能体选项', '新建个人智能体', '新建团队智能体']);
   dom.window.close();
 });
+
+test('2.38 侧栏渲染为链接的插件与自定义配置导航项翻译固定标签', () => {
+  const link = (attrs, label) => `<a ${attrs} class="group/sidebar-button select-none rounded-lg py-1.5"><span class="flex shrink-0"><svg></svg></span><span class="truncate">${label}</span></a>`;
+  const dom = mount(`
+    ${link('href="/customizations"', 'Customizations')}
+    <div class="group/plugin-row relative flex w-full items-center">${link('data-testid="plugins-button" href="/customizations"', 'Plugins')}</div>
+    ${link('href="/view/plugins"', 'Plugins')}
+  `);
+  const labels = [...dom.window.document.querySelectorAll('span.truncate')].map(node => node.textContent);
+  assert.deepEqual(labels, ['自定义配置', '插件', 'Plugins']);
+  dom.window.close();
+});

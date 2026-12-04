@@ -1,0 +1,511 @@
+[
+  {
+    "id": "v238.brand-cloud.v232.browser.remote-workspace-stopped",
+    "source": "The cloud workspace is not running",
+    "target": "云端工作空间未在运行",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.32-ui.json v232.browser.remote-workspace-stopped）：Antigravity 2.32.1 浏览器回环端口不可用面板远程工作空间停止标题",
+    "selector": "[data-testid=\"browser-loopback-unavailable-state\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v232.browser.no-server-listening",
+    "source": "No server is listening on port {0} inside the cloud workspace. Start it, or ask the agent to, then retry.",
+    "target": "云端工作空间内的端口 {0} 上没有服务器在监听。请自行启动或让智能体启动后重试。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.32-ui.json v232.browser.no-server-listening）：Antigravity 2.32.1 远程工作空间端口未监听建议说明",
+    "selector": "[data-testid=\"browser-loopback-unavailable-state\"]",
+    "template": true,
+    "capturePatterns": [
+      "\\d+"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v232.chat.subagent-messaging-remote",
+    "source": "Messaging subagents isn't supported in cloud conversations yet.",
+    "target": "云端对话暂不支持向子智能体发送消息。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.32-ui.json v232.chat.subagent-messaging-remote）：Antigravity 2.32.1 远程对话不支持向子智能体发消息禁用提示",
+    "selector": "span, p, div",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v232.artifacts.remote-unavailable",
+    "source": "Error: Artifacts from cloud conversations are not available here.",
+    "target": "错误：此处无法访问云端对话的产物。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.32-ui.json v232.artifacts.remote-unavailable）：Antigravity 2.32.1 远程对话产物不可用错误提示",
+    "selector": "div.text-error, span.text-error",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v234.sidebar.hover-card-remote",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.34-conversation.json v234.sidebar.hover-card-remote）：Antigravity 2.34.0 侧栏对话悬停卡片远程类型标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-hover-card-kind\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v234.sidebar.hover-card-scheduled-remote",
+    "source": "Scheduled · Cloud",
+    "target": "定时任务 · 云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.34-conversation.json v234.sidebar.hover-card-scheduled-remote）：Antigravity 2.34.0 侧栏对话悬停卡片定时且远程类型标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-hover-card-kind\"]",
+    "selectorMode": "self",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v234.tip.permissions-default-remote",
+    "source": "Your Cloud setting",
+    "target": "你的云端设置",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.34-tooltips.json v234.tip.permissions-default-remote）：Antigravity 2.34.0 权限菜单默认标记提示：远程默认设置，通过 max-w-[200px] 边界放行",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"tooltip\"] [class~=\"max-w-[200px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v235.location.remote-plain",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.35-conversation.json v235.location.remote-plain）：Antigravity 2.35.1 位置选择器静态远程菜单项",
+    "scope": "menu",
+    "selector": "[data-testid=\"location-cloud\"]:not([data-env-id]):not(:has(> span.flex.min-w-0.flex-col))",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"location-cloud\"]:not(:has(> span.flex.min-w-0.flex-col))",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v235.location.remote-with-desc",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.35-conversation.json v235.location.remote-with-desc）：Antigravity 2.35.1 位置选择器带描述的静态远程菜单项",
+    "scope": "menu",
+    "selector": "[data-testid=\"location-cloud\"]:not([data-env-id]) > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"location-cloud\"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v235.project.clone-from-remote",
+    "source": "Clone from Cloud",
+    "target": "从云端克隆",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.35-conversation.json v235.project.clone-from-remote）：Antigravity 2.35.1 项目选择器新建远程项目按钮提示",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v235.settings.delete-all-remote-agents-data",
+    "source": "Delete all Cloud Agents data",
+    "target": "删除所有云端智能体数据",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.35-settings.json v235.settings.delete-all-remote-agents-data）：Antigravity 2.35.1 账号设置页句首大写标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v236.settings.credentials-description-full",
+    "source": "Configure global network secrets and environment variables for your cloud environments.",
+    "target": "为您的云端环境配置全局网络密钥和环境变量。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.36-settings.json v236.settings.credentials-description-full）：Antigravity 2.36.0 设置环境凭据页说明（已启用环境变量）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v236.settings.credentials-description-secrets",
+    "source": "Configure global network secrets for your cloud environments.",
+    "target": "为您的云端环境配置全局网络密钥。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.36-settings.json v236.settings.credentials-description-secrets）：Antigravity 2.36.0 设置环境凭据页说明（仅网络密钥）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v237.location.trigger-remote",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.37-ui.json v237.location.trigger-remote）：Antigravity 2.37.0 位置选择器触发按钮显示远程环境",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"location-selector-trigger\"] > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v237.location.trigger-aria-remote",
+    "source": "Where the agent runs, current: Cloud",
+    "target": "智能体运行位置，当前：云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.37-ui.json v237.location.trigger-aria-remote）：Antigravity 2.37.0 位置选择器触发按钮无障碍标签（当前远程）",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v238.settings.connection-sign-in-remote",
+    "source": "Sign in to {0} (Cloud)",
+    "target": "在云端登录 {0}",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-2.38-settings.json v238.settings.connection-sign-in-remote）：Antigravity 2.38.0 插件连接卡片云端连接登录按钮无障碍标签；品牌变量默认值 Remote，插件名保持原值",
+    "selector": "[data-testid=\"plugin-connection-local\"] button, [data-testid=\"plugin-connection-cloud\"] button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.automation.545",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-automation-2.29.json v229.automation.545）：Antigravity 2.29 自动化与计划任务的固定界面文案",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-kind-toggle\"] span.flex.items-center, [data-testid=\"automation-kind-toggle-option\"], [data-testid=\"automation-kind-toggle-option\"] span, [data-testid=\"automation-kind-cloud\"] > span.flex, [data-testid=\"new-sidecar-modal\"] div.flex.flex-wrap.items-center.gap-2.text-muted-foreground > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.chat.26",
+    "source": "Cloud only",
+    "target": "仅限云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-chat-2.29.json v229.chat.26）：Antigravity 2.29.0 会话、连接器及侧栏固定控件",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-suggestion-card\"] .relative.z-10.flex-shrink-0.flex.items-center > span.inline-flex.items-center.rounded-full",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.chat.34",
+    "source": "New Cloud Project",
+    "target": "新建云端项目",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-chat-2.29.json v229.chat.34）：Antigravity 2.29.0 会话、连接器及侧栏固定控件",
+    "scope": "generic",
+    "selector": "span.truncate.min-w-0[title=\"Create a project whose conversations run remotely.\"], [data-testid^=\"title-menu-bar\"] [role=\"menuitem\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.conversation.project-remote",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-conversation-229-completion.json v229.conversation.project-remote）：项目选择器中远程项目的固定菜单项",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-cloud-trigger\"] > span.flex > span.flex > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.conversation.project-search-remote",
+    "source": "Search Cloud…",
+    "target": "搜索云端项目…",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-conversation-229-completion.json v229.conversation.project-search-remote）：远程项目子菜单搜索框的提示和无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-cloud-search\"] > input",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.conversation.remote-permissions",
+    "source": "Cloud Permissions",
+    "target": "云端权限",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-conversation-229-completion.json v229.conversation.remote-permissions）：会话输入框权限预设弹层的环境标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"permissions-project-options\"] > div.flex.items-center.gap-1.px-2.pb-1.select-none > :is(.text-xs,.text-sm).text-muted-foreground.font-medium.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.project-wizard.new-remote-project",
+    "source": "New Cloud Project",
+    "target": "新建云端项目",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-project-wizard-229.json v229.project-wizard.new-remote-project）：侧栏新建项目弹层中的固定远程项目操作",
+    "scope": "generic",
+    "selector": "[data-popover-popup].agy-overlay[class~=\"!w-max\"][class~=\"max-w-[80vw]\"].origin-top-left.overflow-hidden button.main-row-trigger > div.flex.items-center.justify-start.w-full > span.truncate.flex-grow.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v228.ui.6",
+    "source": "Cloud Agents Data",
+    "target": "云端智能体数据",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-2.28.json v228.ui.6）：Antigravity 2.28.2 设置、终端执行策略与远程数据管理固定文案",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v228.ui.7",
+    "source": "Delete All Cloud Agents Data",
+    "target": "删除所有云端智能体数据",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-2.28.json v228.ui.7）：Antigravity 2.28.2 设置、终端执行策略与远程数据管理固定文案",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v228.ui.8",
+    "source": "Permanently delete your cloud conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected.",
+    "target": "永久删除云端会话、项目、定时任务、已连接的插件和设置。桌面应用及 Google 账号中的数据不受影响。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-2.28.json v228.ui.8）：Antigravity 2.28.2 设置、终端执行策略与远程数据管理固定文案",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v228.ui.10",
+    "source": "Delete All Cloud Agents Data?",
+    "target": "删除所有云端智能体数据？",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-2.28.json v228.ui.10）：Antigravity 2.28.2 设置、终端执行策略与远程数据管理固定文案",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v228.ui.11",
+    "source": "This permanently deletes all of your Cloud Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running cloud agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Cloud Agents afterwards.",
+    "target": "这会永久删除所有云端智能体会话、项目、定时任务、已连接的插件和设置，并停止正在运行的云端智能体。此操作无法撤销。桌面应用及 Google 账号中的数据不受影响，之后仍可使用云端智能体。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-2.28.json v228.ui.11）：Antigravity 2.28.2 设置、终端执行策略与远程数据管理固定文案",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.settings.permissions-description",
+    "source": "Configure what the agent can do in local and cloud conversations.",
+    "target": "配置智能体在本地和云端会话中可以执行的操作。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-2.29.json v229.settings.permissions-description）：Antigravity 2.29.0 设置界面固定文案",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.settings.remote-permissions-description",
+    "source": "Controls permissions for cloud conversations.",
+    "target": "控制云端会话的权限。",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-2.29.json v229.settings.remote-permissions-description）：Antigravity 2.29.0 设置界面固定文案",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.brand-cloud.v229.settings.remote",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-2.29.json v229.settings.remote）：Antigravity 2.29.0 设置界面固定文案",
+    "scope": "settings",
+    "reviewed": true,
+    "selector": "[id^=\"dropdown-label-\"]",
+    "selectorMode": "self"
+  },
+  {
+    "id": "v238.brand-cloud.v229.settings.complete.34",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-229-completion.json v229.settings.complete.34）：Antigravity 2.29.0 设置、权限与账户固定界面文案；名称、数据和错误详情保持原值",
+    "scope": "generic",
+    "reviewed": true,
+    "selector": "[data-testid=\"plugin-connection-local\"] > div.min-w-\\[10rem\\] > div:first-child, [data-testid=\"plugin-connection-cloud\"] > div.min-w-\\[10rem\\] > div:first-child",
+    "selectorMode": "self"
+  },
+  {
+    "id": "v238.brand-cloud.v229.settings.complete.38",
+    "source": "More for {0} (Cloud)",
+    "target": "{0} 的云端连接更多选项",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-settings-229-completion.json v229.settings.complete.38）：Antigravity 2.29.0 设置、权限与账户固定界面文案；名称、数据和错误详情保持原值",
+    "scope": "generic",
+    "reviewed": true,
+    "selector": "[data-testid=\"plugin-connection-local\"] button, [data-testid=\"plugin-connection-cloud\"] button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    }
+  },
+  {
+    "id": "v238.brand-cloud.v229.workflow-completion.12",
+    "source": "No cloud workspaces",
+    "target": "暂无云端工作区",
+    "context": "Antigravity 2.38.0 远程品牌名为 Cloud 时的同位文案（对应 desktop-workflow-229-completion.json v229.workflow-completion.12）：Antigravity 2.29.0 会话、自动化和项目选择器固定控件",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-list\"] div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid=\"project-selector-cloud-search\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid=\"project-selector-this-machine-search\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid^=\"project-selector-machine-search-\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.permissions-this-computer",
+    "source": "This computer",
+    "target": "此电脑",
+    "context": "Antigravity 2.38.0 设置 › 权限中本机权限预设行标题",
+    "scope": "generic",
+    "selector": "[id^=\"dropdown-label-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.clone-action-local",
+    "source": "Clone locally",
+    "target": "克隆到本地",
+    "context": "Antigravity 2.38.0 项目选择器克隆列表项说明（克隆到本机）",
+    "scope": "generic",
+    "selector": "[data-project-name] span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.clone-action-local-repo",
+    "source": "{0} · Clone locally",
+    "target": "{0} · 克隆到本地",
+    "context": "Antigravity 2.38.0 项目选择器克隆列表项说明（仓库名 · 克隆到本机）",
+    "scope": "generic",
+    "selector": "[data-project-name] span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.open-in-remote",
+    "source": "Open in Remote",
+    "target": "在远程打开",
+    "context": "Antigravity 2.38.0 项目选择器本地项目列表项说明（在远程打开）",
+    "scope": "generic",
+    "selector": "[data-project-name] span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.open-in-remote-repo",
+    "source": "{0} · Open in Remote",
+    "target": "{0} · 在远程打开",
+    "context": "Antigravity 2.38.0 项目选择器本地项目列表项说明（仓库名 · 在远程打开）",
+    "scope": "generic",
+    "selector": "[data-project-name] span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.location-toggle-remote",
+    "source": "Remote",
+    "target": "远程",
+    "context": "Antigravity 2.38.0 新建项目向导位置切换中的远程选项",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-location-toggle\"] [data-location-kind=\"cloud\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.open-in-cloud",
+    "source": "Open in Cloud",
+    "target": "在云端打开",
+    "context": "Antigravity 2.38.0 项目选择器本地项目列表项说明（在云端打开）",
+    "scope": "generic",
+    "selector": "[data-project-name] span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.open-in-cloud-repo",
+    "source": "{0} · Open in Cloud",
+    "target": "{0} · 在云端打开",
+    "context": "Antigravity 2.38.0 项目选择器本地项目列表项说明（仓库名 · 在云端打开）",
+    "scope": "generic",
+    "selector": "[data-project-name] span.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.location-toggle-cloud",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 新建项目向导位置切换中的云端选项",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-location-toggle\"] [data-location-kind=\"cloud\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.project.location-toggle-local",
+    "source": "This Computer",
+    "target": "此电脑",
+    "context": "Antigravity 2.38.0 新建项目向导位置切换中的本机选项",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-location-toggle\"] [data-location-kind=\"local\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.sidebar.location-group-remote",
+    "source": "Remote",
+    "target": "远程",
+    "context": "Antigravity 2.38.0 侧栏按位置分组时的远程分组标题",
+    "scope": "generic",
+    "selector": "[data-sidebar-section-drop-id=\"location-cloud\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.list-location-remote",
+    "source": "Remote",
+    "target": "远程",
+    "context": "Antigravity 2.38.0 自动化列表行元信息中的远程运行位置",
+    "scope": "generic",
+    "selector": "[data-testid=\"cloud-trigger-row\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.sidebar.location-group-cloud",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 侧栏按位置分组时的云端分组标题",
+    "scope": "generic",
+    "selector": "[data-sidebar-section-drop-id=\"location-cloud\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.list-location-cloud",
+    "source": "Cloud",
+    "target": "云端",
+    "context": "Antigravity 2.38.0 自动化列表行元信息中的云端运行位置",
+    "scope": "generic",
+    "selector": "[data-testid=\"cloud-trigger-row\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.sidebar.location-group-local",
+    "source": "This Computer",
+    "target": "此电脑",
+    "context": "Antigravity 2.38.0 侧栏按位置分组时的本机分组标题",
+    "scope": "generic",
+    "selector": "[data-sidebar-section-drop-id=\"location-local\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  }
+]

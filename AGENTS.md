@@ -1,6 +1,6 @@
 # 项目长期目标
 
-为 Antigravity 独立桌面应用提供准确的简体中文界面，通过后台助手及独立启动入口接入。支持 macOS arm64 和 Windows x64；macOS 已适配 2.22.0、2.23.0、2.23.1、2.24.0、2.32.1、2.33.0、2.34.0、2.35.1、2.36.0、2.37.0，Windows x64 已实测 2.15.0。
+为 Antigravity 独立桌面应用提供准确的简体中文界面，通过后台助手及独立启动入口接入。支持 macOS arm64 和 Windows x64；macOS 已适配 2.22.0、2.23.0、2.23.1、2.24.0、2.32.1、2.33.0、2.34.0、2.35.1、2.36.0、2.37.0、2.38.0，Windows x64 已实测 2.15.0。
 
 开源仓库为 https://github.com/Fanch-hui/antigravity-zh，工具代码及贡献者译文采用 MIT 许可证。
 
@@ -33,6 +33,7 @@
 - src/v235-compatibility.mjs：核对 2.35 新增的插件权限、侧栏智能体与协调者悬停卡、听写语言选择器与触发器/筛选/WSL 标签的内容保护结构。
 - src/v236-compatibility.mjs：核对 2.36 Feeds 卡片与详情、聊天搜索结果、团队消息正文和会话链接预览的动态叶节点保护结构。
 - src/v237-compatibility.mjs：核对 2.37 聊天提及候选项、表情回应提示与列表、引用消息块与模型/用量套餐底栏的动态叶节点保护结构。
+- src/v238-compatibility.mjs：核对 2.38 电脑操控权限与敏感操作确认卡、实时浏览器标签/地址栏与 Chrome 导入、远程实例状态、储备重置与工作区信任弹窗的动态内容保护结构。
 - src/app-page.mjs：统一维护已确认的主应用内部路由，供目标筛选、注入及静态检查共用。
 - src/windows/：Windows 原生检查、进程/调试通道发现及独立后台助手；与 macOS 共享词库和网页注入逻辑。
 - runtime/：仅在应用自身页面运行的网页翻译模块。
@@ -98,6 +99,7 @@
 - 2.35.1 将用户消息时间戳边距由 `mr-1` 改为逻辑属性 `me-1`，`location-cloud` 简化为静态 `"Remote"` 菜单项，内联交互卡与内联权限卡合并为共享决策卡组件族（`testId` 透传、箭头函数直接体、`reasonText` 局部变量、`M4` 分段 `<strong>` 权限选项、`text-xs font-medium` 推荐徽标），且大量设置标题改为句首大写（`Browser JavaScript execution policy` 等）；兼容检查规则名须满足 `/^[a-z-]+$/`（不可含数字）并同步加入 `assertUiCompatibility` 的序列化列表，新增插件权限、智能体悬停卡、听写语言等保护边界纳入 `src/v235-compatibility.mjs`。
 - 2.36.0 共享组件可写成块体箭头函数（`=>{var c=useContext(...);return ...}`），`componentBody` 须同时支持括号体与块体。Feeds 卡片/详情、聊天搜索结果与链接预览整体位于 `role=button` 或按钮内，其标题、摘要、元信息等动态叶节点由 protectedSelectors 保护，固定兜底文案以精确 selector + contentBoundary 逐条放行；凭据徽标与 textarea 属性带 `.font-mono` 等保护，同样需 contentBoundary。设置侧栏搜索结果 `settings-search-results` 已并入 settingsSelector，`#a11y-live-announcer-*` 已并入 `scopes.notification`。`Credentials`（导航标签为 Environment）译“环境凭据”以区别于 Environments“环境”。CEL 校验长句与保存按钮 blockers 列表含表达式或动态字段名，保留原文。
 - 2.37.0 补充 `/feeds` 顶层路由识别；`chat-mention-option-*`、`session-reaction-tooltip`、`session-reaction-reactor-row`、`button[data-testid="session-message-quote-block"]`、`session-live-thinking-body`、`session-live-thinking:not([data-status="running"])`、`session-live-step`、`model-selector-plan-name` 与 `model-quota-plan-footer > span.flex-col > span:first-child` 整体受 protectedSelectors 保护，其内固定徽标（`Agent`）、回应提示与当前用户/智能体角色标签、`Starter Quota` 套餐底栏及 `model-selector-upgrade-for-access` 均通过精确 `contentBoundary` 逐条放行；`session-reaction-reactor-row` 使用共享 props 对象传参给 `createElement.call`，兼容检查须结合 `session-reaction-details-list` 主体核对属性与子级 `div`、`span` 结构。
+- 2.38.0 流光文字变为 `.shimmer-text-mask > .shimmer-text-track > .shimmer-text-content`，工作反馈等词条统一使用后代选择器 `span.shimmer-text-mask span.shimmer-text-content` 兼容新旧层级。远程品牌改为可配置变量（`surface`/`agents` 等，默认 `Remote`），默认品牌下渲染结果与旧字面文案相同，沿用旧词条，不为自定义品牌猜测译文。位置菜单新增 `location-machine` 机器列表（机器名与不可用原因整体保护，仅放行本机 `This computer`）；自动化下次运行改从解析后的局部变量读取 cron，设置句子的模型片段改为条件渲染并追加“在同一会话中”链接；自动化页流水线卡片（`automation-settings-edit`）字段标签与模型值后缀按精确选择器翻译。2.38 内中文人称统一用“你”；banked reset 译“储备重置”，Restricted Mode 译“受限模式”。
 - 词库文件按文件名排序合并，先出现的词条优先；拆分或重命名词库文件后须重跑全量测试确认匹配顺序不变。
 - 徽标提示组件 `a3` 的 `tagDescription` 渲染在受保护容器 `[role="tooltip"] [class~="max-w-[200px]"]` 内，新增或补译此类提示词条（如 Orchestrator 提示、权限默认项提示）必须声明精确 `selector`、`selectorMode: "self"`、`kind: "text"` 与 `contentBoundary`，且单测必须还原 `max-w-[200px]` 包裹层；`scripts/extract-catalog.mjs` 已提取 `tagTitle`/`tagDescription`/`disabledReason`，`scripts/check-locales.mjs` 同步校验 `contentBoundary` 登记一致性。
 - `/onboarding` 壳层 `[data-testid="onboarding-brand-shell"]` 需保留在 `scopes.dialog`，其与横幅、设置页底部条款等包含多段文本或内嵌链接的容器须以精确 `selector` + `selectorMode: "self"` 分段匹配纯文本区段并保持链接顺序；`[role="radiogroup"][aria-label="Available licenses"]` 通过 `contentBoundary` 仅翻译 `Location: {0}`，防止通用词条渗入许可证名称。

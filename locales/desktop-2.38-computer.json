@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "v238.computer.policies.title",
+    "source": "Computer use: app permissions",
+    "target": "电脑操控：应用权限",
+    "context": "Antigravity 2.38.0 应用设置页电脑操控应用权限分组标题",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies\"] h3.m-0.font-medium",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.subtitle",
+    "source": "Apps set to Always can be used in the background without asking; the agent still asks before deleting or sending. Terminals, code editors, password managers and system settings are always blocked.",
+    "target": "设为“始终允许”的应用可在后台直接使用，无需询问；智能体在删除或发送前仍会询问。终端、代码编辑器、密码管理器和系统设置始终被禁止使用。",
+    "context": "Antigravity 2.38.0 应用设置页电脑操控应用权限分组说明（重点校审）",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies\"] > div.space-y-2 > div.flex.flex-col.gap-1 > div.text-sm.text-muted-foreground.leading-relaxed",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.revoke-all",
+    "source": "Revoke all Always",
+    "target": "撤销全部“始终允许”",
+    "context": "Antigravity 2.38.0 电脑操控应用权限分组撤销全部“始终”授权按钮",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-revoke-all\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.status-tampered",
+    "source": "App permissions were reset: every app asks again.",
+    "target": "应用权限已重置：所有应用都将重新询问。",
+    "context": "Antigravity 2.38.0 电脑操控应用权限存储被篡改后重置的状态提示（重点校审）",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.status-unavailable",
+    "source": "App permissions are unavailable right now.",
+    "target": "应用权限当前不可用。",
+    "context": "Antigravity 2.38.0 电脑操控应用权限暂不可用状态提示",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.empty",
+    "source": "No apps are set to Always or Never. Choose one when the agent asks to control an app.",
+    "target": "尚未将任何应用设为“始终允许”或“从不允许”。智能体请求控制应用时，可在请求中选择。",
+    "context": "Antigravity 2.38.0 电脑操控应用权限空状态",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies\"] div.px-3.py-3.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.option-ask",
+    "source": "Ask",
+    "target": "询问",
+    "context": "Antigravity 2.38.0 电脑操控应用权限分段开关选项：询问",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "button[data-testid^=\"computer-app-policy-ask-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.option-always",
+    "source": "Always",
+    "target": "始终允许",
+    "context": "Antigravity 2.38.0 电脑操控应用权限分段开关选项：始终允许",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "button[data-testid^=\"computer-app-policy-always-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.option-never",
+    "source": "Never",
+    "target": "从不允许",
+    "context": "Antigravity 2.38.0 电脑操控应用权限分段开关选项：从不允许",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "button[data-testid^=\"computer-app-policy-never-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.never-used",
+    "source": "Never used",
+    "target": "从未使用",
+    "context": "Antigravity 2.38.0 电脑操控应用权限列表项最近使用时间：从未使用",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies\"] span.block.truncate",
+    "contentBoundary": "[data-testid=\"computer-app-policies\"] span.block.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.last-used",
+    "source": "Last used {0}",
+    "target": "上次使用：{0}",
+    "context": "Antigravity 2.38.0 电脑操控应用权限列表项最近使用时间，日期时间保持系统格式",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies\"] span.block.truncate",
+    "contentBoundary": "[data-testid=\"computer-app-policies\"] span.block.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.policies.select-aria",
+    "source": "Permission for {0}",
+    "target": "{0} 的权限",
+    "context": "Antigravity 2.38.0 电脑操控应用权限分段开关无障碍标签，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "selector": "[data-testid^=\"computer-app-policy-select-\"]",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.message.denied",
+    "source": "This app is blocked for computer use.",
+    "target": "此应用已被禁止用于电脑操控。",
+    "context": "Antigravity 2.38.0 电脑操控应用被系统禁止的提示（设置页、授权卡片、选项提示与播报）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-message\"], [data-testid=\"computer-app-policy-message\"], [role=\"tooltip\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.message.choose-again",
+    "source": "Choose again.",
+    "target": "请重新选择。",
+    "context": "Antigravity 2.38.0 设置页应用权限保存失败：缺少用户操作",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.message.click-then-choose",
+    "source": "Click in this window, then choose again.",
+    "target": "请先点击此窗口，然后重新选择。",
+    "context": "Antigravity 2.38.0 设置页应用权限保存失败：窗口未获得焦点",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.message.always-unavailable",
+    "source": "Always isn't available for this app.",
+    "target": "此应用无法设为“始终允许”。",
+    "context": "Antigravity 2.38.0 设置页应用权限保存失败：该应用不支持始终允许",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.message.too-many",
+    "source": "Too many apps are set. Remove one first.",
+    "target": "已设置的应用过多，请先移除一个。",
+    "context": "Antigravity 2.38.0 设置页应用权限保存失败：已达数量上限",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.message.change-failed-host",
+    "source": "{0} couldn't save this change. Try again.",
+    "target": "{0} 无法保存此更改，请重试。",
+    "context": "Antigravity 2.38.0 设置页应用权限保存失败：宿主应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.message.change-failed",
+    "source": "Couldn't save this change. Try again.",
+    "target": "无法保存此更改，请重试。",
+    "context": "Antigravity 2.38.0 设置页应用权限保存失败：未提供宿主名称",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.identity-checking",
+    "source": "Checking app identity…",
+    "target": "正在检查应用身份…",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验中（卡片头部与选项提示）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"inline-permission-card\"] span.flex.min-w-0.items-center.gap-1\\.5.text-sm.min-h-5, [data-testid=\"interaction-takeover-card\"] span.flex.min-w-0.items-center.gap-1\\.5.text-sm.min-h-5, [role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.identity-slow",
+    "source": "App identity check is taking longer than expected",
+    "target": "应用身份检查耗时超出预期",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验超时头部提示",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"inline-permission-card\"] span.flex.min-w-0.items-center.gap-1\\.5.text-sm.min-h-5, [data-testid=\"interaction-takeover-card\"] span.flex.min-w-0.items-center.gap-1\\.5.text-sm.min-h-5",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.identity-failed",
+    "source": "Could not verify app identity",
+    "target": "无法验证应用身份",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验失败（头部、选项提示与播报）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"inline-permission-card\"] span.flex.min-w-0.items-center.gap-1\\.5.text-sm.min-h-5, [data-testid=\"interaction-takeover-card\"] span.flex.min-w-0.items-center.gap-1\\.5.text-sm.min-h-5, [role=\"tooltip\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.identity-waiting",
+    "source": "Waiting for app identity verification",
+    "target": "正在等待应用身份验证",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验超时后的选项提示与播报",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.verified-by",
+    "source": "· verified by {0}",
+    "target": "· 已通过 {0} 验证",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片应用标识后的验证来源，宿主应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy\"] > span.shrink-0",
+    "contentBoundary": "[data-testid=\"computer-app-policy\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.verified",
+    "source": "· verified",
+    "target": "· 已验证",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片应用标识后的已验证标记",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy\"] > span.shrink-0",
+    "contentBoundary": "[data-testid=\"computer-app-policy\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.not-verified",
+    "source": "· identity not verified",
+    "target": "· 身份未验证",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片应用标识后的身份未验证警示（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy\"] > span.shrink-0",
+    "contentBoundary": "[data-testid=\"computer-app-policy\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.never-offered",
+    "source": "Always isn't offered for {0}: it can reach your messages, files or the web.",
+    "target": "{0} 不提供“始终允许”选项：它可以访问你的消息、文件或网络。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片：高风险应用不提供始终允许的说明（重点校审），应用名称保持原文",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-secondary-foreground > span:not([data-testid])",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.verify-wait",
+    "source": "Allow stays disabled until {0} verifies this app. You can wait, retry, or deny.",
+    "target": "在 {0} 验证此应用之前，“允许”选项保持禁用。你可以等待、重试或拒绝。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验超时说明，宿主应用名称保持原文",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-secondary-foreground > span.flex.flex-wrap.items-center.gap-2 > span:first-child",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.verify-failed-retry",
+    "source": "Couldn’t verify this app with {0}. Allow stays disabled — retry or deny.",
+    "target": "无法通过 {0} 验证此应用。“允许”选项保持禁用，请重试或拒绝。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验失败且可重试的说明（重点校审）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-secondary-foreground > span.flex.flex-wrap.items-center.gap-2 > span:first-child",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.verify-failed-deny",
+    "source": "Couldn’t verify this app with {0}. Allow stays disabled — deny this request.",
+    "target": "无法通过 {0} 验证此应用。“允许”选项保持禁用，请拒绝此请求。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验失败且不可重试的说明（重点校审）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-secondary-foreground > span.flex.flex-wrap.items-center.gap-2 > span:first-child",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.verify-wait-host",
+    "source": "Allow stays disabled until the host verifies this app. You can wait, retry, or deny.",
+    "target": "在宿主应用验证此应用之前，“允许”选项保持禁用。你可以等待、重试或拒绝。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验超时说明（未取得宿主名称）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-secondary-foreground > span.flex.flex-wrap.items-center.gap-2 > span:first-child",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.verify-failed-retry-host",
+    "source": "Couldn’t verify this app with the host. Allow stays disabled — retry or deny.",
+    "target": "无法通过宿主应用验证此应用。“允许”选项保持禁用，请重试或拒绝。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验失败且可重试（未取得宿主名称）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-secondary-foreground > span.flex.flex-wrap.items-center.gap-2 > span:first-child",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.verify-failed-deny-host",
+    "source": "Couldn’t verify this app with the host. Allow stays disabled — deny this request.",
+    "target": "无法通过宿主应用验证此应用。“允许”选项保持禁用，请拒绝此请求。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片身份核验失败且不可重试（未取得宿主名称）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-secondary-foreground > span.flex.flex-wrap.items-center.gap-2 > span:first-child",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.save-too-soon",
+    "source": "Take a moment to read the request, then choose again.",
+    "target": "请先仔细阅读此请求，然后重新选择。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片选择过快被拒绝",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.save-not-focused",
+    "source": "Click the button in this window to choose.",
+    "target": "请在此窗口中点击按钮进行选择。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片选择未由用户在窗口内触发",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.save-cannot-always",
+    "source": "Always isn't available for this app. Allow it for this task or conversation instead.",
+    "target": "此应用无法设为“始终允许”。请改为仅对本次任务或会话允许。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片：该应用不支持始终允许（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.save-failed-host",
+    "source": "{0} couldn't save this choice. Choose an option below instead.",
+    "target": "{0} 无法保存此选择，请改选下方的选项。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片保存选择失败，宿主应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.save-failed",
+    "source": "Couldn't save this choice. Choose an option below instead.",
+    "target": "无法保存此选择，请改选下方的选项。",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片保存选择失败（未提供宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.option-always",
+    "source": "Always allow {0} (still asks before deleting or sending)",
+    "target": "始终允许 {0}（删除或发送前仍会询问）",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片“始终允许”选项（权限，重点校审），应用名称保持原文",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid^=\"computer-app-policy-\"] span.break-words.min-w-0",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.option-never",
+    "source": "Never allow {0}",
+    "target": "从不允许 {0}",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片“从不允许”选项（权限，重点校审），应用名称保持原文",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid^=\"computer-app-policy-\"] span.break-words.min-w-0",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.tip-saving",
+    "source": "Saving your choice",
+    "target": "正在保存你的选择",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片选项禁用提示：保存中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.tip-soon",
+    "source": "Available in a moment",
+    "target": "稍后可用",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片选项禁用提示：身份核验后启用",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.tip-saved-host",
+    "source": "Already saved in {0}",
+    "target": "已在 {0} 中保存",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片选项禁用提示：已保存选择，宿主应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card.tip-saved",
+    "source": "Choice already saved",
+    "target": "已保存该选择",
+    "context": "Antigravity 2.38.0 电脑应用访问卡片选项禁用提示：已保存选择（未提供宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[role=\"tooltip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.title",
+    "source": "Confirm before the agent continues",
+    "target": "智能体继续前请先确认",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片标题及播报",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.font-medium, #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.loading",
+    "source": "Loading what the agent wants to do…",
+    "target": "正在加载智能体想要执行的操作…",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片加载中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.gone",
+    "source": "This request is no longer available.",
+    "target": "此请求已不再可用。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片请求失效提示及播报",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid]), #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.waiting-a",
+    "source": "A sensitive action is waiting. Open {0} to approve or take over.",
+    "target": "有敏感操作正在等待处理。请打开 {0} 进行批准或接管。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片（旧宿主）等待提示，宿主应用名称保持原文（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.waiting-a-app",
+    "source": "A sensitive action is waiting. Open the app to approve or take over.",
+    "target": "有敏感操作正在等待处理。请打开应用进行批准或接管。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片（旧宿主）等待提示，未取得宿主名称",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.waiting-b-app",
+    "source": "Allow {0}? Open the app to approve or take over.",
+    "target": "是否允许 {0}？请打开应用进行批准或接管。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片（旧宿主）带操作描述的等待提示，未取得宿主名称，描述保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.waiting-b",
+    "source": "Allow {0}? Open {1} to approve or take over.",
+    "target": "是否允许 {0}？请打开 {1} 进行批准或接管。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片（旧宿主）带操作描述的等待提示，描述与宿主应用名称保持原文（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?",
+      "1": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.take-over-host",
+    "source": "You're in control — the agent has stopped. Finish in {0}, then message the agent if you want it to continue.",
+    "target": "你已接管，智能体已停止。请在 {0} 中完成操作；如需让智能体继续，请给它发消息。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片接管后提示，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.take-over-app",
+    "source": "You're in control — the agent has stopped. Finish in the app, then message the agent if you want it to continue.",
+    "target": "你已接管，智能体已停止。请在应用中完成操作；如需让智能体继续，请给它发消息。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片接管后提示（未取得应用名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.agent-description",
+    "source": "Agent's description (not verified)",
+    "target": "智能体的描述（未经验证）",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片智能体自述区标题",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-agent\"] > div.font-medium",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.approve-type",
+    "source": "Approve isn’t available: type this yourself.",
+    "target": "无法批准：请自行输入。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片：安全输入框不可由智能体代批",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.approve-action",
+    "source": "Approve isn’t available for this action.",
+    "target": "此操作无法批准。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片：该操作不可批准",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.approve-screenshot",
+    "source": "Approve isn’t available: there is no screenshot of the target.",
+    "target": "无法批准：没有目标的截图。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片：缺少目标截图不可批准",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div:not([class]):not([data-testid])",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.take-over",
+    "source": "Take over myself",
+    "target": "我来接管",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片接管按钮",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-take-over\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.deny",
+    "source": "Deny & Stop",
+    "target": "拒绝并停止",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片拒绝并停止智能体按钮",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-deny\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.verified-by",
+    "source": "Verified by {0}",
+    "target": "已通过 {0} 验证",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片已验证来源，宿主应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.font-medium",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.verified",
+    "source": "Verified",
+    "target": "已验证",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片已验证标记",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.font-medium",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.label-action",
+    "source": "Action:",
+    "target": "操作：",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执字段名：操作：",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.shrink-0.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.label-app",
+    "source": "App:",
+    "target": "应用：",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执字段名：应用：",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.shrink-0.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.label-window",
+    "source": "Window:",
+    "target": "窗口：",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执字段名：窗口：",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.shrink-0.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.label-element",
+    "source": "Element:",
+    "target": "元素：",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执字段名：元素：",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.shrink-0.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.label-type",
+    "source": "Text to type:",
+    "target": "输入的文本：",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执字段名：输入的文本：",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.shrink-0.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.label-send",
+    "source": "Text to send:",
+    "target": "发送的文本：",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执字段名：发送的文本：",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.shrink-0.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.label-to",
+    "source": "To:",
+    "target": "发送至：",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执字段名：发送至：",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.shrink-0.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.label-site",
+    "source": "Site:",
+    "target": "网站：",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执字段名：网站：",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.shrink-0.text-secondary-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.action-delete",
+    "source": "Delete · {0}",
+    "target": "删除 · {0}",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执“操作”字段的类别前缀，操作方式保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.action-send",
+    "source": "Send · {0}",
+    "target": "发送 · {0}",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执“操作”字段的类别前缀，操作方式保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.action-purchase",
+    "source": "Purchase · {0}",
+    "target": "购买 · {0}",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执“操作”字段的类别前缀，操作方式保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.action-share",
+    "source": "Share · {0}",
+    "target": "共享 · {0}",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执“操作”字段的类别前缀，操作方式保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.action-auth",
+    "source": "Sign in · {0}",
+    "target": "登录 · {0}",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执“操作”字段的类别前缀，操作方式保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.action-other",
+    "source": "Sensitive action · {0}",
+    "target": "敏感操作 · {0}",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片回执“操作”字段的类别前缀，操作方式保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid=\"computer-confirmation-crop\"]) + div.flex.gap-1\\.5 > span.break-words",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.msg-too-soon",
+    "source": "Take a moment to review, then try again.",
+    "target": "请先仔细核对，然后重试。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片：确认过快被拒绝",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.msg-click-host",
+    "source": "Click again in {0}.",
+    "target": "请在 {0} 中再次点击。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片：需在宿主应用中再次点击，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.msg-click-app",
+    "source": "Click again in the app.",
+    "target": "请在应用中再次点击。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片：需在应用中再次点击",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.msg-cannot-approve",
+    "source": "This action can't be approved here. Take over or deny.",
+    "target": "无法在此处批准此操作。请接管或拒绝。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片：此处不可批准（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.confirm.msg-answered",
+    "source": "Already answered — nothing was performed.",
+    "target": "该请求已处理，未执行任何操作。",
+    "context": "Antigravity 2.38.0 敏感操作确认卡片：请求已被处理（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-message\"], #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.status.confirm-sensitive",
+    "source": "Waiting for you to confirm a sensitive action",
+    "target": "正在等待你确认敏感操作",
+    "context": "Antigravity 2.38.0 智能体等待敏感操作确认的状态摘要",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.status.approve-app",
+    "source": "Waiting for you to approve computer app access",
+    "target": "正在等待你批准电脑应用访问",
+    "context": "Antigravity 2.38.0 智能体等待电脑应用访问批准的状态摘要",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card-line.confirm-sensitive",
+    "source": "Waiting to confirm a sensitive action",
+    "target": "正在等待确认敏感操作",
+    "context": "Antigravity 2.38.0 协调者卡片子智能体等待敏感操作确认",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"coordinator-card-latest-line\"].text-warning",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card-line.approve-app",
+    "source": "Waiting for computer app access approval",
+    "target": "正在等待批准电脑应用访问",
+    "context": "Antigravity 2.38.0 协调者卡片子智能体等待电脑应用访问批准",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"coordinator-card-latest-line\"].text-warning",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card-line.needs-approval",
+    "source": "Needs your approval",
+    "target": "需要你批准",
+    "context": "Antigravity 2.38.0 协调者卡片子智能体等待批准的通用提示",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"coordinator-card-latest-line\"].text-warning",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.card-line.wants-to-run",
+    "source": "Wants to run: {0}",
+    "target": "想要运行：{0}",
+    "context": "Antigravity 2.38.0 协调者卡片子智能体等待批准的操作摘要，命令或路径保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"coordinator-card-latest-line\"].text-warning",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.stop-all.notice",
+    "source": "Stopped {0} {1} · Always-allowed apps unchanged",
+    "target": "已停止 {0} {1} · “始终允许”的应用保持不变",
+    "context": "Antigravity 2.38.0 电脑操控一键停止后的提示（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-stop-all-notice\"] > span.flex-1, #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "agents?"
+    },
+    "captureMappings": {
+      "1": {
+        "agent": "个智能体",
+        "agents": "个智能体"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.stop-all.manage",
+    "source": "Manage",
+    "target": "管理",
+    "context": "Antigravity 2.38.0 电脑操控一键停止提示中的管理按钮",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-stop-all-notice-manage\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.sites.site-access-description",
+    "source": "Websites allowed, asked, or blocked for the agent. Clicking \"Always allow\" on a prompt adds the site here.",
+    "target": "智能体可访问、需先询问或被禁止访问的网站。在权限提示中点击“始终允许”会将该网站添加到此处。",
+    "context": "Antigravity 2.38.0 已批准网站页“站点访问”条目说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.sites.downloads-description",
+    "source": "Allow or block sites from saving files to your computer through the built-in browser.",
+    "target": "允许或禁止网站通过内置浏览器将文件保存到你的电脑。",
+    "context": "Antigravity 2.38.0 已批准网站页“浏览器文件下载”条目说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.credentials.network-secret-description",
+    "source": "Never exposed inside your environment. The proxy injects this secret only on requests to allowed hosts.",
+    "target": "不会暴露在你的环境内部。代理仅在向允许的主机发出的请求中注入此密钥。",
+    "context": "Antigravity 2.38.0 环境凭据弹窗中网络密钥类型说明（重点校审）",
+    "scope": "dialog",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"network-secret-description\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.models.gemini-key-subtitle",
+    "source": "to use Gemini models at API pricing for chats on this computer.",
+    "target": "以便在此电脑的聊天中按 API 价格使用 Gemini 模型。",
+    "context": "Antigravity 2.38.0 模型设置页 API Keys 分组说明中链接之后的文本",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"api-keys-section\"] > div.space-y-2 > div.flex.flex-col.gap-1 > div.text-sm.text-muted-foreground.leading-relaxed",
+    "reviewed": true
+  },
+  {
+    "id": "v238.computer.connected.list-hint",
+    "source": "Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.",
+    "target": "登录应用一次，智能体即可在任何设备上使用。新连接的应用将在新会话中可用。打开应用可查看其使用的账户或断开连接。",
+    "context": "Antigravity 2.38.0 已连接应用列表介绍（2.38 增补新会话说明）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": ".max-w-4xl.w-full.mx-auto.px-8.py-6 > .flex.flex-col.gap-6 > .flex.gap-3.items-start.px-4.py-3.rounded-xl.border.border-border > .flex.flex-col.gap-1 > p:is(.text-xs,.text-sm).text-muted-foreground",
+    "reviewed": true
+  }
+]

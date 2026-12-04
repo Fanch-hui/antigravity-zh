@@ -1,0 +1,294 @@
+[
+  {
+    "id": "v238.location.machine-local",
+    "source": "This computer",
+    "target": "此电脑",
+    "context": "Antigravity 2.38.0 位置选择菜单机器列表中的本机项",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-machine\"][data-location-id=\"local\"]:not(:has(> span.flex.min-w-0.flex-col))",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"location-machine\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.location.trigger-machine-local",
+    "source": "This computer",
+    "target": "此电脑",
+    "context": "Antigravity 2.38.0 位置选择器触发按钮显示机器列表中的本机",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"location-selector-trigger\"] > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v238.location.trigger-aria-machine-local",
+    "source": "Where the agent runs, current: This computer",
+    "target": "智能体运行位置，当前：此电脑",
+    "context": "Antigravity 2.38.0 位置选择器触发按钮无障碍标签（当前为机器列表中的本机）",
+    "scope": "generic",
+    "selector": "[data-testid=\"location-selector-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.sentence-on-this-computer",
+    "source": "on this computer",
+    "target": "在此电脑上",
+    "context": "Antigravity 2.38.0 自动化设置句子：运行位置（其后可能接会话说明）",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidecar-detail\"] [data-testid=\"automation-settings\"] > p.m-0.leading-7.text-secondary-foreground[class~=\"text-[15px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"sidecar-detail\"] [data-testid=\"automation-settings\"] > p.m-0.leading-7.text-secondary-foreground[class~=\"text-[15px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.sentence-comma",
+    "source": ",",
+    "target": "，",
+    "context": "Antigravity 2.38.0 自动化设置句子：运行位置与会话说明之间的逗号",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidecar-detail\"] [data-testid=\"automation-settings\"] > p.m-0.leading-7.text-secondary-foreground[class~=\"text-[15px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"sidecar-detail\"] [data-testid=\"automation-settings\"] > p.m-0.leading-7.text-secondary-foreground[class~=\"text-[15px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.sentence-period",
+    "source": ".",
+    "target": "。",
+    "context": "Antigravity 2.38.0 自动化设置句子末尾句号",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidecar-detail\"] [data-testid=\"automation-settings\"] > p.m-0.leading-7.text-secondary-foreground[class~=\"text-[15px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"sidecar-detail\"] [data-testid=\"automation-settings\"] > p.m-0.leading-7.text-secondary-foreground[class~=\"text-[15px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.sentence-same-conversation",
+    "source": "in the same conversation",
+    "target": "在同一会话中",
+    "context": "Antigravity 2.38.0 自动化设置句子中复用会话的内联链接",
+    "scope": "generic",
+    "selector": "[data-testid=\"sidecar-detail\"] [data-testid=\"automation-settings\"] > p.m-0.leading-7.text-secondary-foreground[class~=\"text-[15px]\"] > [data-testid=\"automation-conversation-mode-value\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"sidecar-detail\"] [data-testid=\"automation-settings\"] > p.m-0.leading-7.text-secondary-foreground[class~=\"text-[15px]\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-heading",
+    "source": "Settings",
+    "target": "设置",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片上方的设置标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > div.mb-2 > h2",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-label-schedule",
+    "source": "Schedule",
+    "target": "计划",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片字段标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > div > span > span.flex.min-w-0.flex-col > span[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-label-agent",
+    "source": "Agent",
+    "target": "智能体",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片字段标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > div > span > span.flex.min-w-0.flex-col > span[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-label-command",
+    "source": "Command",
+    "target": "命令",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片字段标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > div > span > span.flex.min-w-0.flex-col > span[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-label-reads",
+    "source": "Reads",
+    "target": "读取",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片字段标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > div > span > span.flex.min-w-0.flex-col > span[class~=\"text-[11px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-command-host",
+    "source": "This computer",
+    "target": "此电脑",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片命令运行位置",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > [data-testid=\"automation-command-host\"] span.leading-5.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-agent-local",
+    "source": "{0} · This computer",
+    "target": "{0} · 此电脑",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片：模型名与运行位置",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > [data-testid=\"automation-model-value\"] span.leading-5.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"automation-model-value\"] span.leading-5.text-foreground",
+    "reviewed": true,
+    "template": true
+  },
+  {
+    "id": "v238.automation.pipeline-agent-same-conversation",
+    "source": "{0} · This computer · Same conversation",
+    "target": "{0} · 此电脑 · 同一会话",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片：模型名、运行位置与复用会话",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > [data-testid=\"automation-model-value\"] span.leading-5.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"automation-model-value\"] span.leading-5.text-foreground",
+    "reviewed": true,
+    "template": true
+  },
+  {
+    "id": "v238.automation.pipeline-reads-many-readonly",
+    "source": "{0} and {1}, read-only",
+    "target": "{0} 和 {1}（只读）",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片读取来源（多个 Google 产品名，只读）",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > div:not([data-testid]) span.leading-5.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-reads-many",
+    "source": "{0} and {1}",
+    "target": "{0} 和 {1}",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片读取来源（多个 Google 产品名）",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > div:not([data-testid]) span.leading-5.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.automation.pipeline-reads-readonly",
+    "source": "{0}, read-only",
+    "target": "{0}（只读）",
+    "context": "Antigravity 2.38.0 自动化页流水线卡片读取来源（只读）",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-settings\"] > [data-testid=\"automation-settings-edit\"] > div:not([data-testid]) span.leading-5.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.composer.selected-missing-toast",
+    "source": "The selected {0} can't be found. Pick another {0} from the {0} selector to send.",
+    "target": "找不到所选{0}。请从{0}选择器中另选一个{0}后再发送。",
+    "scope": "generic",
+    "template": true,
+    "captureMappings": {
+      "0": {
+        "project": "项目",
+        "workspace": "工作区"
+      }
+    },
+    "reviewed": true,
+    "context": "Antigravity 2.38.0 发送被禁用时的通知标题：所选项目或工作区已不存在",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text"
+  },
+  {
+    "id": "v238.composer.selected-missing-tooltip",
+    "source": "The selected {0} can't be found. Pick another {0} from the {0} selector to send.",
+    "target": "找不到所选{0}。请从{0}选择器中另选一个{0}后再发送。",
+    "scope": "generic",
+    "template": true,
+    "captureMappings": {
+      "0": {
+        "project": "项目",
+        "workspace": "工作区"
+      }
+    },
+    "reviewed": true,
+    "context": "Antigravity 2.38.0 发送按钮被禁用时的悬停提示：所选项目或工作区已不存在",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text"
+  },
+  {
+    "id": "v238.sidebar.personal-agents-options",
+    "source": "Personal Agents Options",
+    "target": "个人智能体选项",
+    "context": "Antigravity 2.38.0 侧栏个人智能体分组的更多选项按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"coordinators-more-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.sidebar.team-agents-options",
+    "source": "Team Agents Options",
+    "target": "团队智能体选项",
+    "context": "Antigravity 2.38.0 侧栏团队智能体分组的更多选项按钮无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"team-agents-more-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.sidebar.new-personal-agent",
+    "source": "New personal agent",
+    "target": "新建个人智能体",
+    "context": "Antigravity 2.38.0 侧栏个人智能体分组的新建按钮无障碍标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.sidebar.new-team-agent",
+    "source": "New team agent",
+    "target": "新建团队智能体",
+    "context": "Antigravity 2.38.0 侧栏团队智能体分组的新建按钮无障碍标签",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  }
+]

@@ -121,11 +121,12 @@ export function checkContentCompatibility(source, queries, closing) {
       const start = source.lastIndexOf('function ', node.start);
       const component = source.slice(start < 0 ? 0 : start, node.start);
       const now = component.match(/\bnow\s*:\s*([\w$]+)/)?.[1];
-      const pattern = component.match(/\bcronPattern\s*:\s*([\w$]+)/)?.[1];
       const timeZone = component.match(/\btimeZone\s*:\s*([\w$]+)/)?.[1];
       const enabled = component.match(/\benabled\s*:\s*([\w$]+)/)?.[1];
-      return enabled === call[1] && now === call[4] && timeZone === call[5] && pattern
-        && new RegExp(`\\b${escape(call[2])}\\s*=\\s*\\([^)]*\\.userConfig\\?\\.enabled[^)]*\\)\\s*\\?\\s*[\\w$]+\\(\\s*${escape(pattern)}\\s*,\\s*${escape(now)}\\s*\\)`).test(component);
+      if (enabled !== call[1] || now !== call[4] || timeZone !== call[5]) return false;
+      const schedule = new RegExp(`\\b${escape(call[2])}\\s*=\\s*\\([^)]*\\.userConfig\\?\\.enabled[^)]*\\)\\s*\\?\\s*[\\w$]+\\(\\s*([\\w$]+)\\s*,\\s*${escape(now)}\\s*\\)`).exec(component);
+      // 2.38 reads the cron pattern from a parsed config local (`n=l.cronPattern`) instead of a prop.
+      return !!schedule && new RegExp(`\\b${escape(schedule[1])}\\s*=\\s*[\\w$]+\\.cronPattern\\b|\\bcronPattern\\s*:\\s*${escape(schedule[1])}\\b`).test(component);
     });
     requireRule('automation-content', instructions && metadata && runs && modelValue && nextRun && details);
   }
@@ -197,7 +198,11 @@ export function checkFixedControlCompatibility(source, queries, closing) {
     const schedule = String.raw`[\w$]+\.createElement\(\s*([\w$]+)\s*,\s*\{[^{}]*\btestId\s*:\s*["']automation-schedule-value["'][^{}]*\}\s*,\s*[\w$]+\s*\)`;
     const project = String.raw`[\w$]+&&[\w$]+!==[\w$]+\.sidecarId&&[\w$]+\.createElement\([\w$]+\.Fragment\s*,\s*null\s*,\s*["'] ["']\s*,\s*["']in["']\s*,\s*["'] ["']\s*,\s*[\w$]+\.createElement\(\s*\1\s*,\s*\{[^{}]*\btestId\s*:\s*["']sidecar-project-link["'][^{}]*\}\s*,\s*[\w$]+\s*\)\s*\)`;
     const model = String.raw`[\w$]+\.createElement\(\s*\1\s*,\s*\{[^{}]*\btestId\s*:\s*["']automation-model-value["'][^{}]*\}\s*,\s*[\w$]+\s*\)`;
-    const sentence = new RegExp(String.raw`^,\s*["']Runs["']\s*,\s*["'] ["']\s*,\s*${schedule}\s*,\s*${project}\s*,\s*["'] ["']\s*,\s*["']with["']\s*,\s*["'] ["']\s*,\s*${model}\s*,\s*["'] ["']\s*,\s*["']on this computer\.["']\s*$`);
+    const legacyTail = String.raw`["'] ["']\s*,\s*["']with["']\s*,\s*["'] ["']\s*,\s*${model}\s*,\s*["'] ["']\s*,\s*["']on this computer\.["']`;
+    // 2.38 renders the model clause conditionally and may append the reuse-conversation link before the period.
+    const conversation = String.raw`[\w$]+\.createElement\(\s*\1\s*,\s*\{[^{}]*\btestId\s*:\s*["']automation-conversation-mode-value["'][^{}]*\}\s*,\s*["']in the same conversation["']\s*\)`;
+    const currentTail = String.raw`[\w$]+&&[\w$]+\.createElement\([\w$]+\.Fragment\s*,\s*null\s*,\s*["'] ["']\s*,\s*["']with["']\s*,\s*["'] ["']\s*,\s*${model}\s*\)\s*,\s*["'] ["']\s*,\s*["']on this computer["']\s*,\s*[\w$]+&&[\w$]+===["']continue["']&&[\w$]+\.createElement\([\w$]+\.Fragment\s*,\s*null\s*,\s*["'],["']\s*,\s*["'] ["']\s*,\s*${conversation}\s*\)\s*,\s*["']\.["']`;
+    const sentence = new RegExp(String.raw`^,\s*["']Runs["']\s*,\s*["'] ["']\s*,\s*${schedule}\s*,\s*${project}\s*,\s*(?:${legacyTail}|${currentTail})\s*$`);
     const valid = marker('automation-settings').some(owner => matching('p', 'm-0 text-[15px] leading-7 text-secondary-foreground')
       .some(node => {
         if (!childOf(owner, node)) return false;
@@ -263,8 +268,14 @@ export function checkAdditionalContentCompatibility(source, queries, closing) {
     const dynamicCloud = matching(null, '').some(node => /["']data-testid["']\s*:\s*[\w$]+\.id===\s*["']default["']\s*\?\s*["']location-cloud["']\s*:\s*`location-cloud-\$\{/.test(node.props)
       && /["']data-env-id["']\s*:\s*[\w$]+\.id/.test(node.props)
       && /^,\s*[\w$]+\.name\s*$/.test(content(node)));
-    const staticCloud = marker('location-cloud').some(node => /^,\s*["']Remote["']\s*$/.test(content(node)));
-    requireRule('location-content', local && (dynamicCloud || staticCloud));
+    // 2.38 labels the cloud item with the configurable remote brand (`labels.surface`).
+    const staticCloud = marker('location-cloud').some(node => /^,\s*(?:["']Remote["']|[\w$]+\.surface)\s*$/.test(content(node)));
+    // 2.38 lists remote machines as `location-machine` items whose label is a dynamic machine name.
+    const machines = !source.includes('"location-machine"') || matching(null, '').some(node =>
+      /["']data-testid["']\s*:\s*([\w$]+)\.kind===\s*["']cloud["']\s*\?\s*["']location-cloud["']\s*:\s*["']location-machine["']/.test(node.props)
+      && /["']data-location-id["']\s*:\s*[\w$]+\.id/.test(node.props)
+      && /^,\s*[\w$]+\.label\s*$/.test(content(node)));
+    requireRule('location-content', local && (dynamicCloud || staticCloud) && machines);
   }
 
   if (source.includes('"plugin-connection-local"') || marker('plugin-connection-cloud').length) {

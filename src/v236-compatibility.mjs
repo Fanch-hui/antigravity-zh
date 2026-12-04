@@ -5,8 +5,11 @@ export function checkV236FeedCardCompatibility(source, queries, closing) {
   const identifier = /^,\s*[\w$]+\s*$/;
   if (!marker('feed-card-body').length) return [];
   const wrapper = child => matching('div', 'min-w-0 flex-1').some(parent => childOf(parent, child));
+  // 2.38 inserts `.shimmer-text-track` between the mask and its content.
+  const tracks = matching('span', 'shimmer-text-track');
   const shimmer = matching('span', 'shimmer-text-mask').some(mask =>
-    matching('span', 'shimmer-text-content').some(text => childOf(mask, text) && identifier.test(content(text))));
+    matching('span', 'shimmer-text-content').some(text => identifier.test(content(text)) && (childOf(mask, text)
+      || tracks.some(track => childOf(mask, track) && childOf(track, text)))));
   const valid = marker('feed-card-body').some(body => {
     const title = matching('h3', 'min-w-0 truncate text-base font-medium text-foreground')
       .some(node => contains(body, node) && identifier.test(content(node)));

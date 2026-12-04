@@ -1,0 +1,1393 @@
+[
+  {
+    "id": "v238.browser.popover.excluded",
+    "source": "Sign in directly on Google.",
+    "target": "请直接在 Google 上登录。",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：Google 站点不支持从 Chrome 导入时的固定说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-excluded\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"url-security-chrome-import-excluded\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.checking",
+    "source": "Checking Chrome profiles...",
+    "target": "正在检查 Chrome 个人资料…",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：检查 Chrome 个人资料加载提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-loading\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.profile-label",
+    "source": "Chrome profile",
+    "target": "Chrome 个人资料",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：多个 Chrome 个人资料时的选择器标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import\"] label",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.import-button",
+    "source": "Import cookies from Chrome ({0})",
+    "target": "从 Chrome 导入 Cookie（{0}）",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：导入按钮，括号内站点域名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-button\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,253}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.import-success",
+    "source": "Imported {0} {1} from {2} and reloaded {3}.",
+    "target": "已从 {2} 导入 {0} 个 Cookie{1}，并重新加载 {3}。",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：导入成功提示；个人资料名称与站点域名保持原值，英文单复数名词由映射吸收",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-success\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "cookies?",
+      "2": "Chrome(?: [^\\r\\n]+?)?",
+      "3": "[^\\s\\r\\n]{1,253}"
+    },
+    "captureMappings": {
+      "1": {
+        "cookie": "",
+        "cookies": ""
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.remote-debugging-lead",
+    "source": "Chrome blocked cookie access while running. Open",
+    "target": "Chrome 在运行时阻止了 Cookie 访问。请在 Chrome 中打开",
+    "context": "Antigravity 2.38.0 站点信息弹窗：Chrome 远程调试说明前半句（其后为 chrome://inspect 代码节点）",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-remote-debugging\"] > span.text-secondary-foreground.leading-relaxed",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"url-security-chrome-import-remote-debugging\"] > span.text-secondary-foreground.leading-relaxed",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.remote-debugging-tail",
+    "source": "in Chrome, turn on remote debugging, then try again.",
+    "target": "并启用远程调试，然后重试。",
+    "context": "Antigravity 2.38.0 站点信息弹窗：Chrome 远程调试说明后半句（位于 chrome://inspect 代码节点之后）",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-remote-debugging\"] > span.text-secondary-foreground.leading-relaxed",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"url-security-chrome-import-remote-debugging\"] > span.text-secondary-foreground.leading-relaxed",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.copy-debug-link-aria",
+    "source": "Copy Chrome remote debugging link",
+    "target": "复制 Chrome 远程调试链接",
+    "context": "Antigravity 2.38.0 站点信息弹窗：复制远程调试链接按钮的无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-copy-debug-url\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.copied-debug-link-aria",
+    "source": "Copied Chrome remote debugging link",
+    "target": "已复制 Chrome 远程调试链接",
+    "context": "Antigravity 2.38.0 站点信息弹窗：复制远程调试链接按钮复制后的无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-copy-debug-url\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.copy-debug-link",
+    "source": "Copy link",
+    "target": "复制链接",
+    "context": "Antigravity 2.38.0 站点信息弹窗：复制远程调试链接按钮文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-copy-debug-url\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.copied-debug-link",
+    "source": "Copied",
+    "target": "已复制",
+    "context": "Antigravity 2.38.0 站点信息弹窗：复制远程调试链接按钮复制后的文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-copy-debug-url\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.profiles-error",
+    "source": "Could not check Chrome profiles.",
+    "target": "无法检查 Chrome 个人资料。",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：读取 Chrome 个人资料失败（错误色提示）",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"url-security-chrome-import-error\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.import-error",
+    "source": "Could not import cookies for {0}.",
+    "target": "无法导入 {0} 的 Cookie。",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：导入失败提示；站点域名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-outcome-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"url-security-chrome-import-outcome-error\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,253}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.no-profiles",
+    "source": "No local Chrome profile available. Managed and work profiles are excluded.",
+    "target": "没有可用的本地 Chrome 个人资料。已排除受管理的个人资料和工作个人资料。",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：没有可导入的 Chrome 个人资料",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-no-profiles\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.popover.empty",
+    "source": "No cookies found for {0} in Chrome.",
+    "target": "在 Chrome 中未找到 {0} 的 Cookie。",
+    "context": "Antigravity 2.38.0 站点信息弹窗 Cookie 视图：Chrome 中没有该站点 Cookie；站点域名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"url-security-chrome-import-empty\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,253}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-intro",
+    "source": "Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.",
+    "target": "选择要使用你的 Chrome 登录状态登录的网站。在你选择之前，不会预先勾选任何网站。",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-dialog\"] p.text-muted-foreground.leading-relaxed",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-back",
+    "source": "Back to Cookies by Site",
+    "target": "返回“按网站管理 Cookie”",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图返回按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-back\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-search-aria",
+    "source": "Search Chrome sites",
+    "target": "搜索 Chrome 网站",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图搜索框的无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-dialog\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.open-chrome-import",
+    "source": "Import from Chrome",
+    "target": "从 Chrome 导入",
+    "context": "Antigravity 2.38.0 Cookie 对话框顶部进入 Chrome 导入视图的按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-open-chrome-import\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-import-selected",
+    "source": "Import selected",
+    "target": "导入所选",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图底部批量导入按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-import-selected\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-profile-label",
+    "source": "Chrome profile",
+    "target": "Chrome 个人资料",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 个人资料选择器的屏幕阅读器标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-dialog\"] span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-loading-profiles",
+    "source": "Loading Chrome profiles…",
+    "target": "正在加载 Chrome 个人资料…",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图加载个人资料",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-loading\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-loading-sites",
+    "source": "Loading Chrome sites…",
+    "target": "正在加载 Chrome 网站…",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图加载网站",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-loading\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-error-profiles",
+    "source": "Couldn't load Chrome profiles.",
+    "target": "无法加载 Chrome 个人资料。",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图读取个人资料失败",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-error-sites",
+    "source": "Couldn't load Chrome sites.",
+    "target": "无法加载 Chrome 网站。",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图读取网站失败",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-no-profiles",
+    "source": "No local Chrome profile available. Managed and work profiles are excluded.",
+    "target": "没有可用的本地 Chrome 个人资料。已排除受管理的个人资料和工作个人资料。",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图没有可用个人资料",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-no-profiles\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-empty",
+    "source": "No sites have cookies in this Chrome profile.",
+    "target": "此 Chrome 个人资料中没有任何网站存有 Cookie。",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图空状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-empty\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-no-match",
+    "source": "No sites match “{0}”.",
+    "target": "没有与“{0}”匹配的网站。",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 导入视图搜索无结果；搜索词保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-no-match\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-list-aria",
+    "source": "Sites in Chrome",
+    "target": "Chrome 中的网站",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 站点列表的无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-list\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-site-google",
+    "source": "Sign in directly on Google.",
+    "target": "请直接在 Google 上登录。",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 站点行状态：Google 站点不可导入",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-site\"] span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-site-available",
+    "source": "Signed in here · Available in Chrome",
+    "target": "已在此处登录 · Chrome 中可用",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 站点行状态：内置浏览器已登录且 Chrome 中也有",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-site\"] span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-site-signed-in",
+    "source": "Signed in in Chrome",
+    "target": "已在 Chrome 中登录",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 站点行状态：仅 Chrome 中已登录",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-site\"] span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-site-import",
+    "source": "Import",
+    "target": "导入",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 站点行导入按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-site\"] > button",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-site-import-aria",
+    "source": "Import cookies for {0}",
+    "target": "导入 {0} 的 Cookie",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 站点行导入按钮的无障碍标签；站点域名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-site\"] > button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,253}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.chrome-site-update-aria",
+    "source": "Update cookies for {0}",
+    "target": "更新 {0} 的 Cookie",
+    "context": "Antigravity 2.38.0 Cookie 对话框 Chrome 站点行更新按钮的无障碍标签；站点域名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-site\"] > button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,253}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.remote-debugging-lead",
+    "source": "Chrome blocked cookie access while running. Open",
+    "target": "Chrome 在运行时阻止了 Cookie 访问。请在 Chrome 中打开",
+    "context": "Antigravity 2.38.0 Cookie 对话框：Chrome 远程调试说明前半句（其后为 chrome://inspect 代码节点）",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-remote-debugging\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.remote-debugging-tail",
+    "source": "in Chrome, turn on remote debugging, then try again.",
+    "target": "并启用远程调试，然后重试。",
+    "context": "Antigravity 2.38.0 Cookie 对话框：Chrome 远程调试说明后半句（位于 chrome://inspect 代码节点之后）",
+    "scope": "generic",
+    "selector": "[data-testid=\"browser-site-data-chrome-remote-debugging\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-sites-with-empty",
+    "source": "Imported {0} {1} for {2} sites from {3}. No cookies found for {4} in Chrome.",
+    "target": "已从 {3} 导入 {2} 个网站的 {0} 个 Cookie{1}。未在 Chrome 中找到 {4} 的 Cookie。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：多个网站成功，另有网站无 Cookie",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "cookies?",
+      "2": "[0-9]+",
+      "3": "Chrome(?: [^\\r\\n]+?)?",
+      "4": "[^\\r\\n]+?"
+    },
+    "captureMappings": {
+      "1": {
+        "cookie": "",
+        "cookies": ""
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-site-with-empty",
+    "source": "Imported {0} {1} for {2} from {3}. No cookies found for {4} in Chrome.",
+    "target": "已从 {3} 导入 {2} 的 {0} 个 Cookie{1}。未在 Chrome 中找到 {4} 的 Cookie。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：单个网站成功，另有网站无 Cookie",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "cookies?",
+      "2": "[^\\s\\r\\n]{1,253}",
+      "3": "Chrome(?: [^\\r\\n]+?)?",
+      "4": "[^\\r\\n]+?"
+    },
+    "captureMappings": {
+      "1": {
+        "cookie": "",
+        "cookies": ""
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-sites",
+    "source": "Imported {0} {1} for {2} sites from {3}.",
+    "target": "已从 {3} 导入 {2} 个网站的 {0} 个 Cookie{1}。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：多个网站成功",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "cookies?",
+      "2": "[0-9]+",
+      "3": "Chrome(?: [^\\r\\n]+?)?"
+    },
+    "captureMappings": {
+      "1": {
+        "cookie": "",
+        "cookies": ""
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-site",
+    "source": "Imported {0} {1} for {2} from {3}.",
+    "target": "已从 {3} 导入 {2} 的 {0} 个 Cookie{1}。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：单个网站成功；站点域名保持原值",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "cookies?",
+      "2": "[^\\s\\r\\n]{1,253}",
+      "3": "Chrome(?: [^\\r\\n]+?)?"
+    },
+    "captureMappings": {
+      "1": {
+        "cookie": "",
+        "cookies": ""
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-partial",
+    "source": "Imported {0} {1} for {2} {3}; couldn't import {4}.",
+    "target": "已导入 {2} 个网站{3}的 {0} 个 Cookie{1}，但无法导入 {4}。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：部分网站失败；失败站点列表保持原值",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+",
+      "1": "cookies?",
+      "2": "[0-9]+",
+      "3": "sites?",
+      "4": "[^\\r\\n]+?"
+    },
+    "captureMappings": {
+      "1": {
+        "cookie": "",
+        "cookies": ""
+      },
+      "3": {
+        "site": "",
+        "sites": ""
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-failed-sites",
+    "source": "Couldn't import cookies for {0} sites. Try again.",
+    "target": "无法导入 {0} 个网站的 Cookie，请重试。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：多个网站全部失败",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-failed-site",
+    "source": "Couldn't import cookies for {0}. Try again.",
+    "target": "无法导入 {0} 的 Cookie，请重试。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：单个网站失败；站点域名保持原值",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,253}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-empty-selected",
+    "source": "No cookies found for the selected sites in Chrome.",
+    "target": "在 Chrome 中未找到所选网站的 Cookie。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：所选多个网站均无 Cookie",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.dialog.import-empty-site",
+    "source": "No cookies found for {0} in Chrome.",
+    "target": "在 Chrome 中未找到 {0} 的 Cookie。",
+    "context": "Antigravity 2.38.0 Cookie 对话框导入结果：所选网站无 Cookie；站点域名保持原值",
+    "scope": "generic",
+    "selector": "p[data-testid^=\"browser-site-data-chrome-import-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]{1,253}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.title",
+    "source": "Approved Sites",
+    "target": "已批准网站",
+    "context": "Antigravity 2.38.0 设置页已批准网站标题与入口标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.description",
+    "source": "One list for all websites the agent can visit or read. Accessible from both General → Permissions and Browser.",
+    "target": "智能体可访问或读取的所有网站共用同一份列表，可从“常规 → 权限”和“浏览器”两处进入。",
+    "context": "Antigravity 2.38.0 已批准网站页说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.access-label",
+    "source": "Site Access",
+    "target": "网站访问",
+    "context": "Antigravity 2.38.0 已批准网站页主列表标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.add-site",
+    "source": "Add site",
+    "target": "添加网站",
+    "context": "Antigravity 2.38.0 已批准网站页添加网站按钮",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.downloads-label",
+    "source": "Browser File Downloads",
+    "target": "浏览器文件下载",
+    "context": "Antigravity 2.38.0 已批准网站页文件下载列表标签",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.wildcard-error",
+    "source": "Wildcard (*) sites are not supported. Enter a specific site like example.com.",
+    "target": "不支持通配符（*）网站。请输入具体网站，例如 example.com。",
+    "context": "Antigravity 2.38.0 已批准网站页输入校验错误",
+    "scope": "settings",
+    "selector": "div[role=\"alert\"].text-sm.text-error",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.back-general",
+    "source": "Back to General",
+    "target": "返回常规",
+    "context": "Antigravity 2.38.0 已批准网站页（由通用权限打开）返回按钮",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.back-general-aria",
+    "source": "Back to General",
+    "target": "返回常规",
+    "context": "Antigravity 2.38.0 已批准网站页（由通用权限打开）返回按钮的无障碍标签",
+    "scope": "settings",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.back-browser",
+    "source": "Back to Browser",
+    "target": "返回浏览器",
+    "context": "Antigravity 2.38.0 已批准网站页（由浏览器设置打开）返回按钮",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.back-browser-aria",
+    "source": "Back to Browser",
+    "target": "返回浏览器",
+    "context": "Antigravity 2.38.0 已批准网站页（由浏览器设置打开）返回按钮的无障碍标签",
+    "scope": "settings",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.opened-from",
+    "source": "Opened from ",
+    "target": "当前打开位置：",
+    "context": "Antigravity 2.38.0 已批准网站页底部说明前半句",
+    "scope": "settings",
+    "selector": "p.m-0.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.opened-path-general",
+    "source": "Settings → General → Permissions",
+    "target": "设置 → 常规 → 权限",
+    "context": "Antigravity 2.38.0 已批准网站页底部说明中的来源路径",
+    "scope": "settings",
+    "selector": "p.m-0.text-sm.text-muted-foreground > span.font-medium.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.opened-path-browser",
+    "source": "Settings → Browser → Browser Subagent",
+    "target": "设置 → 浏览器 → 浏览器子智能体",
+    "context": "Antigravity 2.38.0 已批准网站页底部说明中的来源路径",
+    "scope": "settings",
+    "selector": "p.m-0.text-sm.text-muted-foreground > span.font-medium.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.shared-list-note",
+    "source": "— edits here update the single shared list.",
+    "target": "— 此处的修改会同步更新这份共用列表。",
+    "context": "Antigravity 2.38.0 已批准网站页底部说明后半句",
+    "scope": "settings",
+    "selector": "p.m-0.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.permissions-row-description",
+    "source": "Configure the websites the agent can visit or read.",
+    "target": "配置智能体可访问或读取的网站。",
+    "context": "Antigravity 2.38.0 通用权限页已批准网站入口说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.browser-row-description-builtin",
+    "source": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.",
+    "target": "允许、询问或禁止智能体在浏览器中访问或直接读取的网站（与“常规 → 权限”中的列表相同）。浏览器子智能体在内置浏览器中运行，无需另行安装浏览器。",
+    "context": "Antigravity 2.38.0 浏览器设置页已批准网站行说明（内置浏览器）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.browser-row-description-external",
+    "source": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires",
+    "target": "允许、询问或禁止智能体在浏览器中访问或直接读取的网站（与“常规 → 权限”中的列表相同）。浏览器子智能体需要安装",
+    "context": "Antigravity 2.38.0 浏览器设置页已批准网站行说明前半句（其后为 Google Chrome 链接）",
+    "scope": "settings",
+    "selector": ".py-2.px-3.justify-between > .flex-1.flex.flex-col > span.text-muted-foreground.whitespace-pre-wrap",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.sites.browser-row-description-period",
+    "source": ".",
+    "target": "。",
+    "context": "Antigravity 2.38.0 浏览器设置页已批准网站行说明末尾句号（位于 Google Chrome 链接之后）",
+    "scope": "settings",
+    "selector": ".py-2.px-3.justify-between > .flex-1.flex.flex-col > span.text-muted-foreground.whitespace-pre-wrap:has(> span > a.text-link)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.settings.electron-gemini-browser",
+    "source": "Electron (Gemini App, Browser Enabled)",
+    "target": "Electron（Gemini 应用，已启用浏览器）",
+    "context": "Antigravity 2.38.0 关于设置页宿主环境覆盖的选项",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.account.managed-by-org",
+    "source": "Managed by your organization",
+    "target": "由你的组织管理",
+    "context": "Antigravity 2.38.0 许可证列表项副标题（未提供组织名称）",
+    "scope": "generic",
+    "selector": "[role=\"radiogroup\"][aria-label=\"Available licenses\"] span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"radiogroup\"][aria-label=\"Available licenses\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.account.managed-by",
+    "source": "Managed by {0}",
+    "target": "由 {0} 管理",
+    "context": "Antigravity 2.38.0 许可证列表项副标题；组织名称保持原值",
+    "scope": "generic",
+    "selector": "[role=\"radiogroup\"][aria-label=\"Available licenses\"] span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[role=\"radiogroup\"][aria-label=\"Available licenses\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.account.organization",
+    "source": "Organization: {0}",
+    "target": "组织：{0}",
+    "context": "Antigravity 2.38.0 账号设置页当前套餐说明中的组织名称；名称保持原值",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.guide.ssh-intro-named",
+    "source": "Browser tools run on {0}, the SSH host this window is connected to, and Chrome there isn't accepting remote debugging. Complete these steps on {0}, not on this computer:",
+    "target": "浏览器工具运行在 {0} 上（此窗口所连接的 SSH 主机），而该主机上的 Chrome 未开启远程调试。请在 {0} 上而不是在本机完成以下步骤：",
+    "context": "Antigravity 2.38.0 浏览器远程调试设置指南（已知 SSH 主机名）；主机名保持原值",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.guide.ssh-intro",
+    "source": "Browser tools run on the SSH host this window is connected to, and Chrome there isn't accepting remote debugging. Complete these steps on the SSH host, not on this computer:",
+    "target": "浏览器工具运行在此窗口所连接的 SSH 主机上，而该主机上的 Chrome 未开启远程调试。请在 SSH 主机上而不是在本机完成以下步骤：",
+    "context": "Antigravity 2.38.0 浏览器远程调试设置指南（未知 SSH 主机名）",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.guide.open-chrome-ssh",
+    "source": "Open Google Chrome on the SSH host.",
+    "target": "在 SSH 主机上打开 Google Chrome。",
+    "context": "Antigravity 2.38.0 浏览器远程调试设置指南第一步（未知 SSH 主机名）",
+    "scope": "generic",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.guide.open-chrome-on",
+    "source": "Open Google Chrome on {0}.",
+    "target": "在 {0} 上打开 Google Chrome。",
+    "context": "Antigravity 2.38.0 浏览器远程调试设置指南第一步（已知 SSH 主机名）；主机名保持原值",
+    "scope": "generic",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s\\r\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.oauth.ready-modal",
+    "source": "Your sign-in page was opened in a new browser tab. If your browser blocked the popup, open it directly below.",
+    "target": "你的登录页面已在新的浏览器标签页中打开。如果浏览器拦截了弹出窗口，请直接点击下方按钮打开。",
+    "context": "Antigravity 2.38.0 动态 OAuth 登录弹窗说明",
+    "scope": "dialog",
+    "selector": "[data-testid=\"dynamic-oauth-ready-modal\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.computer.already-on",
+    "source": "Already turned on {0}?",
+    "target": "已开启 {0}？",
+    "context": "Antigravity 2.38.0 macOS 电脑权限卡片：已手动开启录屏权限时的重启提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-card\"] > div.border-t > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.computer.relaunch-hint-aria",
+    "source": "Relaunch {0} for {1}",
+    "target": "重新启动 {0} 以使 {1} 生效",
+    "context": "Antigravity 2.38.0 macOS 电脑权限卡片重启按钮的无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"computer-permissions-relaunch-hint\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?",
+      "1": "[^\\n]+?"
+    },
+    "captureMappings": {
+      "0": {
+        "the app": "应用"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.status-control",
+    "source": "You’re in control",
+    "target": "由你控制",
+    "context": "Antigravity 2.38.0 实时浏览器视图顶部状态：用户已接管",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-status\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.status-starting",
+    "source": "Starting the browser…",
+    "target": "正在启动浏览器…",
+    "context": "Antigravity 2.38.0 实时浏览器视图顶部状态：浏览器启动中",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-status\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.status-connecting",
+    "source": "Connecting…",
+    "target": "正在连接…",
+    "context": "Antigravity 2.38.0 实时浏览器视图顶部状态：正在连接",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-status\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.status-live",
+    "source": "Live",
+    "target": "实时",
+    "context": "Antigravity 2.38.0 实时浏览器视图顶部状态：实时画面",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-status\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.take-control",
+    "source": "Take control",
+    "target": "接管",
+    "context": "Antigravity 2.38.0 实时浏览器视图顶部按钮：接管当前标签页",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-take-control\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tabs-aria",
+    "source": "Browser agents",
+    "target": "浏览器智能体",
+    "context": "Antigravity 2.38.0 实时浏览器视图标签条的无障碍标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-tab-strip\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tab-picture-aria",
+    "source": "Live tab of {0}",
+    "target": "{0} 的实时标签页",
+    "context": "Antigravity 2.38.0 实时浏览器视图画面的无障碍标签；智能体名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-tab-picture\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tab-keys-aria",
+    "source": "Keyboard input for {0}",
+    "target": "{0} 的键盘输入",
+    "context": "Antigravity 2.38.0 实时浏览器视图键盘输入框的无障碍标签；智能体名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-tab-keys\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tab-fallback-name",
+    "source": "Browser {0}",
+    "target": "浏览器 {0}",
+    "context": "Antigravity 2.38.0 实时浏览器视图标签条中未命名智能体的默认名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-tab\"] > span.truncate.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"live-browser-tab\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.address-untitled",
+    "source": "Untitled",
+    "target": "未命名",
+    "context": "Antigravity 2.38.0 实时浏览器视图地址栏中无标题页面的默认标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-tab-address\"] > span.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"live-browser-tab-address\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.stage-waiting",
+    "source": "The page shows here once the agent opens one.",
+    "target": "智能体打开页面后将显示在此处。",
+    "context": "Antigravity 2.38.0 实时浏览器视图尚无页面时的占位提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-tab-stage\"] div.text-sm.text-muted-foreground, [data-testid=\"live-browser-starting\"] div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.stage-starting",
+    "source": "Starting the browser…",
+    "target": "正在启动浏览器…",
+    "context": "Antigravity 2.38.0 实时浏览器视图占位提示：浏览器启动中",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-tab-stage\"] div.text-sm.text-muted-foreground, [data-testid=\"live-browser-starting\"] div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.stage-connecting",
+    "source": "Connecting…",
+    "target": "正在连接…",
+    "context": "Antigravity 2.38.0 实时浏览器视图占位提示：正在连接",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-tab-stage\"] div.text-sm.text-muted-foreground, [data-testid=\"live-browser-starting\"] div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.unavailable-unsupported",
+    "source": "The browser view is not available for this conversation",
+    "target": "此会话暂无浏览器视图",
+    "context": "Antigravity 2.38.0 实时浏览器视图不可用原因",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-message\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.unavailable-stopped",
+    "source": "The environment is not running",
+    "target": "环境未在运行",
+    "context": "Antigravity 2.38.0 实时浏览器视图不可用原因",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-message\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.unavailable-not-started",
+    "source": "The browser has not started yet",
+    "target": "浏览器尚未启动",
+    "context": "Antigravity 2.38.0 实时浏览器视图不可用原因",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-message\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.held-elsewhere",
+    "source": "Someone else is controlling this tab.",
+    "target": "其他人正在控制此标签页。",
+    "context": "Antigravity 2.38.0 实时浏览器视图控制权提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-control-error\"], [data-testid=\"live-browser-tab-held-elsewhere\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.control-idle",
+    "source": "Control went back to the agent: no input for two minutes.",
+    "target": "控制权已交还智能体：两分钟内没有任何输入。",
+    "context": "Antigravity 2.38.0 实时浏览器视图控制权自动交还提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-control-error\"], [data-testid=\"live-browser-tab-held-elsewhere\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.control-max-hold",
+    "source": "Control went back to the agent: the time limit was reached.",
+    "target": "控制权已交还智能体：已达到时间上限。",
+    "context": "Antigravity 2.38.0 实时浏览器视图控制权自动交还提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-control-error\"], [data-testid=\"live-browser-tab-held-elsewhere\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.control-tab-closed",
+    "source": "The tab was closed.",
+    "target": "该标签页已关闭。",
+    "context": "Antigravity 2.38.0 实时浏览器视图控制权提示：标签页已关闭",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-control-error\"], [data-testid=\"live-browser-tab-held-elsewhere\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.control-banner-running",
+    "source": "{0} waits while you use its tab; other agents keep working. Select Done to hand the tab back.",
+    "target": "你使用其标签页期间，{0} 会暂停等待；其他智能体继续工作。选择“完成”即可交还标签页。",
+    "context": "Antigravity 2.38.0 实时浏览器视图接管中横幅；智能体名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-view\"] > div.shrink-0.border-b.border-border.bg-secondary.px-3.py-1.text-sm.text-secondary-foreground:not([data-testid])",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.control-banner-stopped",
+    "source": "{0} has stopped; other agents keep working. The tab is yours until you select Done.",
+    "target": "{0} 已停止；其他智能体继续工作。在你选择“完成”之前，该标签页由你使用。",
+    "context": "Antigravity 2.38.0 实时浏览器视图接管中横幅；智能体名称保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-view\"] > div.shrink-0.border-b.border-border.bg-secondary.px-3.py-1.text-sm.text-secondary-foreground:not([data-testid])",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.session-reset",
+    "source": "The browser was restarted. Pages that were open, text typed into them and sign-ins from before are gone.",
+    "target": "浏览器已重启。此前打开的页面、其中输入的文字以及已有的登录状态均已丢失。",
+    "context": "Antigravity 2.38.0 实时浏览器视图浏览器重启提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-session-reset\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.session-reset-tile",
+    "source": "The browser session restarted; earlier tabs were closed.",
+    "target": "浏览器会话已重启；之前的标签页已关闭。",
+    "context": "Antigravity 2.38.0 实时浏览器分块视图浏览器重启提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"live-browser-session-reset\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tile-control",
+    "source": "You’re in control",
+    "target": "由你控制",
+    "context": "Antigravity 2.38.0 智能体面板浏览器分块的活动标签：用户已接管",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] span.agy-tile-activity",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tile-elsewhere",
+    "source": "Controlled elsewhere",
+    "target": "已在别处控制",
+    "context": "Antigravity 2.38.0 智能体面板浏览器分块的活动标签：被其他位置接管",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] span.agy-tile-activity",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tile-browsing",
+    "source": "Browsing…",
+    "target": "浏览中…",
+    "context": "Antigravity 2.38.0 智能体面板浏览器分块的活动标签",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] span.agy-tile-activity",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tile-starting",
+    "source": "Starting browser…",
+    "target": "正在启动浏览器…",
+    "context": "Antigravity 2.38.0 智能体面板浏览器分块的活动标签",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] span.agy-tile-activity",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.tile-typing",
+    "source": "typing…",
+    "target": "输入中…",
+    "context": "Antigravity 2.38.0 智能体面板电脑分块的输入活动标签",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] span.agy-tile-activity",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.pane-note-paused",
+    "source": "Agent paused — interact directly with the browser tab, then click Resume when done.",
+    "target": "智能体已暂停 — 请直接在浏览器标签页中操作，完成后点击“继续”。",
+    "context": "Antigravity 2.38.0 智能体面板接管浏览器标签页后的提示",
+    "scope": "generic",
+    "selector": "[data-agy-note] > span.flex-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.chip-unavailable-unsupported",
+    "source": "Live browser · The browser view is not available for this conversation",
+    "target": "实时浏览器 · 此会话暂无浏览器视图",
+    "context": "Antigravity 2.38.0 智能体面板顶部浏览器状态标签",
+    "scope": "generic",
+    "selector": "[data-agy-chip=\"browser:status:unavailable\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.chip-unavailable-stopped",
+    "source": "Live browser · The environment is not running",
+    "target": "实时浏览器 · 环境未在运行",
+    "context": "Antigravity 2.38.0 智能体面板顶部浏览器状态标签",
+    "scope": "generic",
+    "selector": "[data-agy-chip=\"browser:status:unavailable\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.chip-unavailable-not-started",
+    "source": "Live browser · The browser has not started yet",
+    "target": "实时浏览器 · 浏览器尚未启动",
+    "context": "Antigravity 2.38.0 智能体面板顶部浏览器状态标签",
+    "scope": "generic",
+    "selector": "[data-agy-chip=\"browser:status:unavailable\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.chip-browser-paused",
+    "source": "{0} · browser · paused",
+    "target": "{0} · 浏览器 · 已暂停",
+    "context": "Antigravity 2.38.0 智能体面板顶部浏览器智能体标签；智能体名称保持原值",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] [data-agy-chip^=\"browser:\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.chip-browser",
+    "source": "{0} · browser",
+    "target": "{0} · 浏览器",
+    "context": "Antigravity 2.38.0 智能体面板顶部浏览器智能体标签；智能体名称保持原值",
+    "scope": "generic",
+    "selector": "[data-agy-agents-pane] [data-agy-chip^=\"browser:\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.browser.live.cursor-pill",
+    "source": "{0}{1}{2}",
+    "target": "{0}{1}{2}",
+    "context": "Antigravity 2.38.0 智能体光标标签：名称后的操作意图与思考/等待状态，名称保持原值",
+    "scope": "generic",
+    "selector": "[data-agy-pill]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+?",
+      "1": "(?: · (?:press|select|typing|scroll ↕|pointer|looking))?",
+      "2": "(?: · thinking| · waiting for the pointer)?"
+    },
+    "captureMappings": {
+      "1": {
+        " · press": " · 点按",
+        " · select": " · 选择",
+        " · typing": " · 输入",
+        " · scroll ↕": " · 滚动 ↕",
+        " · pointer": " · 指向",
+        " · looking": " · 查看"
+      },
+      "2": {
+        " · thinking": " · 思考中",
+        " · waiting for the pointer": " · 等待指针"
+      }
+    },
+    "reviewed": true
+  }
+]

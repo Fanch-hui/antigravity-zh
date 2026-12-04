@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "v238.settings.api-keys-title",
+    "source": "API Keys",
+    "target": "API 密钥",
+    "context": "Antigravity 2.38.0 设置“模型”页 Gemini API 密钥分组标题",
+    "selector": "[data-testid=\"api-keys-section\"] h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-keys-subtitle-add",
+    "source": "Add",
+    "target": "添加",
+    "context": "Antigravity 2.38.0 设置 API 密钥分组说明：链接前的“Add ”文本节点",
+    "selector": "[data-testid=\"api-keys-section\"] div.leading-relaxed",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-keys-subtitle-link",
+    "source": "your Google AI Studio key",
+    "target": "你的 Google AI Studio 密钥",
+    "context": "Antigravity 2.38.0 设置 API 密钥分组说明中的 AI Studio 链接文字",
+    "selector": "[data-testid=\"api-keys-section\"] div.leading-relaxed a",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-label",
+    "source": "Gemini API Key",
+    "target": "Gemini API 密钥",
+    "context": "Antigravity 2.38.0 设置 Gemini API 密钥行标题，也是设置搜索结果项名称",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-input-aria",
+    "source": "Gemini API key",
+    "target": "Gemini API 密钥",
+    "context": "Antigravity 2.38.0 Gemini API 密钥输入框无障碍标签",
+    "selector": "[data-testid=\"gemini-api-key-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-input-placeholder",
+    "source": "Enter API key",
+    "target": "输入 API 密钥",
+    "context": "Antigravity 2.38.0 Gemini API 密钥输入框占位提示",
+    "selector": "[data-testid=\"gemini-api-key-input\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-show",
+    "source": "Show API key",
+    "target": "显示 API 密钥",
+    "context": "Antigravity 2.38.0 Gemini API 密钥显示开关无障碍标签",
+    "selector": "[data-testid=\"gemini-api-key-visibility-toggle\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-hide",
+    "source": "Hide API key",
+    "target": "隐藏 API 密钥",
+    "context": "Antigravity 2.38.0 Gemini API 密钥显示开关无障碍标签",
+    "selector": "[data-testid=\"gemini-api-key-visibility-toggle\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-delete",
+    "source": "Delete key",
+    "target": "删除密钥",
+    "context": "Antigravity 2.38.0 Gemini API 密钥删除按钮的无障碍标签与悬停标题",
+    "selector": "[data-testid=\"gemini-api-key-clear-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-saved-ending",
+    "source": "Saved Gemini API key ending in {0}",
+    "target": "已保存 Gemini API 密钥，末尾为 {0}",
+    "context": "Antigravity 2.38.0 Gemini API 密钥已保存时的读屏说明；密钥末位字符保持原值",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,64}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-saved",
+    "source": "Saved Gemini API key",
+    "target": "已保存 Gemini API 密钥",
+    "context": "Antigravity 2.38.0 Gemini API 密钥已保存时的读屏说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-restart",
+    "source": "Changes take effect after restarting {0}.",
+    "target": "更改将在重启 {0} 后生效。",
+    "context": "Antigravity 2.38.0 Gemini API 密钥更改后的重启提示；应用名为品牌变量，保持原值",
+    "selector": "[data-testid=\"api-keys-status-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,80}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-active",
+    "source": "Active",
+    "target": "已启用",
+    "context": "Antigravity 2.38.0 Gemini API 密钥生效状态徽标；服务端重启提示保持原文",
+    "selector": "[data-testid=\"api-keys-status-badge\"] > span:not([aria-hidden=\"true\"])",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-error-save",
+    "source": "Failed to save API key. Please try again.",
+    "target": "保存 API 密钥失败，请重试。",
+    "context": "Antigravity 2.38.0 Gemini API 密钥保存失败固定提示",
+    "selector": "[data-testid=\"gemini-api-key-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-error-reset",
+    "source": "Failed to reset API key. Please try again.",
+    "target": "重置 API 密钥失败，请重试。",
+    "context": "Antigravity 2.38.0 Gemini API 密钥重置失败固定提示",
+    "selector": "[data-testid=\"gemini-api-key-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-error-delete",
+    "source": "Failed to delete API key. Please try again.",
+    "target": "删除 API 密钥失败，请重试。",
+    "context": "Antigravity 2.38.0 Gemini API 密钥删除失败固定提示",
+    "selector": "[data-testid=\"gemini-api-key-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-error-status",
+    "source": "Gemini API key status is unavailable.",
+    "target": "Gemini API 密钥状态不可用。",
+    "context": "Antigravity 2.38.0 Gemini API 密钥状态查询接口缺失时的固定提示",
+    "selector": "[data-testid=\"gemini-api-key-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-announce-saved",
+    "source": "API key saved.",
+    "target": "API 密钥已保存。",
+    "context": "Antigravity 2.38.0 Gemini API 密钥保存后的读屏播报",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-announce-reset",
+    "source": "API key reset.",
+    "target": "API 密钥已重置。",
+    "context": "Antigravity 2.38.0 Gemini API 密钥重置后的读屏播报",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.api-key-announce-deleted",
+    "source": "API key deleted.",
+    "target": "API 密钥已删除。",
+    "context": "Antigravity 2.38.0 Gemini API 密钥删除后的读屏播报",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.resetting",
+    "source": "Resetting...",
+    "target": "正在重置...",
+    "context": "Antigravity 2.38.0 重置按钮进行中状态（API 密钥重置与储备重置确认）",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.model-menu-api-key-note",
+    "source": "Using your Gemini API key",
+    "target": "正在使用你的 Gemini API 密钥",
+    "context": "Antigravity 2.38.0 模型选择器底部说明：当前使用本地 Gemini API 密钥",
+    "selector": "[data-testid=\"model-selector-api-key-note\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.model-menu-manage-api-key",
+    "source": "Manage API Key",
+    "target": "管理 API 密钥",
+    "context": "Antigravity 2.38.0 模型选择器底部“管理 API 密钥”菜单项",
+    "selector": "[data-testid=\"model-selector-manage-api-key\"] span.flex-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.search-result-api-keys",
+    "source": "Models › API Keys",
+    "target": "模型 › API 密钥",
+    "context": "Antigravity 2.38.0 设置搜索结果项第二行：页面与分组名",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.search-result-api-keys-title",
+    "source": "Models › API Keys",
+    "target": "模型 › API 密钥",
+    "context": "Antigravity 2.38.0 设置搜索结果项第二行悬停标题",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.credential-hosts-hint",
+    "source": "At least one host is required (comma-separated). Leaving this empty does not allow all hosts.",
+    "target": "至少需要填写一个主机（以逗号分隔）。留空不代表允许所有主机。",
+    "context": "Antigravity 2.38.0 添加网络密钥弹窗“允许的主机”输入框下方说明（重点校审：权限范围）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-hosts-hint\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.credential-env-hint",
+    "source": "Your environment gets a fake placeholder value under this name. The proxy swaps in the real secret only on requests to allowed hosts.",
+    "target": "你的环境中，此名称下只会得到一个虚构的占位值。代理仅在向允许的主机发起请求时，才会替换为真实密钥。",
+    "context": "Antigravity 2.38.0 添加网络密钥弹窗“占位环境变量”输入框下方说明（重点校审：密钥安全）",
+    "scope": "dialog",
+    "selector": "[data-testid=\"credential-env-hint\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.hide-account-label",
+    "source": "Hide name and email",
+    "target": "隐藏姓名和邮箱",
+    "context": "Antigravity 2.38.0 设置“账号”页隐藏账号信息开关标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.hide-account-description",
+    "source": "Hide your name, email, and profile photo from the greeting, settings, and feedback screens.",
+    "target": "在问候语、设置和反馈页面中隐藏你的姓名、邮箱和头像。",
+    "context": "Antigravity 2.38.0 设置“账号”页隐藏账号信息开关说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.hide-account-email-hidden",
+    "source": "Hidden",
+    "target": "已隐藏",
+    "context": "Antigravity 2.38.0 设置“账号”页开启隐藏后邮箱行的占位说明",
+    "scope": "settings",
+    "selector": "span.text-sm.text-muted-foreground.whitespace-pre-wrap",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.seasonal-label",
+    "source": "Seasonal touches",
+    "target": "季节装饰",
+    "context": "Antigravity 2.38.0 设置“外观”页季节装饰开关标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.seasonal-description",
+    "source": "Small holiday details through Jan 1",
+    "target": "节日小装饰，持续到 1 月 1 日",
+    "context": "Antigravity 2.38.0 设置“外观”页季节装饰开关说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.seasonal-hide",
+    "source": "Hide Seasonal Touches",
+    "target": "隐藏季节装饰",
+    "context": "Antigravity 2.38.0 输入框上方雪景装饰的隐藏按钮、悬停提示与右键菜单项",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.seasonal-hide-snow",
+    "source": "Hide snow",
+    "target": "隐藏雪花",
+    "context": "Antigravity 2.38.0 输入框上方雪景装饰的隐藏按钮文字",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.connection-sign-in-remote",
+    "source": "Sign in to {0} (Remote)",
+    "target": "在远程登录 {0}",
+    "context": "Antigravity 2.38.0 插件连接卡片云端连接登录按钮无障碍标签；品牌变量默认值 Remote，插件名保持原值",
+    "selector": "[data-testid=\"plugin-connection-local\"] button, [data-testid=\"plugin-connection-cloud\"] button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.manage-scope-resources",
+    "source": "Manage {0} {1}.",
+    "target": "管理{0}{1}。",
+    "context": "Antigravity 2.38.0 项目自定义设置页固定说明；仅映射项目/工作区及资源/文件夹类型",
+    "scope": "settings",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?:project|workspace)",
+      "1": "(?:resources|folders)"
+    },
+    "captureMappings": {
+      "0": {
+        "project": "项目",
+        "workspace": "工作区"
+      },
+      "1": {
+        "resources": "资源",
+        "folders": "文件夹"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.ai-credits-note",
+    "source": "AI Credits are used when you've exceeded your model quota.",
+    "target": "超过模型配额后会使用 AI 点数。",
+    "context": "Antigravity 2.38.0 生成回复所用 AI 点数的悬停说明（无设置入口时的精简版）",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.context-title",
+    "source": "Context Window",
+    "target": "上下文窗口",
+    "context": "Antigravity 2.38.0 上下文用量弹层标题",
+    "selector": "[data-testid=\"context-usage-panel\"] > div.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.context-percent-used",
+    "source": "{0}% used",
+    "target": "已使用 {0}%",
+    "context": "Antigravity 2.38.0 上下文用量弹层百分比（数字与“% used”为两个文本节点）",
+    "selector": "[data-testid=\"context-usage-panel\"] > div.tabular-nums > span:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+(?:\\.\\d+)?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.context-tokens",
+    "source": "{0} of {1} tokens",
+    "target": "{0} / {1} tokens",
+    "context": "Antigravity 2.38.0 上下文用量弹层已用/总量（token 保留英文）",
+    "selector": "[data-testid=\"context-usage-panel\"] > div.tabular-nums > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+(?:\\.\\d+)?[KM]?",
+      "1": "\\d+(?:\\.\\d+)?[KM]?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.context-aria-full",
+    "source": "Context window {0}% full",
+    "target": "上下文窗口已满 {0}%",
+    "context": "Antigravity 2.38.0 输入框上下文用量按钮无障碍标签",
+    "selector": "[data-testid=\"context-usage-indicator\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.context-aria-compacted",
+    "source": "Context window about {0}% full, compacted since the last response",
+    "target": "上下文窗口约已满 {0}%，自上次回复后已压缩",
+    "context": "Antigravity 2.38.0 输入框上下文用量按钮无障碍标签（已压缩）",
+    "selector": "[data-testid=\"context-usage-indicator\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.delivery-queued-title",
+    "source": "Queued for delivery to the agent",
+    "target": "已排队，等待发送给智能体",
+    "context": "Antigravity 2.38.0 团队会话消息投递状态芯片悬停标题：排队中",
+    "selector": "[data-testid=\"session-delivery-chip\"][data-delivery-state=\"pending\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.delivery-queued",
+    "source": "Queued",
+    "target": "已排队",
+    "context": "Antigravity 2.38.0 团队会话消息投递状态芯片：排队中",
+    "selector": "[data-testid=\"session-delivery-chip\"][data-delivery-state=\"pending\"] > span:last-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.delivery-delivered",
+    "source": "Delivered to agent",
+    "target": "已送达智能体",
+    "context": "Antigravity 2.38.0 团队会话消息投递状态芯片：已送达（无障碍标签与悬停标题）",
+    "selector": "[data-testid=\"session-delivery-chip\"][data-delivery-state=\"delivered\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.delivery-failed-title",
+    "source": "Message delivery failed",
+    "target": "消息发送失败",
+    "context": "Antigravity 2.38.0 团队会话消息投递失败芯片悬停标题（无具体错误时）",
+    "selector": "[data-testid=\"session-delivery-chip\"][data-delivery-state=\"failed\"] span.inline-flex",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.delivery-failed",
+    "source": "Failed",
+    "target": "失败",
+    "context": "Antigravity 2.38.0 团队会话消息投递失败芯片",
+    "selector": "[data-testid=\"session-delivery-chip\"][data-delivery-state=\"failed\"] span.inline-flex > span:last-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.delivery-failed-reason",
+    "source": "Failed: {0}",
+    "target": "失败：{0}",
+    "context": "Antigravity 2.38.0 团队会话消息投递失败芯片；服务端错误原因保持原文",
+    "selector": "[data-testid=\"session-delivery-chip\"][data-delivery-state=\"failed\"] span.inline-flex > span:last-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.delivery-retrying",
+    "source": "Retrying…",
+    "target": "正在重试…",
+    "context": "Antigravity 2.38.0 团队会话消息投递失败后的重试按钮进行中状态",
+    "selector": "[data-testid=\"session-message-retry\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-badge-inherited",
+    "source": "Trusted (inherited)",
+    "target": "已信任（继承）",
+    "context": "Antigravity 2.38.0 项目文件夹信任徽标：由上级文件夹继承",
+    "selector": "[data-testid=\"folder-trust-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-badge-trusted",
+    "source": "Trusted",
+    "target": "已信任",
+    "context": "Antigravity 2.38.0 项目文件夹信任徽标",
+    "selector": "[data-testid=\"folder-trust-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-badge-untrusted",
+    "source": "Not trusted",
+    "target": "未信任",
+    "context": "Antigravity 2.38.0 项目文件夹信任徽标（重点校审：权限）",
+    "selector": "[data-testid=\"folder-trust-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-tooltip-through",
+    "source": "Trusted through {0}",
+    "target": "已通过 {0} 信任",
+    "context": "Antigravity 2.38.0 项目文件夹信任徽标悬停提示；上级文件夹路径保持原值",
+    "selector": "[role=\"tooltip\"] div.whitespace-pre-line",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,2000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-btn",
+    "source": "Trust",
+    "target": "信任",
+    "context": "Antigravity 2.38.0 项目文件夹行的“信任”按钮",
+    "selector": "[data-testid=\"folder-trust-btn\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.untrust-btn",
+    "source": "Untrust",
+    "target": "取消信任",
+    "context": "Antigravity 2.38.0 项目文件夹行的“取消信任”按钮",
+    "selector": "[data-testid=\"folder-untrust-btn\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-btn-aria",
+    "source": "Trust {0}",
+    "target": "信任 {0}",
+    "context": "Antigravity 2.38.0 项目文件夹行“信任”按钮无障碍标签；路径保持原值",
+    "selector": "[data-testid=\"folder-trust-btn\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.untrust-btn-aria",
+    "source": "Untrust {0}",
+    "target": "取消信任 {0}",
+    "context": "Antigravity 2.38.0 项目文件夹行“取消信任”按钮无障碍标签；路径保持原值",
+    "selector": "[data-testid=\"folder-untrust-btn\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-error-trust",
+    "source": "Couldn't trust this folder.",
+    "target": "无法信任此文件夹。",
+    "context": "Antigravity 2.38.0 项目文件夹信任失败提示",
+    "selector": "[data-testid=\"folder-trust-control\"] > span[role=\"alert\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-error-untrust",
+    "source": "Couldn't untrust this folder.",
+    "target": "无法取消信任此文件夹。",
+    "context": "Antigravity 2.38.0 项目文件夹取消信任失败提示",
+    "selector": "[data-testid=\"folder-trust-control\"] > span[role=\"alert\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-modal-title",
+    "source": "Trust folders in {0}?",
+    "target": "信任 {0} 中的文件夹？",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗标题；项目名保持原值（重点校审：权限）",
+    "scope": "dialog",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-modal-title-fallback",
+    "source": "Trust folders in this project?",
+    "target": "信任此项目中的文件夹？",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗标题（项目名缺失时的固定后备文案）",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-modal-body",
+    "source": "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.",
+    "target": "此项目处于受限模式，因为其中包含未受信任的文件夹。在其所有文件夹都获得信任之前，此项目的自定义配置（MCP 服务器、钩子、智能体、插件、环境变量）都会被阻止。",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗正文第一段（重点校审：权限）",
+    "selector": "[data-testid=\"workspace-trust-modal\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-modal-parents",
+    "source": "Trusting a folder also allows customizations in its parent folders, up to the root of its repository.",
+    "target": "信任某个文件夹时，也会允许其上级文件夹（直至所在仓库根目录）中的自定义配置。",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗正文第二段（重点校审：权限）",
+    "selector": "[data-testid=\"workspace-trust-modal\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-modal-next-message",
+    "source": "Trusting applies from your next message.",
+    "target": "信任将从你的下一条消息开始生效。",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗正文第三段（原文以空格开头）",
+    "selector": "[data-testid=\"workspace-trust-modal\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-banner-tooltip",
+    "source": "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.",
+    "target": "此项目处于受限模式，因为其中包含未受信任的文件夹。在其所有文件夹都获得信任之前，此项目的自定义配置（MCP 服务器、钩子、智能体、插件、环境变量）都会被阻止。",
+    "context": "Antigravity 2.38.0 输入框上方受限模式横幅的悬停说明（重点校审：权限）",
+    "selector": "[role=\"tooltip\"] div.max-w-xs",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-folders-aria",
+    "source": "Untrusted folders",
+    "target": "未受信任的文件夹",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗中文件夹列表的无障碍标签",
+    "selector": "[data-testid=\"workspace-trust-folder-list\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-stay-restricted",
+    "source": "Stay restricted",
+    "target": "保持受限",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗的“保持受限”按钮",
+    "selector": "[data-testid=\"workspace-trust-stay-restricted-btn\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-confirm",
+    "source": "Trust",
+    "target": "信任",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗与横幅的“信任”按钮",
+    "selector": "[data-testid=\"workspace-trust-confirm-btn\"], [data-testid=\"workspace-trust-banner-trust-btn\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-modal-error",
+    "source": "Couldn't trust these folders. Try again.",
+    "target": "无法信任这些文件夹，请重试。",
+    "context": "Antigravity 2.38.0 受限模式信任确认弹窗失败提示",
+    "selector": "[data-testid=\"workspace-trust-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-banner-text",
+    "source": "This project is in Restricted Mode",
+    "target": "此项目处于受限模式",
+    "context": "Antigravity 2.38.0 输入框上方受限模式横幅标题",
+    "selector": "[data-testid=\"workspace-trust-banner-text\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.trust-banner-error",
+    "source": "Couldn't trust this project. Try again.",
+    "target": "无法信任此项目，请重试。",
+    "context": "Antigravity 2.38.0 输入框上方受限模式横幅失败提示",
+    "selector": "[data-testid=\"workspace-trust-banner-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.instance-status-online",
+    "source": "Online",
+    "target": "在线",
+    "context": "Antigravity 2.38.0 远程控制实例列表项右侧的固定状态标签；实例名称保持原值",
+    "selector": "[data-testid^=\"instance-selector-item-\"] > div.shrink-0 > span.flex.items-center.gap-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"instance-selector-item-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.instance-status-idle",
+    "source": "Idle",
+    "target": "空闲",
+    "context": "Antigravity 2.38.0 远程控制实例列表项右侧的固定状态标签；实例名称保持原值",
+    "selector": "[data-testid^=\"instance-selector-item-\"] > div.shrink-0 > span.flex.items-center.gap-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"instance-selector-item-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.instance-status-offline",
+    "source": "Offline",
+    "target": "离线",
+    "context": "Antigravity 2.38.0 远程控制实例列表项右侧的固定状态标签；实例名称保持原值",
+    "selector": "[data-testid^=\"instance-selector-item-\"] > div.shrink-0 > span.flex.items-center.gap-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"instance-selector-item-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.instance-status-unknown",
+    "source": "Unknown",
+    "target": "未知",
+    "context": "Antigravity 2.38.0 远程控制实例列表项右侧的固定状态标签；实例名称保持原值",
+    "selector": "[data-testid^=\"instance-selector-item-\"] > div.shrink-0 > span.flex.items-center.gap-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"instance-selector-item-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.instance-status-connecting",
+    "source": "Connecting…",
+    "target": "正在连接…",
+    "context": "Antigravity 2.38.0 远程控制实例列表项右侧的固定状态标签；实例名称保持原值",
+    "selector": "[data-testid^=\"instance-selector-item-\"] > div.shrink-0 > span.flex.items-center.gap-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"instance-selector-item-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.instance-status-updaterequired",
+    "source": "Update required",
+    "target": "需要更新",
+    "context": "Antigravity 2.38.0 远程控制实例列表项右侧的固定状态标签；实例名称保持原值",
+    "selector": "[data-testid^=\"instance-selector-item-\"] > div.shrink-0 > span.flex.items-center.gap-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"instance-selector-item-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.instance-status-notresponding",
+    "source": "Not responding",
+    "target": "无响应",
+    "context": "Antigravity 2.38.0 远程控制实例列表项右侧的固定状态标签；实例名称保持原值",
+    "selector": "[data-testid^=\"instance-selector-item-\"] > div.shrink-0 > span.flex.items-center.gap-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid^=\"instance-selector-item-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.skill-folder-empty",
+    "source": "Skill folder name cannot be empty.",
+    "target": "技能文件夹名称不能为空。",
+    "context": "Antigravity 2.38.0 上传本地技能时的文件夹名称校验提示",
+    "selector": "[data-testid=\"customizations-action-error\"] span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.skill-folder-invalid",
+    "source": "Invalid skill folder name \"{0}\".",
+    "target": "技能文件夹名称“{0}”无效。",
+    "context": "Antigravity 2.38.0 上传本地技能时的文件夹名称校验提示；文件夹名保持原值",
+    "selector": "[data-testid=\"customizations-action-error\"] span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{0,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-title",
+    "source": "Banked Resets",
+    "target": "储备重置",
+    "context": "Antigravity 2.38.0 设置“模型”页储备重置分组标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-subtitle",
+    "source": "Refill your Gemini limits to 100%. The soonest-expiring reset is used first.",
+    "target": "将你的 Gemini 额度补满至 100%。会优先使用最先到期的重置。",
+    "context": "Antigravity 2.38.0 设置“模型”页储备重置分组说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-count",
+    "source": "{0} available",
+    "target": "{0} 次可用",
+    "context": "Antigravity 2.38.0 储备重置分组标题右侧的可用次数（数字与“ available”为两个文本节点）",
+    "selector": "[data-testid=\"banked-resets-count\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-note-full",
+    "source": "Your Gemini usage does not need a reset right now (all covered limits are already at 100%).",
+    "target": "你的 Gemini 用量目前无需重置（涵盖的额度均已为 100%）。",
+    "context": "Antigravity 2.38.0 储备重置不可用说明：额度已满",
+    "selector": "[data-testid=\"banked-resets-ineligible-note\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-note-family",
+    "source": "Only your Google One family plan manager can redeem banked resets.",
+    "target": "只有 Google One 家庭套餐的管理员才能兑换储备重置。",
+    "context": "Antigravity 2.38.0 储备重置不可用说明：仅家庭管理员可兑换（重点校审：权限）",
+    "selector": "[data-testid=\"banked-resets-ineligible-note\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-note-unavailable",
+    "source": "Banked resets cannot be used right now.",
+    "target": "目前无法使用储备重置。",
+    "context": "Antigravity 2.38.0 储备重置不可用说明：通用",
+    "selector": "[data-testid=\"banked-resets-ineligible-note\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-row-label",
+    "source": "Gemini quota reset",
+    "target": "Gemini 额度重置",
+    "context": "Antigravity 2.38.0 储备重置行的默认名称（服务端自带名称保持原文）",
+    "selector": "[data-testid^=\"banked-reset-row-\"] div.flex.min-w-0.items-center > span.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-row-left",
+    "source": "{0} left",
+    "target": "剩余 {0} 次",
+    "context": "Antigravity 2.38.0 储备重置行徽标：剩余次数",
+    "selector": "[data-testid^=\"banked-reset-row-\"] [data-testid=\"settings-row-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-row-expires",
+    "source": "· Expires {0} ({1}d left)",
+    "target": "· {0} 到期（剩余 {1} 天）",
+    "context": "Antigravity 2.38.0 储备重置行说明：到期日期与剩余天数；日期按系统语言格式化，保持原值",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,40}",
+      "1": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-short-1",
+    "source": "Gemini 5h",
+    "target": "Gemini 5 小时",
+    "context": "Antigravity 2.38.0 储备重置行说明：覆盖的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-short-2",
+    "source": "Gemini Daily",
+    "target": "Gemini 每日",
+    "context": "Antigravity 2.38.0 储备重置行说明：覆盖的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-short-3",
+    "source": "Gemini 5h + Daily",
+    "target": "Gemini 5 小时 + 每日",
+    "context": "Antigravity 2.38.0 储备重置行说明：覆盖的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-short-4",
+    "source": "Gemini Weekly",
+    "target": "Gemini 每周",
+    "context": "Antigravity 2.38.0 储备重置行说明：覆盖的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-short-5",
+    "source": "Gemini 5h + Weekly",
+    "target": "Gemini 5 小时 + 每周",
+    "context": "Antigravity 2.38.0 储备重置行说明：覆盖的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-short-6",
+    "source": "Gemini Daily + Weekly",
+    "target": "Gemini 每日 + 每周",
+    "context": "Antigravity 2.38.0 储备重置行说明：覆盖的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-short-7",
+    "source": "Gemini 5h + Daily + Weekly",
+    "target": "Gemini 5 小时 + 每日 + 每周",
+    "context": "Antigravity 2.38.0 储备重置行说明：覆盖的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-short-fallback",
+    "source": "Gemini limits",
+    "target": "Gemini 额度",
+    "context": "Antigravity 2.38.0 储备重置行说明：无法识别额度周期时的后备文案",
+    "selector": "[data-testid^=\"banked-reset-row-\"] span.whitespace-pre-wrap > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-use",
+    "source": "Use reset",
+    "target": "使用重置",
+    "context": "Antigravity 2.38.0 储备重置行的使用按钮",
+    "selector": "[data-testid^=\"banked-reset-claim-button-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-covered",
+    "source": "Covered by Banked Resets",
+    "target": "受储备重置覆盖",
+    "context": "Antigravity 2.38.0 模型额度分组标题旁的储备重置覆盖徽标",
+    "selector": "[data-testid=\"banked-resets-covered-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-title",
+    "source": "Use 1 banked reset?",
+    "target": "使用 1 次储备重置？",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗标题（重点校审：额度）",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-action",
+    "source": "Reset Gemini usage",
+    "target": "重置 Gemini 用量",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗的确认按钮",
+    "selector": "[data-testid=\"banked-reset-confirm-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-error",
+    "source": "Could not reset quota right now. Please try again in a moment.",
+    "target": "暂时无法重置额度，请稍后再试。",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗失败提示",
+    "selector": "[data-testid=\"banked-reset-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-warning",
+    "source": "You still have at least 20% quota remaining. Unused quota won't carry over.",
+    "target": "你仍有至少 20% 的额度。未使用的额度不会结转。",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗提醒：额度尚有富余（重点校审：额度）",
+    "selector": "[data-testid=\"banked-reset-quota-to-spare-warning\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-restore",
+    "source": "This will restore your",
+    "target": "这将把你的",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明第一段：强调节点前的文本",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-soonest",
+    "source": "back to 100% using your soonest-expiring banked reset (",
+    "target": "恢复到 100%，所用的是你最先到期的储备重置（",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：两个强调节点之间的文本（存在多个可用重置）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-only",
+    "source": "back to 100% using your banked reset (",
+    "target": "恢复到 100%，所用的是你的储备重置（",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：两个强调节点之间的文本（仅剩一个重置）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-expires",
+    "source": ", expires {0}). You will have",
+    "target": "，到期日 {0}）。使用后你将剩余",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：到期日期与后续文本；日期保持原值",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,40}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-no-expiry",
+    "source": "). You will have",
+    "target": "）。使用后你将剩余",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：无到期日期时的后续文本",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-after",
+    "source": "remaining afterwards.",
+    "target": "可用。",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明末尾文本",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-count-one",
+    "source": "1 banked reset",
+    "target": "1 次储备重置",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：剩余次数",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-count-many",
+    "source": "{0} banked resets",
+    "target": "{0} 次储备重置",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：剩余次数",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-count-none",
+    "source": "no banked resets",
+    "target": "0 次储备重置",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：已无剩余次数",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-confirm-reset-name",
+    "source": "Gemini quota reset",
+    "target": "Gemini 额度重置",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明中的默认重置名称",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-long-1",
+    "source": "Gemini 5-hour limit",
+    "target": "Gemini 5 小时额度",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：将被恢复的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-long-2",
+    "source": "Gemini daily limit",
+    "target": "Gemini 每日额度",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：将被恢复的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-long-3",
+    "source": "Gemini 5-hour and daily limits",
+    "target": "Gemini 5 小时和每日额度",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：将被恢复的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-long-4",
+    "source": "Gemini weekly limit",
+    "target": "Gemini 每周额度",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：将被恢复的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-long-5",
+    "source": "Gemini 5-hour and weekly limits",
+    "target": "Gemini 5 小时和每周额度",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：将被恢复的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-long-6",
+    "source": "Gemini daily and weekly limits",
+    "target": "Gemini 每日和每周额度",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：将被恢复的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-long-7",
+    "source": "Gemini 5-hour, daily and weekly limits",
+    "target": "Gemini 5 小时、每日和每周额度",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：将被恢复的 Gemini 额度周期（由系统按周期组合）",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-long-fallback",
+    "source": "Gemini limits",
+    "target": "Gemini 额度",
+    "context": "Antigravity 2.38.0 储备重置确认弹窗说明：无法识别额度周期时的后备文案",
+    "selector": "[data-testid=\"banked-reset-confirm-description\"] p.text-muted-foreground > span.text-foreground.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-redeemed-banner",
+    "source": "Redeemed {0}! {1} {2} back to 100%.",
+    "target": "已兑换 {0}！{1}{2}恢复到 100%。",
+    "context": "Antigravity 2.38.0 储备重置兑换成功横幅；名称与额度周期按固定组合映射",
+    "selector": "[data-testid=\"banked-reset-success-banner\"] > span:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n!]{1,200}",
+      "1": "[^\\r\\n]{1,150}?",
+      "2": "is|are"
+    },
+    "captureMappings": {
+      "0": {
+        "Gemini quota reset": "Gemini 额度重置"
+      },
+      "1": {
+        "Gemini 5-hour limit": "Gemini 5 小时额度",
+        "Gemini daily limit": "Gemini 每日额度",
+        "Gemini 5-hour and daily limits": "Gemini 5 小时和每日额度",
+        "Gemini weekly limit": "Gemini 每周额度",
+        "Gemini 5-hour and weekly limits": "Gemini 5 小时和每周额度",
+        "Gemini daily and weekly limits": "Gemini 每日和每周额度",
+        "Gemini 5-hour, daily and weekly limits": "Gemini 5 小时、每日和每周额度",
+        "Gemini limits": "Gemini 额度"
+      },
+      "2": {
+        "is": "已",
+        "are": "均已"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-redeemed-announce",
+    "source": "Redeemed {0}! {1} {2} back to 100%.",
+    "target": "已兑换 {0}！{1}{2}恢复到 100%。",
+    "context": "Antigravity 2.38.0 储备重置兑换成功的读屏播报",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n!]{1,200}",
+      "1": "[^\\r\\n]{1,150}?",
+      "2": "is|are"
+    },
+    "captureMappings": {
+      "0": {
+        "Gemini quota reset": "Gemini 额度重置"
+      },
+      "1": {
+        "Gemini 5-hour limit": "Gemini 5 小时额度",
+        "Gemini daily limit": "Gemini 每日额度",
+        "Gemini 5-hour and daily limits": "Gemini 5 小时和每日额度",
+        "Gemini weekly limit": "Gemini 每周额度",
+        "Gemini 5-hour and weekly limits": "Gemini 5 小时和每周额度",
+        "Gemini daily and weekly limits": "Gemini 每日和每周额度",
+        "Gemini 5-hour, daily and weekly limits": "Gemini 5 小时、每日和每周额度",
+        "Gemini limits": "Gemini 额度"
+      },
+      "2": {
+        "is": "已",
+        "are": "均已"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.banked-resetting-announce",
+    "source": "Resetting Gemini usage",
+    "target": "正在重置 Gemini 用量",
+    "context": "Antigravity 2.38.0 储备重置进行中的读屏播报",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-badge-one",
+    "source": "1 banked reset available",
+    "target": "1 次储备重置可用",
+    "context": "Antigravity 2.38.0 输入框上方额度提示卡徽标",
+    "selector": "[data-testid=\"input-box-notification-card-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-badge-many",
+    "source": "{0} banked resets available",
+    "target": "{0} 次储备重置可用",
+    "context": "Antigravity 2.38.0 输入框上方额度提示卡徽标",
+    "selector": "[data-testid=\"input-box-notification-card-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-hint-plain",
+    "source": "You have a banked reset — use it now to restore 100%.",
+    "target": "你有一次储备重置 — 现在使用即可恢复到 100%。",
+    "context": "Antigravity 2.38.0 输入框上方额度提示卡：无名称时的储备重置提示（三个文本节点合并匹配）",
+    "selector": "[data-testid=\"banked-reset-offer-hint\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-hint-named-prefix",
+    "source": "You have",
+    "target": "你有",
+    "context": "Antigravity 2.38.0 输入框上方额度提示卡：带名称提示中强调节点前的文本",
+    "selector": "[data-testid=\"banked-reset-offer-hint\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-hint-named-suffix",
+    "source": "— use it now to restore 100%.",
+    "target": "— 现在使用即可恢复到 100%。",
+    "context": "Antigravity 2.38.0 输入框上方额度提示卡：带名称提示中强调节点后的文本",
+    "selector": "[data-testid=\"banked-reset-offer-hint\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-action",
+    "source": "Use banked reset ({0} left)",
+    "target": "使用储备重置（剩余 {0} 次）",
+    "context": "Antigravity 2.38.0 输入框上方额度提示卡的主操作按钮",
+    "selector": "[data-testid=\"input-box-notification-card\"] button",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-claimed-title",
+    "source": "Gemini quota restored to 100%!",
+    "target": "Gemini 额度已恢复到 100%！",
+    "context": "Antigravity 2.38.0 储备重置兑换成功提示卡标题",
+    "selector": "[data-testid=\"input-box-notification-card\"] .flex.items-center.gap-1\\.5.min-w-0 > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-claimed-message",
+    "source": "Your banked reset was applied. You can continue your conversation immediately.",
+    "target": "已使用你的储备重置。你可以立即继续会话。",
+    "context": "Antigravity 2.38.0 储备重置兑换成功提示卡正文",
+    "selector": "[data-testid=\"input-box-notification-card\"] .flex.flex-col.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.settings.offer-claimed-announce",
+    "source": "Gemini quota restored to 100%! Your banked reset was applied.",
+    "target": "Gemini 额度已恢复到 100%！已使用你的储备重置。",
+    "context": "Antigravity 2.38.0 储备重置兑换成功的读屏播报",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  }
+]

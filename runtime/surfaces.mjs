@@ -79,6 +79,12 @@ const protectedSelectors = [
   '[data-testid^="location-cloud"] > span.flex.min-w-0.flex-col > span.truncate:not(.text-xs)',
   '[data-testid^="location-cloud"] > span.flex.min-w-0.flex-col > span.text-xs.text-muted-foreground:not(:has(> span.flex))',
   '[data-testid^="location-cloud"] > span.flex.min-w-0.flex-col > span.text-xs.text-muted-foreground > span.flex > span:first-child',
+  // 2.38 位置菜单的机器列表：远程机器名与不可用原因均为动态内容，仅放行本机固定标签。
+  '[data-testid="location-machine"]',
+  // 2.38 站点信息弹窗的 Chrome 个人资料选择器（名称为动态内容）与实时浏览器标签条/地址栏（智能体名称、页面标题与网址）。
+  '[data-testid="url-security-chrome-profile-select"]',
+  'body:has([data-testid="url-security-chrome-profile-select"][aria-expanded="true"]) [data-select-popup]',
+  '[data-testid="live-browser-tab"]', '[data-testid="live-browser-tab-address"]',
   '[data-testid="webview-download-filename"]',
   '[data-testid="browser-autocomplete-option"] .truncate.text-foreground.font-normal',
   '[data-testid="browser-autocomplete-option"]:not([data-suggestion-kind="search-web"]) .truncate.text-muted-foreground.font-normal',
@@ -222,10 +228,17 @@ const protectedSelectors = [
   '[data-testid="session-live-thinking-body"]',
   '[data-testid="session-live-thinking"]:not([data-status="running"])',
   '[data-testid="session-live-step"]',
+  // 2.38 电脑操控：设置页应用名称/标识符与最近使用行、授权卡片应用标识、敏感操作确认卡片的智能体自述、回执字段值和来源标签为动态内容。
+  '[data-testid="computer-app-policies"] span.flex.min-w-0.items-center.gap-2.font-medium > span.truncate',
+  '[data-testid="computer-app-policies"] span.block.truncate',
+  '[data-testid="computer-app-policy"]',
+  '[data-testid="computer-confirmation-agent"] > div.whitespace-pre-wrap',
+  '[data-testid="computer-confirmation-card"] > div.font-medium > span',
+  '[data-testid="computer-confirmation-card"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > div.flex.gap-1\\.5 > span.break-words',
   '[data-testid="model-selector-plan-name"]',
   '[data-testid="model-quota-plan-footer"] > span.flex-col > span:first-child'
 ].join(',');
-const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"]), [data-testid="inline-card"] [role="radiogroup"], [data-testid="inline-card"] [role="group"], [data-testid="subagent-permission-source"], [data-testid="plugin-sidebar-more-button"], [data-testid="image-strip-tile"], [data-testid="image-strip-viewer-thumbnail"], [data-testid="coordinator-worker-stop"], [data-testid="inline-card-dismiss"], [data-testid="permission-trigger-command"], [data-testid="plugin-permission-row"], [data-testid="plugin-permission-row"] button, [data-testid="plugin-permission-group"] button[aria-label], [data-testid="plugin-permission-default-row"], [data-testid="plugin-grant-card"], [data-testid^="sidebar-agent-row-"], [data-testid^="filter-custom-"], [data-testid^="trigger-cel-self-"], [data-testid^="dictation-language-pill-"] button';
+const protectedAttributeSelectors = '[data-testid^="accumulated-item-"], [data-testid="background-task-row"], [data-testid="webview-download-open"], [data-testid="running-group"], [data-testid="running-row-stop"], [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]), [data-testid="customizations-marketplace"] section.flex.flex-col.gap-3:not([data-testid="marketplace-bundles-shelf"]) > div.flex.justify-start > button, [data-testid="featured-carousel-description"], [data-testid="featured-carousel"] .agy-spotlight-panel p, [data-testid="conversation-navigator-group-card-header"] > span[data-titled="true"], [data-testid="permission-download-details"] dd, [data-testid="ssh-host-project-item"] > span.truncate, [data-testid="branch-repo-label"] > span.truncate, [data-testid^="trigger-cel-token-"], [data-testid^="trigger-cel-snippet-"], [data-testid^="trigger-cel-enum-"]:not([data-testid^="trigger-cel-enum-more-"]), [data-testid="inline-card"] [role="radiogroup"], [data-testid="inline-card"] [role="group"], [data-testid="subagent-permission-source"], [data-testid="plugin-sidebar-more-button"], [data-testid="image-strip-tile"], [data-testid="image-strip-viewer-thumbnail"], [data-testid="coordinator-worker-stop"], [data-testid="inline-card-dismiss"], [data-testid="permission-trigger-command"], [data-testid="plugin-permission-row"], [data-testid="plugin-permission-row"] button, [data-testid="plugin-permission-group"] button[aria-label], [data-testid="plugin-permission-default-row"], [data-testid="plugin-grant-card"], [data-testid^="sidebar-agent-row-"], [data-testid^="filter-custom-"], [data-testid^="trigger-cel-self-"], [data-testid^="dictation-language-pill-"] button, [data-testid="live-browser-tab"], [data-testid="live-browser-tab-address"]';
 const settingsSelector = '.max-w-2xl.mx-auto.flex-col.gap-4, [id^="dropdown-label-"], [id^="dropdown-description-"], [id^="dropdown-value-"], [data-testid^="settings-nav-item-"], [data-testid="settings-search-results"]';
 const scopes = {
   settings: settingsSelector,
@@ -355,6 +368,8 @@ const contentBoundaries = [
   { owner: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', selector: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', kind: 'text' },
   { owner: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', selector: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"] > [data-testid="automation-schedule-value"]', kind: 'text', equivalentTo: '[data-testid="automation-schedule-value"] span.text-sm.leading-5.text-foreground, button[data-testid="automation-schedule-value"]' },
   { owner: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', selector: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"] > [data-testid="automation-schedule-value"]', kind: 'text', equivalentTo: '[data-testid="automation-schedule-value"] span.leading-5.text-foreground, button[data-testid="automation-schedule-value"]' },
+  // 2.38 自动化句子末尾的"在同一会话中"内联链接为固定文案。
+  { owner: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"]', selector: '[data-testid="sidecar-detail"] [data-testid="automation-settings"] > p.m-0.leading-7.text-secondary-foreground[class~="text-[15px]"] > [data-testid="automation-conversation-mode-value"]', kind: 'text' },
   { owner: '[data-testid="conversation-navigator-card"] > span.line-clamp-2', selector: '[data-testid="conversation-navigator-card"] > span.line-clamp-2 > span.text-muted-foreground', kind: 'text' },
   { owner: '[data-testid="selected-agent-chip"] > span.truncate', selector: '[data-testid="selected-agent-chip"] > span.truncate > span.sr-only', kind: 'text' },
   { owner: '[role="radiogroup"][aria-label="Available licenses"]', selector: '[role="radiogroup"][aria-label="Available licenses"] span.text-muted-foreground', kind: 'text' },
@@ -387,8 +402,25 @@ const contentBoundaries = [
   { owner: '[data-testid="model-selector-plan-name"]', selector: '[data-testid="model-selector-plan-name"]', kind: 'text' },
   { owner: '[data-testid="model-quota-plan-footer"] > span.flex-col > span:first-child', selector: '[data-testid="model-quota-plan-footer"] > span.flex-col > span:first-child', kind: 'text' },
   { owner: '[data-testid="model-selector-panel"] span.truncate.text-left', selector: '[data-testid="model-selector-upgrade-for-access"] > span.truncate.text-left', kind: 'text' },
+  // 2.38 电脑操控：最近使用行的固定文案、授权卡片应用标识后的验证来源、确认回执“操作”字段的类别前缀。
+  { owner: '[data-testid="computer-app-policies"] span.block.truncate', selector: '[data-testid="computer-app-policies"] span.block.truncate', kind: 'text' },
+  { owner: '[data-testid="computer-app-policy"]', selector: '[data-testid="computer-app-policy"] > span.shrink-0', kind: 'text' },
+  { owner: '[data-testid="computer-confirmation-card"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid="computer-confirmation-crop"]) + div.flex.gap-1\\.5 > span.break-words', selector: '[data-testid="computer-confirmation-card"] > div.flex.flex-col.gap-1.rounded-lg.border.p-2 > :is(div.font-medium, img[data-testid="computer-confirmation-crop"]) + div.flex.gap-1\\.5 > span.break-words', kind: 'text' },
   { owner: '[data-testid="location-selector-trigger"] > span.truncate', selector: '[data-testid="location-selector-trigger"] > span.truncate', kind: 'text' },
   { owner: '[data-testid="location-local"] span.flex.items-baseline.min-w-0 > span.truncate', selector: '[data-testid="location-local"] span.flex.items-baseline.min-w-0 > span.truncate', kind: 'text' },
+  { owner: '[data-testid="location-machine"]', selector: '[data-testid="location-machine"][data-location-id="local"]:not(:has(> span.flex.min-w-0.flex-col))', kind: 'text' },
+  // 2.38 自动化页流水线卡片：模型名后追加的固定运行位置与会话方式后缀。
+  { owner: '[data-testid="automation-model-value"] span.leading-5.text-foreground', selector: '[data-testid="automation-settings"] > [data-testid="automation-settings-edit"] > [data-testid="automation-model-value"] span.leading-5.text-foreground', kind: 'text' },
+  // 2.38 远程控制实例列表项：实例名称为动态内容，仅放行右侧固定的状态标签。
+  { owner: '[data-testid^="instance-selector-item-"]', selector: '[data-testid^="instance-selector-item-"] > div.shrink-0 > span.flex.items-center.gap-1', kind: 'text' },
+  // 2.38 站点信息弹窗 Chrome 导入：固定提示位于 span.text-secondary-foreground.leading-relaxed / span.text-error 受保护叶节点内。
+  { owner: '[data-testid="url-security-chrome-import-excluded"]', selector: '[data-testid="url-security-chrome-import-excluded"]', kind: 'text' },
+  { owner: '[data-testid="url-security-chrome-import-error"]', selector: '[data-testid="url-security-chrome-import-error"]', kind: 'text' },
+  { owner: '[data-testid="url-security-chrome-import-outcome-error"]', selector: '[data-testid="url-security-chrome-import-outcome-error"]', kind: 'text' },
+  { owner: '[data-testid="url-security-chrome-import-remote-debugging"] > span.text-secondary-foreground.leading-relaxed', selector: '[data-testid="url-security-chrome-import-remote-debugging"] > span.text-secondary-foreground.leading-relaxed', kind: 'text' },
+  // 2.38 实时浏览器标签条与地址栏：仅放行未命名智能体的默认名称与无标题页面的默认标题。
+  { owner: '[data-testid="live-browser-tab"]', selector: '[data-testid="live-browser-tab"] > span.truncate.font-medium', kind: 'text' },
+  { owner: '[data-testid="live-browser-tab-address"]', selector: '[data-testid="live-browser-tab-address"] > span.font-medium', kind: 'text' },
 ];
 const tooltipAttributes = '.pdf-sdk-root.jetski-pdf-viewer-host [data-testid="pdf-floating-toolbar"] button';
 

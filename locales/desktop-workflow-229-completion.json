@@ -582,7 +582,7 @@
     "target": "正在加载 {0}",
     "context": "Antigravity 2.29.0 会话、自动化和项目选择器固定控件",
     "scope": "generic",
-    "selector": "[data-testid=\"mcp-app-pane-loading\"] > span.animate-shimmer-text, [data-testid=\"mcp-app-pane-loading\"] > span.animate-shimmer-text > span.shimmer-text-mask > span.shimmer-text-content",
+    "selector": "[data-testid=\"mcp-app-pane-loading\"] > span.animate-shimmer-text, [data-testid=\"mcp-app-pane-loading\"] > span.animate-shimmer-text > span.shimmer-text-mask span.shimmer-text-content",
     "selectorMode": "self",
     "kind": "text",
     "reviewed": true,

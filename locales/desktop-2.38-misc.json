@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "v238.misc.offline.toast-title",
+    "source": "{0} is offline",
+    "target": "{0} 已离线",
+    "context": "Antigravity 2.38.0 会话所在机器离线时的通知标题，机器名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"conversation-location-offline\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.toast-message",
+    "source": "You can open its conversations when it reconnects.",
+    "target": "重新连接后即可打开其会话。",
+    "context": "Antigravity 2.38.0 会话所在机器离线时的通知说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"conversation-location-offline\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.read-only-message",
+    "source": "This conversation isn't available here right now.",
+    "target": "此会话当前无法在此处使用。",
+    "context": "Antigravity 2.38.0 只读会话操作被拒绝时的通知说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-read-only\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.send-disabled-title",
+    "source": "This conversation isn't available here right now.",
+    "target": "此会话当前无法在此处使用。",
+    "context": "Antigravity 2.38.0 发送被禁用时的通知标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.models-loading-title",
+    "source": "The models of this machine are still loading.",
+    "target": "该电脑的模型仍在加载中。",
+    "context": "Antigravity 2.38.0 发送被禁用时的通知标题：目标机器模型尚在加载",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.models-loading-tooltip",
+    "source": "The models of this machine are still loading.",
+    "target": "该电脑的模型仍在加载中。",
+    "context": "Antigravity 2.38.0 发送按钮被禁用时的悬停提示：目标机器模型尚在加载",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.read-only-tooltip",
+    "source": "This conversation isn't available here right now.",
+    "target": "此会话当前无法在此处使用。",
+    "context": "Antigravity 2.38.0 发送按钮被禁用时的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.read-only-title",
+    "source": "Couldn't {0} conversation",
+    "target": "无法对会话执行“{0}”操作",
+    "context": "Antigravity 2.38.0 只读会话操作被拒绝的通知标题，覆盖 2.38 新增的操作名",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-read-only\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "pin|unpin|archive|restore|mark as unread|move|set permissions for|rename|delete|stop|respond to|revert"
+    },
+    "captureMappings": {
+      "0": {
+        "pin": "置顶",
+        "unpin": "取消置顶",
+        "archive": "归档",
+        "restore": "恢复",
+        "mark as unread": "标记为未读",
+        "move": "移动",
+        "set permissions for": "设置权限",
+        "rename": "重命名",
+        "delete": "删除",
+        "stop": "停止",
+        "respond to": "回复",
+        "revert": "撤销"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.project-suffix",
+    "source": "· Offline",
+    "target": "· 离线",
+    "context": "Antigravity 2.38.0 侧栏项目标题后缀：所属机器离线",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-header\"] span.truncate > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.offline.project-aria",
+    "source": "{0}, Offline",
+    "target": "{0}, 离线",
+    "context": "Antigravity 2.38.0 侧栏项目标题按钮的无障碍名称：所属机器离线，项目名与机器名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-header\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-permission",
+    "source": "Permission was denied. Allow microphone access in your browser or system settings and try again.",
+    "target": "权限被拒绝。请在浏览器或系统设置中允许访问麦克风，然后重试。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-no-device",
+    "source": "No microphone was found. Connect or enable an audio input device and try again.",
+    "target": "未找到麦克风。请连接或启用音频输入设备后重试。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-capture",
+    "source": "Could not access your microphone. Make sure no other app is using it and try again.",
+    "target": "无法访问麦克风。请确认没有其他应用正在占用，然后重试。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-session",
+    "source": "Your sign-in session expired. Sign in again to use voice dictation.",
+    "target": "登录会话已过期。请重新登录后再使用语音输入。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-busy",
+    "source": "Voice dictation is temporarily busy or another session is active. Close other dictation sessions or try again in a moment.",
+    "target": "语音输入暂时繁忙，或另有会话正在使用。请关闭其他语音输入会话，或稍后重试。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-unavailable",
+    "source": "Voice dictation is unavailable right now. Check your permissions or try again later.",
+    "target": "语音输入当前不可用。请检查权限，或稍后重试。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-timeout",
+    "source": "Voice dictation timed out. Please try again.",
+    "target": "语音输入已超时，请重试。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-network",
+    "source": "Voice dictation lost connection. Check your network and try again.",
+    "target": "语音输入连接中断。请检查网络后重试。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-failed",
+    "source": "Voice dictation failed. Please try again.",
+    "target": "语音输入失败，请重试。",
+    "context": "Antigravity 2.38.0 语音输入错误说明（输入框上方错误卡片与聊天输入框错误条）",
+    "scope": "generic",
+    "selector": "div.text-foreground > div.break-words[class~=\"pt-1.5\"], [data-testid=\"chat-composer-dictation-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-title",
+    "source": "Voice dictation error",
+    "target": "语音输入出错",
+    "context": "Antigravity 2.38.0 输入框上方语音输入错误卡片标题",
+    "scope": "generic",
+    "selector": "div.flex.items-center.select-none.overflow-hidden.text-ellipsis.whitespace-nowrap.font-medium > span.overflow-hidden.text-ellipsis",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.error-dismiss",
+    "source": "Dismiss voice dictation error",
+    "target": "关闭语音输入错误提示",
+    "context": "Antigravity 2.38.0 聊天输入框语音输入错误条关闭按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-composer-dictation-error-dismiss\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.finalizing-status",
+    "source": "Finalizing transcription…",
+    "target": "正在完成转写…",
+    "context": "Antigravity 2.38.0 语音输入收尾状态的屏幕阅读器文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"chat-composer-dictation-finalizing\"] > span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.dictation.finalizing-tooltip",
+    "source": "Finalizing…",
+    "target": "正在完成…",
+    "context": "Antigravity 2.38.0 语音输入收尾状态图标的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.settings.send-after-tool-call",
+    "source": "Send after the current tool call.",
+    "target": "在当前工具调用结束后发送。",
+    "context": "Antigravity 2.38.0 设置：排队消息“立即发送”选项的说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.sidebar.personal-agents",
+    "source": "Personal Agents",
+    "target": "个人智能体",
+    "context": "Antigravity 2.38.0 侧栏个人智能体分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"section-header\"][data-title=\"Personal Agents\"] span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.sidebar.team-agents",
+    "source": "Team Agents",
+    "target": "团队智能体",
+    "context": "Antigravity 2.38.0 侧栏团队智能体分区标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"section-header\"][data-title=\"Team Agents\"] span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.sidebar.filter-workspaces",
+    "source": "Filter workspaces",
+    "target": "筛选工作区",
+    "context": "Antigravity 2.38.0 侧栏筛选按钮的无障碍名称与悬停提示（工作区命名）",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.sidebar.filter-projects",
+    "source": "Filter projects",
+    "target": "筛选项目",
+    "context": "Antigravity 2.38.0 侧栏筛选按钮的无障碍名称与悬停提示（项目命名）",
+    "scope": "generic",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.sidebar.filter-workspaces-tooltip",
+    "source": "Filter workspaces",
+    "target": "筛选工作区",
+    "context": "Antigravity 2.38.0 侧栏筛选按钮的悬停提示（工作区命名）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.sidebar.filter-projects-tooltip",
+    "source": "Filter projects",
+    "target": "筛选项目",
+    "context": "Antigravity 2.38.0 侧栏筛选按钮的悬停提示（项目命名）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.changed-files.show-more",
+    "source": "Show {0} more",
+    "target": "再显示 {0} 个文件",
+    "context": "Antigravity 2.38.0 已更改文件列表的展开按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"changed-files-show-more\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9][0-9,]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.changed-files.show-more-remaining",
+    "source": "Show {0} more ({1} remaining)",
+    "target": "再显示 {0} 个文件（剩余 {1} 个）",
+    "context": "Antigravity 2.38.0 已更改文件列表的分批展开按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"changed-files-show-more\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9][0-9,]*",
+      "1": "[0-9][0-9,]*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.mobile.navigation-stack",
+    "source": "Navigation stack",
+    "target": "导航层级",
+    "context": "Antigravity 2.38.0 移动布局层级跳转面板的标题与无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"mobile-layer-jump-sheet\"] > nav > div.text-sm.font-medium.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.mobile.navigation-stack-aria",
+    "source": "Navigation stack",
+    "target": "导航层级",
+    "context": "Antigravity 2.38.0 移动布局层级跳转面板的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"mobile-layer-jump-sheet\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.mobile.quick-switch",
+    "source": "Quick switch",
+    "target": "快速切换",
+    "context": "Antigravity 2.38.0 移动布局层级跳转面板的快速切换分组标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"mobile-layer-jump-sheet\"] > nav > div.text-sm.font-medium.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-misheard-me",
+    "source": "Misheard me",
+    "target": "听错了我的话",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-made-things-up",
+    "source": "Made things up",
+    "target": "编造内容",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-too-wordy",
+    "source": "Too wordy",
+    "target": "太啰嗦",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-too-slow",
+    "source": "Too slow",
+    "target": "太慢",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-didn-t-do-it",
+    "source": "Didn't do it",
+    "target": "没有完成",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-call-dropped",
+    "source": "Call dropped",
+    "target": "通话中断",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-cut-me-off",
+    "source": "Cut me off",
+    "target": "打断了我",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-got-it-done",
+    "source": "Got it done",
+    "target": "完成了任务",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-clear-answers",
+    "source": "Clear answers",
+    "target": "回答清晰",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-understood-me",
+    "source": "Understood me",
+    "target": "理解了我",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-accurate",
+    "source": "Accurate",
+    "target": "准确",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-natural-voice",
+    "source": "Natural voice",
+    "target": "声音自然",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.chip-fast-replies",
+    "source": "Fast replies",
+    "target": "回复迅速",
+    "context": "Antigravity 2.38.0 语音通话评分详情的反馈标签按钮",
+    "scope": "generic",
+    "selector": "[data-testid^=\"voice-call-feedback-chip-\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.rate",
+    "source": "Rate call",
+    "target": "评价通话",
+    "context": "Antigravity 2.38.0 语音通话评分条标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback\"] span.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.good-aria",
+    "source": "Good voice call",
+    "target": "通话良好",
+    "context": "Antigravity 2.38.0 语音通话评分点赞按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback-up\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.bad-aria",
+    "source": "Bad voice call",
+    "target": "通话不佳",
+    "context": "Antigravity 2.38.0 语音通话评分点踩按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback-down\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.text-aria",
+    "source": "Additional voice call feedback",
+    "target": "补充通话反馈",
+    "context": "Antigravity 2.38.0 语音通话评分补充反馈输入框的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback-text\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.placeholder-up",
+    "source": "What did you like about this call? (optional)",
+    "target": "你喜欢这次通话的哪些方面？（可选）",
+    "context": "Antigravity 2.38.0 语音通话评分好评补充反馈占位符",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback-text\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.placeholder-down",
+    "source": "Tell us anything else here (optional)",
+    "target": "还有什么想告诉我们的？请在此填写（可选）",
+    "context": "Antigravity 2.38.0 语音通话评分差评补充反馈占位符",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback-text\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.prompt-up",
+    "source": "What did you like? Select any that apply (optional).",
+    "target": "哪些方面你比较满意？可多选（可选）。",
+    "context": "Antigravity 2.38.0 语音通话评分好评详情标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback-details\"] > div.font-semibold",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.prompt-down",
+    "source": "What was off? Select any that apply (optional).",
+    "target": "哪些方面有问题？可多选（可选）。",
+    "context": "Antigravity 2.38.0 语音通话评分差评详情标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback-details\"] > div.font-semibold",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.voice-call.thanks",
+    "source": "Thanks for the feedback",
+    "target": "感谢你的反馈",
+    "context": "Antigravity 2.38.0 语音通话评分提交后的感谢文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-feedback-thanks\"] > span, #a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.customizations.new-conversations-hint",
+    "source": "Available in new conversations",
+    "target": "在新会话中可用",
+    "context": "Antigravity 2.38.0 插件详情与市场的新会话生效提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"remote-new-conversation-hint\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.customizations.added-new-conversations-hint",
+    "source": "Added customizations are available in new conversations",
+    "target": "已添加的自定义配置将在新会话中可用",
+    "context": "Antigravity 2.38.0 市场顶部的新会话生效提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"remote-new-conversation-hint\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.users.under-1k",
+    "source": "<1K users",
+    "target": "<1K 位用户",
+    "context": "Antigravity 2.38.0 插件详情的用户数标签（低于一千）",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail-user-count\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.users.fewer-than-1000",
+    "source": "Fewer than 1,000 users",
+    "target": "不足 1,000 位用户",
+    "context": "Antigravity 2.38.0 插件用户数的屏幕阅读器文字与悬停提示",
+    "scope": "generic",
+    "selector": "[data-testid$=\"user-count\"] + span.sr-only, [role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.users.count",
+    "source": "{0} users",
+    "target": "{0} 位用户",
+    "context": "Antigravity 2.38.0 插件用户数标签、屏幕阅读器文字与悬停提示，数字保持原样",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-detail-user-count\"], [data-testid$=\"user-count\"] + span.sr-only, [role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9][0-9.,]*[KMBT]?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.users.one",
+    "source": "1 user",
+    "target": "1 位用户",
+    "context": "Antigravity 2.38.0 插件用户数的屏幕阅读器文字与悬停提示（单数）",
+    "scope": "generic",
+    "selector": "[data-testid$=\"user-count\"] + span.sr-only, [role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.plugin-panel.load-one",
+    "source": "Could not load the plugin panel.",
+    "target": "无法加载插件面板。",
+    "context": "Antigravity 2.38.0 插件面板加载失败提示",
+    "scope": "generic",
+    "selector": "div[role=\"alert\"] > div:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.plugin-panel.load-many",
+    "source": "Could not load plugin panels.",
+    "target": "无法加载插件面板。",
+    "context": "Antigravity 2.38.0 插件面板列表加载失败提示",
+    "scope": "generic",
+    "selector": "div[role=\"alert\"] > div:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.plugin-panel.unavailable",
+    "source": "Plugin panel is unavailable.",
+    "target": "插件面板不可用。",
+    "context": "Antigravity 2.38.0 插件面板不可用提示",
+    "scope": "generic",
+    "selector": "div[role=\"alert\"] > div:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.plugin-panel.start-failed",
+    "source": "Could not start the plugin panel.",
+    "target": "无法启动插件面板。",
+    "context": "Antigravity 2.38.0 插件面板启动失败提示",
+    "scope": "generic",
+    "selector": "div[role=\"alert\"] > div:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.plugin-panel.stopped",
+    "source": "Plugin panel is stopped.",
+    "target": "插件面板已停止。",
+    "context": "Antigravity 2.38.0 插件面板停止状态提示",
+    "scope": "generic",
+    "selector": "div.p-4.text-muted-foreground.flex.flex-col.gap-2 > div:first-child",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.plugin-panel.submenu-error",
+    "source": "Could not load plugin panels",
+    "target": "无法加载插件面板",
+    "context": "Antigravity 2.38.0 扩展子菜单中的插件面板加载失败提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugins-submenu-error\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.delete-remote",
+    "source": "Delete ? This removes it from your remote personal skills.",
+    "target": "确定删除此技能吗？这会将其从远程个人技能中移除：",
+    "context": "Antigravity 2.38.0 删除远程个人技能确认弹窗混合节点提示",
+    "scope": "dialog",
+    "selector": "[data-testid=\"delete-skill-modal\"] > div.text-secondary-foreground.mb-3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.delete-remote-warning",
+    "source": "Re-upload the folder if you want it back.",
+    "target": "如果想找回，请重新上传该文件夹。",
+    "context": "Antigravity 2.38.0 删除远程个人技能确认弹窗的不可撤销说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"delete-skill-permanent-warning\"] span",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.replace-title",
+    "source": "Replace Skill",
+    "target": "替换技能",
+    "context": "Antigravity 2.38.0 上传同名个人技能时的替换确认弹窗标题",
+    "scope": "dialog",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.replace-body",
+    "source": "A personal skill named  already exists. Replace it with the selected folder?",
+    "target": "已存在同名的个人技能，是否用所选文件夹替换？技能名称：",
+    "context": "Antigravity 2.38.0 替换个人技能确认弹窗混合节点提示，技能名称保留在末尾",
+    "scope": "dialog",
+    "selector": "[data-testid=\"replace-skill-modal\"] > div.text-secondary-foreground.mb-4",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.replace-confirm",
+    "source": "Replace",
+    "target": "替换",
+    "context": "Antigravity 2.38.0 替换个人技能确认按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"confirm-replace-skill\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.upload-to-remote",
+    "source": "Upload to Remote",
+    "target": "上传到远程",
+    "context": "Antigravity 2.38.0 技能行更多操作菜单项",
+    "scope": "menu",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.available-local-aria",
+    "source": "Available Locally",
+    "target": "本地可用",
+    "context": "Antigravity 2.38.0 技能行本地可用图标的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"skill-location-local\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.available-remote-aria",
+    "source": "Available in Remote",
+    "target": "远程可用",
+    "context": "Antigravity 2.38.0 技能行远程可用图标的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"skill-location-remote\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.available-local-tooltip",
+    "source": "Available Locally",
+    "target": "本地可用",
+    "context": "Antigravity 2.38.0 技能行本地可用图标的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.available-remote-tooltip",
+    "source": "Available in Remote",
+    "target": "远程可用",
+    "context": "Antigravity 2.38.0 技能行远程可用图标的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.upload-aria",
+    "source": "Upload {0} to Remote",
+    "target": "将 {0} 上传到远程",
+    "context": "Antigravity 2.38.0 技能行上传按钮的无障碍名称，技能名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"upload-local-skill-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.upload",
+    "source": "Upload",
+    "target": "上传",
+    "context": "Antigravity 2.38.0 技能行上传按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"upload-local-skill-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.uploading",
+    "source": "Uploading...",
+    "target": "正在上传…",
+    "context": "Antigravity 2.38.0 技能上传中的按钮状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"upload-local-skill-button\"], [data-testid=\"upload-all-local-skills-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.upload-all",
+    "source": "Upload all local ({0})",
+    "target": "上传全部本地技能（{0}）",
+    "context": "Antigravity 2.38.0 技能列表批量上传本地技能按钮，数量保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"upload-all-local-skills-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.add-aria",
+    "source": "Add Skill",
+    "target": "添加技能",
+    "context": "Antigravity 2.38.0 技能列表添加技能按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"add-skill-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.add-tooltip",
+    "source": "Add Skill",
+    "target": "添加技能",
+    "context": "Antigravity 2.38.0 技能列表添加技能按钮的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.skills.uploading-row",
+    "source": "Uploading ...",
+    "target": "正在上传技能：",
+    "context": "Antigravity 2.38.0 技能上传进度行：中间的技能名保留在末尾",
+    "scope": "generic",
+    "selector": "[data-testid=\"uploading-skill-row\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.connect-hint",
+    "source": "Enter your {0} to connect an account.",
+    "target": "要连接账号，请输入你的{0}。",
+    "context": "Antigravity 2.38.0 插件详情的动态 OAuth 连接提示，{0} 为服务器地址或主机名",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "server hostname|server URL"
+    },
+    "captureMappings": {
+      "0": {
+        "server hostname": "服务器主机名",
+        "server URL": "服务器 URL"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.reconnect-hint",
+    "source": "Your connection expired. Enter your {0} to reconnect.",
+    "target": "连接已过期。要重新连接，请输入你的{0}。",
+    "context": "Antigravity 2.38.0 插件详情的动态 OAuth 重新连接提示，{0} 为服务器地址或主机名",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"plugin-detail\"], [role=\"dialog\"]) .p-3.rounded-md.border.text-foreground.flex.items-center.justify-between > .flex.items-center.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "server hostname|server URL"
+    },
+    "captureMappings": {
+      "0": {
+        "server hostname": "服务器主机名",
+        "server URL": "服务器 URL"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.continue-description",
+    "source": "Enter your {0} to continue to OAuth sign-in.",
+    "target": "要继续 OAuth 登录，请输入你的{0}。",
+    "context": "Antigravity 2.38.0 动态 OAuth 配置弹窗说明，{0} 为服务器地址或主机名",
+    "scope": "dialog",
+    "selector": "[data-testid=\"mcp-config-modal\"] > div.text-secondary-foreground.text-sm.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "server hostname|server URL"
+    },
+    "captureMappings": {
+      "0": {
+        "server hostname": "服务器主机名",
+        "server URL": "服务器 URL"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.redirect-uri-hint",
+    "source": "If your server requires an OAuth redirect URI, register:",
+    "target": "如果你的服务器需要 OAuth 重定向 URI，请注册：",
+    "context": "Antigravity 2.38.0 动态 OAuth 配置弹窗中的重定向 URI 提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"dynamic-oauth-callback-uri-hint\"] > div > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.copy-redirect-aria",
+    "source": "Copy OAuth redirect URI",
+    "target": "复制 OAuth 重定向 URI",
+    "context": "Antigravity 2.38.0 动态 OAuth 重定向 URI 复制按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"dynamic-oauth-copy-callback-uri\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.open-sign-in",
+    "source": "Open sign-in page",
+    "target": "打开登录页面",
+    "context": "Antigravity 2.38.0 动态 OAuth 登录页已打开弹窗中的链接按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"dynamic-oauth-open-link\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.continue-button",
+    "source": "Continue to Sign In",
+    "target": "继续登录",
+    "context": "Antigravity 2.38.0 动态 OAuth 配置弹窗确认按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"mcp-config-confirm\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.connecting",
+    "source": "Connecting...",
+    "target": "正在连接…",
+    "context": "Antigravity 2.38.0 动态 OAuth 配置弹窗提交中的按钮状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"mcp-config-confirm\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.start-failed",
+    "source": "Failed to start sign-in: {0}",
+    "target": "无法开始登录：{0}",
+    "context": "Antigravity 2.38.0 动态 OAuth 配置弹窗的启动登录失败提示，错误原因保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"mcp-config-modal\"] > div.text-red-500",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.oauth.fill-required",
+    "source": "Please fill in all required fields: {0}",
+    "target": "请填写所有必填项：{0}",
+    "context": "Antigravity 2.38.0 MCP 配置弹窗的必填项提示，字段名保持原值",
+    "scope": "generic",
+    "selector": "[data-testid=\"mcp-config-modal\"] > div.text-red-500",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.feedback.slash-description",
+    "source": "Send feedback or report a problem.",
+    "target": "发送反馈或报告问题。",
+    "context": "Antigravity 2.38.0 官方内置 /feedback 命令的菜单说明；保留命令标识及调用方式",
+    "scope": "generic",
+    "selector": "[data-mention-menu] [role=\"option\"] [data-testid=\"menu-option-description\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "slashCommand": "feedback",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.feedback.not-alone",
+    "source": "Use /feedback on its own to open the feedback form",
+    "target": "请单独使用 /feedback 以打开反馈表单",
+    "context": "Antigravity 2.38.0 /feedback 与其他内容同时发送时的通知标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"feedback-command-not-alone\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.feedback.unavailable",
+    "source": "Feedback is not available here",
+    "target": "此处无法使用反馈功能",
+    "context": "Antigravity 2.38.0 /feedback 不可用时的通知标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"feedback-command-unavailable\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.editor-label-schedule",
+    "source": "Schedule",
+    "target": "计划",
+    "context": "Antigravity 2.38.0 自动化编辑面板的计划字段标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"schedule-editor-panel\"] span.w-16.shrink-0.text-muted-foreground.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.editor-label-model",
+    "source": "Model",
+    "target": "模型",
+    "context": "Antigravity 2.38.0 自动化编辑面板的模型字段标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"schedule-editor-panel\"] span.w-16.shrink-0.text-muted-foreground.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.editor-label-runs-in",
+    "source": "Runs in",
+    "target": "运行于",
+    "context": "Antigravity 2.38.0 自动化编辑面板的会话方式字段标签",
+    "scope": "generic",
+    "selector": "[data-testid=\"schedule-editor-panel\"] span.w-16.shrink-0.text-muted-foreground.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.mode-continue",
+    "source": "Same conversation each run",
+    "target": "每次运行使用同一会话",
+    "context": "Antigravity 2.38.0 自动化编辑面板会话方式选项：沿用同一会话",
+    "scope": "generic",
+    "selector": "[data-testid=\"schedule-editor-conversation-mode\"] > span, [data-testid=\"schedule-editor-conversation-mode-option\"], [data-testid=\"schedule-editor-conversation-mode-option\"] span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.mode-new",
+    "source": "New conversation each run",
+    "target": "每次运行新建会话",
+    "context": "Antigravity 2.38.0 自动化编辑面板会话方式选项：每次新建会话",
+    "scope": "generic",
+    "selector": "[data-testid=\"schedule-editor-conversation-mode\"] > span, [data-testid=\"schedule-editor-conversation-mode-option\"], [data-testid=\"schedule-editor-conversation-mode-option\"] span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.mode-hint",
+    "source": "Each run continues this automation’s latest unarchived conversation, or starts one if there is none.",
+    "target": "每次运行都会沿用此自动化最近一个未归档的会话；若没有，则新建一个。",
+    "context": "Antigravity 2.38.0 自动化编辑面板“同一会话”方式的说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"schedule-editor-conversation-mode-hint\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.change-conversation",
+    "source": "Change conversation",
+    "target": "更改会话",
+    "context": "Antigravity 2.38.0 自动化详情页会话方式链接的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.no-command",
+    "source": "No command.",
+    "target": "暂无命令。",
+    "context": "Antigravity 2.38.0 自动化命令区块空状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"automation-command\"] p.m-0.text-muted-foreground:not(.text-compact)",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.connect-offline-named",
+    "source": "Connect an account for {0} so the agent can run automations while you're offline.",
+    "target": "为 {0} 连接账号，这样智能体在你离线时也能运行自动化。",
+    "context": "Antigravity 2.38.0 自动化账号连接提示：指定集成名称，名称保持原值",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"remote-automation-oauth-consent-callout\"], [data-testid=\"new-sidecar-oauth-consent-prompt\"]) > div > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "reviewed": true
+  },
+  {
+    "id": "v238.misc.automation.connect-offline",
+    "source": "Connect an account so the agent can run automations while you're offline.",
+    "target": "连接账号，这样智能体在你离线时也能运行自动化。",
+    "context": "Antigravity 2.38.0 自动化账号连接提示：离线运行",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"remote-automation-oauth-consent-callout\"], [data-testid=\"new-sidecar-oauth-consent-prompt\"]) > div > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  }
+]

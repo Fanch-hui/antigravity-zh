@@ -87,8 +87,13 @@ export function checkV234ContentCompatibility(source, queries, closing) {
       || marker('inline-card-settled-label').length > 0;
     const errorReady = marker('inline-card-error').length > 0
       || sharedErrorComponent(callsWithTestId(/\btestId\s*:\s*["']inline-card-error["']/));
-    const dismissReady = !source.includes('"inline-card-dismiss"') || marker('inline-card-dismiss').some(node =>
-      /["']aria-label["']\s*:\s*`Dismiss: \$\{/.test(node.props));
+    const dismissReady = !source.includes('"inline-card-dismiss"') || marker('inline-card-dismiss').some(node => {
+      if (/["']aria-label["']\s*:\s*(?:`Dismiss: \$\{|["']Dismiss: ["']\s*\+)/.test(node.props)) return true;
+      // 2.39 hoists `"Dismiss: " + a.title` into a local variable before creating the button.
+      const variable = node.props.match(/["']aria-label["']\s*:\s*([\w$]+)(?=\s*[,}])/)?.[1];
+      return Boolean(variable && new RegExp(`\\b${escape(variable)}\\s*=\\s*(?:\`Dismiss: \\$\\{|["']Dismiss: ["']\\s*\\+)`)
+        .test(source.slice(Math.max(0, node.start - 1200), node.start)));
+    });
     requireRule('inline-card-content', (legacyDetails || sharedDetails) && risk
       && (legacyOptions || sharedOptions) && answered && errorReady && dismissReady);
   }
@@ -108,7 +113,17 @@ export function checkV234ContentCompatibility(source, queries, closing) {
       const hasScopes = scopeCalls.some(call => contains(card, call) && /\.labelParts\b|\.label\b/.test(call.props))
         && sharedOptionComponent(scopeCalls);
       const hasError = errorCalls.some(call => contains(card, call)) && sharedErrorComponent(errorCalls);
-      const hasSource = marker('subagent-permission-source').some(node => contains(card, node));
+      const hasSource = marker('subagent-permission-source').some(node => contains(card, node))
+        || (() => {
+          // 2.39 extracts the subagent source badge into a helper passed via header `trailing: fn(...)`.
+          const helper = content(card).match(/\btrailing\s*:\s*([\w$]+)\s*\(/)?.[1];
+          const declaration = helper && new RegExp(`function\\s+${escape(helper)}\\s*\\([^)]*\\)\\s*\\{`).exec(source);
+          if (!declaration) return false;
+          const bodyStart = declaration.index + declaration[0].length - 1;
+          const bodyEnd = closing(source, bodyStart, '{', '}');
+          return bodyEnd > bodyStart && marker('subagent-permission-source').some(node =>
+            node.open > bodyStart && node.open < bodyEnd);
+        })();
       const hasReason = matching('p', 'm-0 text-sm text-muted-foreground leading-relaxed break-words').some(node => {
         if (!contains(card, node)) return false;
         const body = content(node);

@@ -5,15 +5,23 @@ export function checkV235ContentCompatibility(source, queries, closing) {
   const content = node => source.slice(node.propsEnd + 1, closing(source, node.open, '(', ')'));
 
   if (marker('plugin-permission-name').length || marker('plugin-grant-card').length) {
+    const escape = name => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const hasAriaPrefix = (node, prefix) => {
+      if (new RegExp(`["']aria-label["']\\s*:\\s*(?:\`${prefix}\\$\\{|["']${prefix}["']\\s*\\+)`).test(node.props)) return true;
+      // 2.39 hoists `"Revoke: " + ...` and `"Revoke all: " + ...` into local variables.
+      const variable = node.props.match(/["']aria-label["']\s*:\s*([\w$]+)(?=\s*[,}])/)?.[1];
+      return Boolean(variable && new RegExp(`\\b${escape(variable)}\\s*=\\s*(?:\`${prefix}\\$\\{|["']${prefix}["']\\s*\\+)`)
+        .test(source.slice(Math.max(0, node.start - 1500), node.start)));
+    };
     const row = (marker('plugin-permission-row').some(node => /\btitle\s*:\s*[\w$]+\.grant\b/.test(node.props))
       || /["']data-testid["']\s*:\s*["']plugin-permission-row["'][^}]*\btitle\s*:\s*[\w$]+\.grant\b/.test(source))
-      && matching(null, '').some(node => /["']aria-label["']\s*:\s*`Revoke: \$\{/.test(node.props));
+      && matching(null, '').some(node => hasAriaPrefix(node, 'Revoke: '));
     const name = marker('plugin-permission-name').some(node => node.tag === 'span'
       && /["']Name unavailable["']/.test(content(node)));
     const group = marker('plugin-permission-group').some(node =>
       matching('span', 'truncate').some(span => contains(node, span) && /^,\s*[\w$]+\s*$/.test(content(span)))
       && matching(null, '').some(button => contains(node, button)
-        && /["']aria-label["']\s*:\s*`Revoke all: \$\{/.test(button.props)));
+        && hasAriaPrefix(button, 'Revoke all: ')));
     const defaultRow = marker('plugin-permission-default-row').some(node => /\btitle\s*:\s*[\w$]+\.grant\b/.test(node.props))
       || /["']data-testid["']\s*:\s*["']plugin-permission-default-row["'][^}]*\btitle\s*:\s*[\w$]+\.grant\b/.test(source);
     const grantCard = marker('plugin-grant-card').some(node =>
@@ -55,7 +63,7 @@ export function checkV235ContentCompatibility(source, queries, closing) {
     const celSelf = matching(null, '').some(node =>
       /\btestId\s*:\s*`trigger-cel-self-\$\{/.test(node.props)
       && /\bdescription\s*:\s*["']Matches this automation's active identity\.["']/.test(node.props));
-    const wslLabel = marker('sidebar-wsl-label').some(node => /^,\s*["']WSL: ["']\s*,\s*[\w$]+\s*$/.test(content(node)));
+    const wslLabel = marker('sidebar-wsl-label').some(node => /^,\s*["']WSL: ["']\s*(?:,|\+)\s*[\w$]+\s*$/.test(content(node)));
     const projectItem = source.includes('`conversation-project-${');
     requireRule('workspace-trigger-content', trigger && customFilter && docTitle && celSelf && wslLabel && projectItem);
   }

@@ -1,0 +1,2210 @@
+[
+  {
+    "id": "v239.workspace.ssh.config-default",
+    "source": "SSH config: ~/.ssh/config (default)",
+    "target": "SSH 配置：~/.ssh/config（默认）",
+    "context": "Antigravity 2.39.0 SSH 连接弹窗切换默认配置文件时的无障碍播报",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.ssh.config-file",
+    "source": "SSH config: {0}",
+    "target": "SSH 配置：{0}",
+    "context": "Antigravity 2.39.0 SSH 连接弹窗切换自定义配置文件时的无障碍播报，保留路径或文件名",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.ssh.hide-host-aria",
+    "source": "Hide {0} from this list",
+    "target": "从此列表隐藏 {0}",
+    "context": "Antigravity 2.39.0 SSH 主机列表隐藏主机操作按钮的无障碍名称，保留主机名",
+    "scope": "generic",
+    "selector": "[data-testid=\"ssh-connect-host-action\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.ssh.show-host-aria",
+    "source": "Show {0} in the list again",
+    "target": "重新在列表中显示 {0}",
+    "context": "Antigravity 2.39.0 SSH 主机列表恢复显示主机操作按钮的无障碍名称，保留主机名",
+    "scope": "generic",
+    "selector": "[data-testid=\"ssh-connect-host-action\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.ssh.hid-host",
+    "source": "Hid {0}",
+    "target": "已隐藏 {0}",
+    "context": "Antigravity 2.39.0 SSH 主机列表隐藏主机后的无障碍播报，保留主机名",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.ssh.showing-host",
+    "source": "Showing {0} again",
+    "target": "已重新显示 {0}",
+    "context": "Antigravity 2.39.0 SSH 主机列表恢复显示主机后的无障碍播报，保留主机名",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.billing.prepaid-empty-title",
+    "source": "Organization prepaid AI credits are empty",
+    "target": "组织预付 AI 点数已用完",
+    "context": "Antigravity 2.39.0 输入框通知卡：组织预付 AI 点数用尽标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] .flex.items-center.min-w-0 > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.billing.prepaid-empty-message",
+    "source": "Your organization is out of prepaid credits. Add credits or ask your admin to continue.",
+    "target": "你所在组织的预付点数已用完。请充值点数或联系管理员以继续使用。",
+    "context": "Antigravity 2.39.0 输入框通知卡：组织预付 AI 点数用尽说明（后接“了解更多”链接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] > div.text-foreground > div.flex.flex-col.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.billing.get-more-access",
+    "source": "Get more access",
+    "target": "获取更多额度",
+    "context": "Antigravity 2.39.0 输入框通知卡：组织预付或按量付费提示卡的主操作按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] button",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.billing.payg-disabled-title",
+    "source": "Pay-as-you-go usage is not enabled",
+    "target": "未启用按量付费",
+    "context": "Antigravity 2.39.0 输入框通知卡：组织未启用按量付费标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] .flex.items-center.min-w-0 > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.billing.payg-disabled-message",
+    "source": "Pay-as-you-go usage is not enabled for your organization. Turn on pay-as-you-go billing or ask your admin to continue.",
+    "target": "你所在的组织未启用按量付费。请开启按量计费或联系管理员以继续使用。",
+    "context": "Antigravity 2.39.0 输入框通知卡：组织未启用按量付费说明（后接“了解更多”链接）",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] > div.text-foreground > div.flex.flex-col.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.billing.verify-jetski",
+    "source": "Please verify your account to continue using Jetski.",
+    "target": "请验证你的账号以继续使用 Jetski。",
+    "context": "Antigravity 2.39.0 输入框通知卡：账号验证提示正文（Jetski 品牌）",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] > div.text-foreground > div.flex.flex-col.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.billing.verify-antigravity",
+    "source": "Please verify your account to continue using Antigravity.",
+    "target": "请验证你的账号以继续使用 Antigravity。",
+    "context": "Antigravity 2.39.0 输入框通知卡：账号验证提示正文（Antigravity 品牌）",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] > div.text-foreground > div.flex.flex-col.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.billing.five-hour-limit-title",
+    "source": "5-hour usage limit reached",
+    "target": "已达 5 小时用量上限",
+    "context": "Antigravity 2.39.0 输入框通知卡：5 小时用量上限到达标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"input-box-notification-card\"] .flex.items-center.min-w-0 > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.in-1-hour",
+    "source": "In 1 hour",
+    "target": "1 小时后",
+    "context": "Antigravity 2.39.0 会话暂缓菜单项与下拉预设项：1 小时后",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-snooze-preset-one_hour\"] > span.truncate, [data-testid=\"conversation-snooze-menu-one_hour\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.in-3-hours",
+    "source": "In 3 hours",
+    "target": "3 小时后",
+    "context": "Antigravity 2.39.0 会话暂缓菜单项与下拉预设项：3 小时后",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-snooze-preset-three_hours\"] > span.truncate, [data-testid=\"conversation-snooze-menu-three_hours\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.tomorrow",
+    "source": "Tomorrow",
+    "target": "明天",
+    "context": "Antigravity 2.39.0 会话暂缓菜单项、下拉预设项与会话行暂缓徽标：明天",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-snooze-preset-tomorrow\"] > span.truncate, [data-testid=\"conversation-snooze-menu-tomorrow\"] > span.truncate, [data-testid=\"conversation-snooze-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.next-week",
+    "source": "Next week",
+    "target": "下周",
+    "context": "Antigravity 2.39.0 会话暂缓菜单项与下拉预设项：下周",
+    "scope": "generic",
+    "selector": "[data-testid=\"conversation-snooze-preset-next_week\"] > span.truncate, [data-testid=\"conversation-snooze-menu-next_week\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.waking-1-hour",
+    "source": "Waking in 1 hour.",
+    "target": "1 小时后唤醒。",
+    "context": "Antigravity 2.39.0 会话暂缓成功通知正文：1 小时后",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"snooze-conversation-\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.waking-3-hours",
+    "source": "Waking in 3 hours.",
+    "target": "3 小时后唤醒。",
+    "context": "Antigravity 2.39.0 会话暂缓成功通知正文：3 小时后",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"snooze-conversation-\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.until-tomorrow",
+    "source": "Until Tomorrow, {0}.",
+    "target": "延后至明天 {0}。",
+    "context": "Antigravity 2.39.0 会话暂缓成功通知正文：暂缓至明天指定时间",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"snooze-conversation-\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.until-mon-9am",
+    "source": "Until Mon 9:00 AM.",
+    "target": "延后至周一 9:00 AM。",
+    "context": "Antigravity 2.39.0 会话暂缓成功通知正文：暂缓至下周一上午 9 点",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"snooze-conversation-\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.snooze.until",
+    "source": "Until {0}.",
+    "target": "延后至 {0}。",
+    "context": "Antigravity 2.39.0 会话暂缓成功通知正文：暂缓至指定时间点",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"snooze-conversation-\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!Tomorrow,).+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.settings.search-placeholder",
+    "source": "Search settings...",
+    "target": "搜索设置...",
+    "context": "Antigravity 2.39.0 快捷面板设置搜索输入框占位符",
+    "scope": "generic",
+    "selector": "input",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.onboarding.few-things",
+    "source": "A few things to know.",
+    "target": "有几项说明需要了解。",
+    "context": "Antigravity 2.39.0 新手引导最后一步副标题（精简模式）",
+    "scope": "generic",
+    "selector": "[data-testid=\"onboarding-brand-shell\"] p.text-secondary-foreground, p.text-secondary-foreground.mt-1",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.ai-credits.tooltip-prefix",
+    "source": "AI Credits are used when you've exceeded your model quota. Keep track of your current AI Credits in the",
+    "target": "超过模型配额后会使用 AI 点数。你可以在以下位置查看当前 AI 点数：",
+    "context": "Antigravity 2.39.0 回答底部 AI 点数徽标悬停提示框中链接前的合并文本区段",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] div.text-sm[class~=\"max-w-[250px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.ai-credits.keep-track",
+    "source": "Keep track of your current AI Credits in the",
+    "target": "你可以在以下位置查看当前 AI 点数：",
+    "context": "Antigravity 2.39.0 回答底部 AI 点数徽标悬停提示框中拆分为独立文本节点的链接前说明",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] div.text-sm[class~=\"max-w-[250px]\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.computer.steps-aria",
+    "source": "Computer steps",
+    "target": "电脑操控步骤",
+    "context": "Antigravity 2.39.0 电脑操控子智能体步骤列表的无障碍名称",
+    "scope": "generic",
+    "selector": "ol.flex.flex-col[class~=\"gap-0.5\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.revert.still-sending-aria",
+    "source": "Cannot revert a message that is still being sent",
+    "target": "无法撤销仍在发送中的消息",
+    "context": "Antigravity 2.39.0 用户消息撤回按钮禁用时的无障碍名称（消息仍在发送中）",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-input-step\"] [data-testid=\"revert-button\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "contentBoundary": "[data-testid=\"user-input-step\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.revert.still-sending-tooltip",
+    "source": "Cannot revert a message that is still being sent",
+    "target": "无法撤销仍在发送中的消息",
+    "context": "Antigravity 2.39.0 用户消息撤回按钮禁用时的悬停提示（消息仍在发送中）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.fork.ready-title",
+    "source": "Forked conversation ready",
+    "target": "分支对话已就绪",
+    "context": "Antigravity 2.39.0 创建分支对话完成时的通知标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"conversation-fork-ready:\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.fork.no-conversation-message",
+    "source": "The server returned no conversation to fork into.",
+    "target": "服务器未返回可用于创建分支的会话。",
+    "context": "Antigravity 2.39.0 创建分支对话失败时的通知说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag^=\"conversation-fork-error:\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.loading.app",
+    "source": "Loading app...",
+    "target": "正在加载应用...",
+    "context": "Antigravity 2.39.0 应用详情页加载中提示",
+    "scope": "generic",
+    "selector": "div.flex.items-center.justify-center.gap-2.text-muted-foreground.py-12",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.battle.remote-control-unsupported",
+    "source": "Best of N is not supported on Remote Control conversations.",
+    "target": "远程控制会话不支持 Best of N。",
+    "context": "Antigravity 2.39.0 在远程控制会话中启动 Best of N 时的错误通知标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"battle-mode-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.battle.start-best-of-n",
+    "source": "Start Best-of-{0}",
+    "target": "启动 Best-of-{0}",
+    "context": "Antigravity 2.39.0 Best-of-N 自动触发横幅中的确认启动按钮",
+    "scope": "generic",
+    "selector": "[data-testid=\"battle-auto-trigger-banner\"] button",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[1-9]\\d*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.artifact.download-file",
+    "source": "Download {0}",
+    "target": "下载 {0}",
+    "context": "Antigravity 2.39.0 产物或不可预览文件占位卡片中的下载链接与按钮，保留文件名",
+    "scope": "generic",
+    "selector": "div.flex.h-full.w-full.flex-col.items-center.justify-center.gap-2.opacity-80 > :is(a, button).underline",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.pdf.load-error",
+    "source": "Unable to load PDF: {0}",
+    "target": "无法加载 PDF：{0}",
+    "context": "Antigravity 2.39.0 产物面板 PDF 查看器加载失败提示，保留错误详情",
+    "scope": "generic",
+    "selector": "div.p-4.text-error",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.diff.view-stacked-tooltip",
+    "source": "View Stacked Diff",
+    "target": "查看上下差异",
+    "context": "Antigravity 2.39.0 文件查看器切换上下差异视图的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.diff.view-stacked-aria",
+    "source": "View Stacked Diff",
+    "target": "查看上下差异",
+    "context": "Antigravity 2.39.0 文件查看器切换上下差异视图按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.diff.view-split-tooltip",
+    "source": "View Split Diff",
+    "target": "查看分栏差异",
+    "context": "Antigravity 2.39.0 文件查看器切换分栏差异视图的悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.diff.view-split-aria",
+    "source": "View Split Diff",
+    "target": "查看分栏差异",
+    "context": "Antigravity 2.39.0 文件查看器切换分栏差异视图按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.diff.view-file-aria",
+    "source": "View File",
+    "target": "查看文件",
+    "context": "Antigravity 2.39.0 文件查看器从差异模式切回文件视图按钮的无障碍名称",
+    "scope": "generic",
+    "selector": "button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model-retry.in-seconds-attempt",
+    "source": "Model unavailable, retrying in {0}s (attempt {1}/{2})",
+    "target": "模型不可用，{0} 秒后重试（第 {1}/{2} 次尝试）",
+    "context": "Antigravity 2.39.0 模型请求不可用时的重试倒计时与次数状态提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-loading\"] span.shimmer-text-mask span.shimmer-text-content, [data-testid=\"ephemeral-tool-status\"] span.shimmer-text-mask span.shimmer-text-content",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+",
+      "2": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model-retry.in-seconds-attempt-title",
+    "source": "Model unavailable, retrying in {0}s (attempt {1}/{2})",
+    "target": "模型不可用，{0} 秒后重试（第 {1}/{2} 次尝试）",
+    "context": "Antigravity 2.39.0 模型请求不可用时的重试倒计时与次数状态提示（悬停标题属性）",
+    "scope": "generic",
+    "selector": "[data-testid=\"ephemeral-tool-status\"] > span[title]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+",
+      "2": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model-retry.in-seconds",
+    "source": "Model unavailable, retrying in {0}s",
+    "target": "模型不可用，{0} 秒后重试",
+    "context": "Antigravity 2.39.0 模型请求不可用时的重试倒计时状态提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-loading\"] span.shimmer-text-mask span.shimmer-text-content, [data-testid=\"ephemeral-tool-status\"] span.shimmer-text-mask span.shimmer-text-content",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model-retry.in-seconds-title",
+    "source": "Model unavailable, retrying in {0}s",
+    "target": "模型不可用，{0} 秒后重试",
+    "context": "Antigravity 2.39.0 模型请求不可用时的重试倒计时状态提示（悬停标题属性）",
+    "scope": "generic",
+    "selector": "[data-testid=\"ephemeral-tool-status\"] > span[title]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model-retry.attempt",
+    "source": "Model unavailable, retrying (attempt {0}/{1})",
+    "target": "模型不可用，正在重试（第 {0}/{1} 次尝试）",
+    "context": "Antigravity 2.39.0 模型请求不可用时的重试次数状态提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-loading\"] span.shimmer-text-mask span.shimmer-text-content, [data-testid=\"ephemeral-tool-status\"] span.shimmer-text-mask span.shimmer-text-content",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model-retry.attempt-title",
+    "source": "Model unavailable, retrying (attempt {0}/{1})",
+    "target": "模型不可用，正在重试（第 {0}/{1} 次尝试）",
+    "context": "Antigravity 2.39.0 模型请求不可用时的重试次数状态提示（悬停标题属性）",
+    "scope": "generic",
+    "selector": "[data-testid=\"ephemeral-tool-status\"] > span[title]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model-retry.generic",
+    "source": "Model unavailable, retrying",
+    "target": "模型不可用，正在重试",
+    "context": "Antigravity 2.39.0 模型请求不可用时的通用重试状态提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-loading\"] span.shimmer-text-mask span.shimmer-text-content, [data-testid=\"ephemeral-tool-status\"] span.shimmer-text-mask span.shimmer-text-content",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model-retry.generic-title",
+    "source": "Model unavailable, retrying",
+    "target": "模型不可用，正在重试",
+    "context": "Antigravity 2.39.0 模型请求不可用时的通用重试状态提示（悬停标题属性）",
+    "scope": "generic",
+    "selector": "[data-testid=\"ephemeral-tool-status\"] > span[title]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.from-workflow-desc-tool",
+    "source": "From workflow: {0} ({1})",
+    "target": "来自工作流：{0}（{1}）",
+    "context": "Antigravity 2.39.0 权限卡片顶部的工作流来源标题（含描述与工具名），保留动态内容",
+    "scope": "generic",
+    "selector": "[data-testid=\"permission-workflow-header\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+",
+      "1": "[^()]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.from-workflow-desc",
+    "source": "From workflow: {0}",
+    "target": "来自工作流：{0}",
+    "context": "Antigravity 2.39.0 权限卡片顶部的工作流来源标题（仅含描述），保留动态内容",
+    "scope": "generic",
+    "selector": "[data-testid=\"permission-workflow-header\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.from-workflow-tool",
+    "source": "From workflow ({0})",
+    "target": "来自工作流（{0}）",
+    "context": "Antigravity 2.39.0 权限卡片顶部的工作流来源标题（仅含工具名），保留动态内容",
+    "scope": "generic",
+    "selector": "[data-testid=\"permission-workflow-header\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^()]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.from-workflow",
+    "source": "From workflow",
+    "target": "来自工作流",
+    "context": "Antigravity 2.39.0 权限卡片顶部的工作流来源兜底标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"permission-workflow-header\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.announce-read",
+    "source": "Requesting permission to read {0}",
+    "target": "正在请求读取 {0} 的权限",
+    "context": "Antigravity 2.39.0 权限请求无障碍播报：读取文件或网址，保留目标内容",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.announce-write",
+    "source": "Requesting permission to write {0}",
+    "target": "正在请求写入 {0} 的权限",
+    "context": "Antigravity 2.39.0 权限请求无障碍播报：写入文件，保留目标路径",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.announce-run-unsandboxed",
+    "source": "Requesting permission to run (unsandboxed) {0}",
+    "target": "正在请求在沙盒外运行 {0} 的权限",
+    "context": "Antigravity 2.39.0 权限请求无障碍播报：在沙盒外运行命令，保留命令内容",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.announce-run",
+    "source": "Requesting permission to run {0}",
+    "target": "正在请求运行 {0} 的权限",
+    "context": "Antigravity 2.39.0 权限请求无障碍播报：运行命令，保留命令内容",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!\\(unsandboxed\\)\\s).+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.announce-use",
+    "source": "Requesting permission to use {0}",
+    "target": "正在请求使用 {0} 的权限",
+    "context": "Antigravity 2.39.0 权限请求无障碍播报：使用 MCP 工具，保留工具名称",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.announce-download",
+    "source": "Requesting permission to download from {0}",
+    "target": "正在请求从 {0} 下载的权限",
+    "context": "Antigravity 2.39.0 权限请求无障碍播报：从网址下载文件，保留目标网址",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.announce-admin",
+    "source": "Requesting permission to grant administrator access for {0}",
+    "target": "正在请求为 {0} 授予管理员权限",
+    "context": "Antigravity 2.39.0 权限请求无障碍播报：授予管理员权限，保留目标名称",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.permission.announce-access",
+    "source": "Requesting permission to access {0}",
+    "target": "正在请求访问 {0} 的权限",
+    "context": "Antigravity 2.39.0 权限请求无障碍播报：访问资源，保留目标名称",
+    "scope": "generic",
+    "selector": "#a11y-live-announcer-polite",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.declared-perms.workspace-with-access",
+    "source": "Agents created by {0} run in a dedicated workspace with its own permissions, which you can change anytime in the workspace settings page. On top of those defaults, {1} requests the access below.",
+    "target": "由 {0} 创建的智能体会在独立工作区中运行并拥有专属权限，你可随时在工作区设置页修改。在这些默认权限之外，{1} 请求以下访问权限。",
+    "context": "Antigravity 2.39.0 插件声明权限审阅弹窗说明（工作区命名，含额外访问请求），保留插件名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"declared-permissions-modal\"] > div.text-secondary-foreground.text-sm.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+",
+      "1": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.declared-perms.workspace",
+    "source": "Agents created by {0} run in a dedicated workspace with its own permissions, which you can change anytime in the workspace settings page.",
+    "target": "由 {0} 创建的智能体会在独立工作区中运行并拥有专属权限，你可随时在工作区设置页修改。",
+    "context": "Antigravity 2.39.0 插件声明权限审阅弹窗说明（工作区命名），保留插件名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"declared-permissions-modal\"] > div.text-secondary-foreground.text-sm.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.declared-perms.project-with-access",
+    "source": "Agents created by {0} run in a dedicated project with its own permissions, which you can change anytime in the project settings page. On top of those defaults, {1} requests the access below.",
+    "target": "由 {0} 创建的智能体会在独立项目中运行并拥有专属权限，你可随时在项目设置页修改。在这些默认权限之外，{1} 请求以下访问权限。",
+    "context": "Antigravity 2.39.0 插件声明权限审阅弹窗说明（项目命名，含额外访问请求），保留插件名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"declared-permissions-modal\"] > div.text-secondary-foreground.text-sm.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+",
+      "1": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.declared-perms.project",
+    "source": "Agents created by {0} run in a dedicated project with its own permissions, which you can change anytime in the project settings page.",
+    "target": "由 {0} 创建的智能体会在独立项目中运行并拥有专属权限，你可随时在项目设置页修改。",
+    "context": "Antigravity 2.39.0 插件声明权限审阅弹窗说明（项目命名），保留插件名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"declared-permissions-modal\"] > div.text-secondary-foreground.text-sm.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.declared-perms.needs-details",
+    "source": "{0} needs a few details from you before it can run.",
+    "target": "{0} 需要你提供一些信息才能运行。",
+    "context": "Antigravity 2.39.0 插件声明权限配置表单步骤说明，保留插件名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"declared-permissions-modal\"] > div.text-secondary-foreground.text-sm.select-none",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.mcp.configure-missing-aria",
+    "source": "Configure {0}, values missing",
+    "target": "配置 {0}，缺少配置值",
+    "context": "Antigravity 2.39.0 MCP 服务器行缺少必填配置时“配置”按钮的无障碍名称，保留服务器名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"mcp-server-configure\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.mcp.finish-signin",
+    "source": "Finish signing in to {0} in your browser.",
+    "target": "请在浏览器中完成 {0} 的登录。",
+    "context": "Antigravity 2.39.0 MCP 服务器行内浏览器登录状态提示，保留服务器名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"mcp-server-browser-sign-in\"] > span[role=\"status\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.accounts.switch-error",
+    "source": "Couldn't switch accounts: {0}",
+    "target": "无法切换账号：{0}",
+    "context": "Antigravity 2.39.0 MCP 服务器切换插件账号失败时的告警提示，保留错误详情",
+    "scope": "generic",
+    "selector": "span.block.text-error[role=\"alert\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.accounts.make-default-this-aria",
+    "source": "Make default: this account",
+    "target": "设为默认：此账号",
+    "context": "Antigravity 2.39.0 插件账号行“设为默认”按钮的无障碍名称（未命名账号）",
+    "scope": "generic",
+    "selector": "button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.accounts.make-default-aria",
+    "source": "Make default: {0}",
+    "target": "设为默认：{0}",
+    "context": "Antigravity 2.39.0 插件账号行“设为默认”按钮的无障碍名称，保留账号名称",
+    "scope": "generic",
+    "selector": "button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!this account$).+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.sidecar.stream-control",
+    "source": "Stream and control {0} directly in the side pane.",
+    "target": "直接在侧面板中流式查看并控制 {0}。",
+    "context": "Antigravity 2.39.0 插件 Sidecar 详情弹窗中侧面板引导说明，保留 Sidecar 名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"plugin-sidecar-modal\"] [data-testid=\"sidecar-side-panel-callout\"] div.text-muted-foreground.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.mcp.restart-error",
+    "source": "Error restarting {0}: {1}",
+    "target": "重启 {0} 时出错：{1}",
+    "context": "Antigravity 2.39.0 插件详情页 MCP 服务器重启失败错误卡片正文，保留服务器名称与错误详情",
+    "scope": "generic",
+    "selector": "div.border.border-border.rounded.p-4 div.flex.flex-col.gap-1 > span.opacity-80",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^:]+",
+      "1": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.accounts.error-title",
+    "source": "Account Error:",
+    "target": "账号错误：",
+    "context": "Antigravity 2.39.0 插件详情页账号错误卡片标题",
+    "scope": "generic",
+    "selector": "div.border.border-border.rounded.p-4 div.flex.flex-col.gap-1 > span.font-medium.text-red-500",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.terminal.working-directory",
+    "source": "Working Directory: {0}",
+    "target": "工作目录：{0}",
+    "context": "Antigravity 2.39.0 命令执行卡片工作目录前缀的悬停提示，保留目录路径",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.marketplace.load-more-error",
+    "source": "Failed to load more plugins. Please try again.",
+    "target": "加载更多插件失败，请重试。",
+    "context": "Antigravity 2.39.0 插件市场分页加载失败时的错误横幅说明",
+    "scope": "generic",
+    "selector": "[role=\"alert\"] > div.flex.items-center.gap-2 > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.customization.type-rule",
+    "source": "Rule",
+    "target": "规则",
+    "context": "Antigravity 2.39.0 自定义配置加载失败卡片中的类型标签：规则",
+    "scope": "generic",
+    "selector": "div.flex.items-center.min-w-0[class~=\"gap-1.5\"]:has(> span.font-mono.truncate) > span.shrink-0.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.customization.type-workflow",
+    "source": "Workflow",
+    "target": "工作流",
+    "context": "Antigravity 2.39.0 自定义配置加载失败卡片中的类型标签：工作流",
+    "scope": "generic",
+    "selector": "div.flex.items-center.min-w-0[class~=\"gap-1.5\"]:has(> span.font-mono.truncate) > span.shrink-0.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.customization.type-plugin",
+    "source": "Plugin",
+    "target": "插件",
+    "context": "Antigravity 2.39.0 自定义配置加载失败卡片中的类型标签：插件",
+    "scope": "generic",
+    "selector": "div.flex.items-center.min-w-0[class~=\"gap-1.5\"]:has(> span.font-mono.truncate) > span.shrink-0.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.customization.type-hook",
+    "source": "Hook",
+    "target": "钩子",
+    "context": "Antigravity 2.39.0 自定义配置加载失败卡片中的类型标签：钩子",
+    "scope": "generic",
+    "selector": "div.flex.items-center.min-w-0[class~=\"gap-1.5\"]:has(> span.font-mono.truncate) > span.shrink-0.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.customization.type-mcp-server",
+    "source": "MCP server",
+    "target": "MCP 服务器",
+    "context": "Antigravity 2.39.0 自定义配置加载失败卡片中的类型标签：MCP 服务器",
+    "scope": "generic",
+    "selector": "div.flex.items-center.min-w-0[class~=\"gap-1.5\"]:has(> span.font-mono.truncate) > span.shrink-0.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.using-browser-detail",
+    "source": "Using browser · {0}",
+    "target": "正在使用浏览器 · {0}",
+    "context": "Antigravity 2.39.0 浏览器子智能体状态行（附当前步骤意图），保留意图内容",
+    "scope": "generic",
+    "selector": "[data-testid=\"idle-status-text\"] span.shimmer-text-mask span.shimmer-text-content",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.using-browser",
+    "source": "Using browser",
+    "target": "正在使用浏览器",
+    "context": "Antigravity 2.39.0 浏览器子智能体状态行基础状态",
+    "scope": "generic",
+    "selector": "[data-testid=\"idle-status-text\"] span.shimmer-text-mask span.shimmer-text-content",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.messaged",
+    "source": "Messaged {0}",
+    "target": "已向 {0} 发送消息",
+    "context": "Antigravity 2.39.0 向浏览器或电脑操控子智能体发送消息后的步骤行标题，保留目标角色名",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"browser-subagent-outgoing-message-row\"], [data-testid=\"computer-subagent-outgoing-message-row\"]) span.truncate.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.messaged-title",
+    "source": "Messaged {0}",
+    "target": "已向 {0} 发送消息",
+    "context": "Antigravity 2.39.0 向浏览器或电脑操控子智能体发送消息后的步骤行悬停标题属性，保留目标角色名",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"browser-subagent-outgoing-message-row\"], [data-testid=\"computer-subagent-outgoing-message-row\"]) span.truncate.min-w-0",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.messaging",
+    "source": "Messaging {0}",
+    "target": "正在向 {0} 发送消息",
+    "context": "Antigravity 2.39.0 正在向浏览器或电脑操控子智能体发送消息的步骤行标题，保留目标角色名",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"browser-subagent-outgoing-message-row\"], [data-testid=\"computer-subagent-outgoing-message-row\"]) span.truncate.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.messaging-title",
+    "source": "Messaging {0}",
+    "target": "正在向 {0} 发送消息",
+    "context": "Antigravity 2.39.0 正在向浏览器或电脑操控子智能体发送消息的步骤行悬停标题属性，保留目标角色名",
+    "scope": "generic",
+    "selector": ":is([data-testid=\"browser-subagent-outgoing-message-row\"], [data-testid=\"computer-subagent-outgoing-message-row\"]) span.truncate.min-w-0",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.searching-images",
+    "source": "Searching images for \"{0}\"",
+    "target": "正在搜索图片“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在搜索图片，保留查询词",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground, :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.searching-images-title",
+    "source": "Searching images for \"{0}\"",
+    "target": "正在搜索图片“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在搜索图片，保留查询词（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.searched-images",
+    "source": "Searched images for \"{0}\"",
+    "target": "已搜索图片“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已搜索图片，保留查询词",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground, :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.searched-images-title",
+    "source": "Searched images for \"{0}\"",
+    "target": "已搜索图片“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已搜索图片，保留查询词（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.searching-web",
+    "source": "Searching web for \"{0}\"",
+    "target": "正在搜索网页“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在搜索网页，保留查询词",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground, :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.searching-web-title",
+    "source": "Searching web for \"{0}\"",
+    "target": "正在搜索网页“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在搜索网页，保留查询词（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.searched-web",
+    "source": "Searched web for \"{0}\"",
+    "target": "已搜索网页“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已搜索网页，保留查询词",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground, :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.searched-web-title",
+    "source": "Searched web for \"{0}\"",
+    "target": "已搜索网页“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已搜索网页，保留查询词（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.semantic-for-goal",
+    "source": "for \"{0}\"",
+    "target": "查找“{0}”",
+    "context": "Antigravity 2.39.0 语义搜索工具步骤行中的目标短语，保留查询目标",
+    "scope": "generic",
+    "selector": "div.flex.items-center.gap-1.overflow-hidden.group > span.overflow-hidden.text-ellipsis.whitespace-nowrap.text-muted-foreground > div.flex.items-center.gap-1.overflow-hidden > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-rejected-terminate-title",
+    "source": "Rejected sending termination request to command",
+    "target": "已拒绝向命令发送终止请求",
+    "context": "Antigravity 2.39.0 工具步骤反馈：拒绝向命令发送终止请求（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-rejected-input-title",
+    "source": "Rejected sending input to command",
+    "target": "已拒绝向命令发送输入",
+    "context": "Antigravity 2.39.0 工具步骤反馈：拒绝向命令发送输入（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-sent-terminate-title",
+    "source": "Sent termination request to command",
+    "target": "已向命令发送终止请求",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已向命令发送终止请求（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-sent-input-title",
+    "source": "Sent input to command",
+    "target": "已向命令发送输入",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已向命令发送输入（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-suggested-terminate-title",
+    "source": "Suggested sending termination request to command",
+    "target": "建议向命令发送终止请求",
+    "context": "Antigravity 2.39.0 工具步骤反馈：建议向命令发送终止请求（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-suggested-input-title",
+    "source": "Suggested sending input to command",
+    "target": "建议向命令发送输入",
+    "context": "Antigravity 2.39.0 工具步骤反馈：建议向命令发送输入（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-error-terminate-title",
+    "source": "Error sending termination request to command",
+    "target": "向命令发送终止请求时出错",
+    "context": "Antigravity 2.39.0 工具步骤反馈：向命令发送终止请求失败（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-error-input-title",
+    "source": "Error sending input to command",
+    "target": "向命令发送输入时出错",
+    "context": "Antigravity 2.39.0 工具步骤反馈：向命令发送输入失败（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-sending-terminate-title",
+    "source": "Sending termination request to command",
+    "target": "正在向命令发送终止请求",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在向命令发送终止请求（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.cmd-sending-input-title",
+    "source": "Sending input to command",
+    "target": "正在向命令发送输入",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在向命令发送输入（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.chunk-page-title",
+    "source": "Page title: {0}",
+    "target": "页面标题：{0}",
+    "context": "Antigravity 2.39.0 网页分段读取工具悬停提示中的页面标题，保留原文标题",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.chunk-section-header",
+    "source": "Section header: {0}",
+    "target": "章节标题：{0}",
+    "context": "Antigravity 2.39.0 网页分段读取工具悬停提示中的章节标题，保留原文标题",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] p",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.reading-terminal",
+    "source": "Reading terminal:",
+    "target": "正在读取终端：",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在读取终端前缀，保留相邻终端名称",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > div, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > div, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > div) > span.text-secondary-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.read-terminal",
+    "source": "Read terminal:",
+    "target": "已读取终端：",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已读取终端前缀，保留相邻终端名称",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > div, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > div, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > div) > span.text-secondary-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.typing-browser",
+    "source": "Typing '{0}' in Browser",
+    "target": "正在浏览器中输入“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在浏览器中输入文字，保留输入内容",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground, :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.typing-browser-title",
+    "source": "Typing '{0}' in Browser",
+    "target": "正在浏览器中输入“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：正在浏览器中输入文字，保留输入内容（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.typed-browser",
+    "source": "Typed '{0}' in Browser",
+    "target": "已在浏览器中输入“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已在浏览器中输入文字，保留输入内容",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground, :is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground > span:not([class]):not(:has([data-slot]))",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.typed-browser-title",
+    "source": "Typed '{0}' in Browser",
+    "target": "已在浏览器中输入“{0}”",
+    "context": "Antigravity 2.39.0 工具步骤反馈：已在浏览器中输入文字，保留输入内容（悬停标题属性）",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.truncate.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.scrolled-both",
+    "source": "{0}px horizontally,{1}px vertically",
+    "target": "水平 {0}px，垂直 {1}px",
+    "context": "Antigravity 2.39.0 工具步骤反馈：浏览器同时水平与垂直滚动像素距离",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.inline-flex.text-muted-foreground > span.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "-?\\d+(?:\\.\\d+)?",
+      "1": "-?\\d+(?:\\.\\d+)?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.scrolled-horizontal",
+    "source": "{0}px horizontally",
+    "target": "水平 {0}px",
+    "context": "Antigravity 2.39.0 工具步骤反馈：浏览器水平滚动像素距离",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.inline-flex.text-muted-foreground > span.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "-?\\d+(?:\\.\\d+)?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.scrolled-vertical",
+    "source": "{0}px vertically",
+    "target": "垂直 {0}px",
+    "context": "Antigravity 2.39.0 工具步骤反馈：浏览器垂直滚动像素距离",
+    "scope": "generic",
+    "selector": ":is(.group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground, .group.flex.w-full.min-w-0.items-center.min-h-8.py-1.px-2.select-none > .flex.min-w-0.items-center.gap-x-1 > span.truncate > span.shimmer-text-mask span.shimmer-text-content > .flex.flex-row.items-center.gap-1.overflow-hidden.whitespace-nowrap.text-muted-foreground) > span.inline-flex.text-muted-foreground > span.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "-?\\d+(?:\\.\\d+)?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.feedback.generation-steps",
+    "source": "Generation Steps ({0})",
+    "target": "生成步骤（{0}）",
+    "context": "Antigravity 2.39.0 子轨迹展开卡片的生成步骤标题，保留步骤数量",
+    "scope": "generic",
+    "selector": "div.p-3 > div.flex.items-center.justify-between.mb-2 > div.font-medium.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.env.creating-workspace",
+    "source": "Creating workspace",
+    "target": "正在创建工作区",
+    "context": "Antigravity 2.39.0 新会话创建工作区期间的加载状态文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-loading\"] span.shimmer-text-mask span.shimmer-text-content",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.env.creating-worktree",
+    "source": "Creating worktree",
+    "target": "正在创建工作树",
+    "context": "Antigravity 2.39.0 新会话创建工作树期间的加载状态文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"agent-loading\"] span.shimmer-text-mask span.shimmer-text-content",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.project.select-current-detail-aria",
+    "source": "Select project, current: {0} ({1})",
+    "target": "选择项目，当前：{0}（{1}）",
+    "context": "Antigravity 2.39.0 项目选择器触发按钮的无障碍名称（含状态说明），保留项目名与状态说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+",
+      "1": "[^()]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.project.no-cloud-projects",
+    "source": "No cloud projects",
+    "target": "暂无云端项目",
+    "context": "Antigravity 2.39.0 项目选择器在云端品牌下无项目时的空状态提示",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-list\"] div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid=\"project-selector-cloud-search\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid=\"project-selector-this-machine-search\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid^=\"project-selector-machine-search-\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.project.new-remote-project",
+    "source": "New Remote Project",
+    "target": "新建远程项目",
+    "context": "Antigravity 2.39.0 项目选择器菜单中的新建远程项目菜单项",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-new-remote-project\"] > span.truncate.flex-1.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.project.new-cloud-project",
+    "source": "New Cloud Project",
+    "target": "新建云端项目",
+    "context": "Antigravity 2.39.0 项目选择器菜单中的新建云端项目菜单项（云端品牌）",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-new-remote-project\"] > span.truncate.flex-1.min-w-0",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.project.none-switch-workspaces",
+    "source": "No workspaces found. Switch locations to continue.",
+    "target": "未找到工作区。请切换位置以继续。",
+    "context": "Antigravity 2.39.0 项目选择器当前位置无工作区但可切换位置时的空状态提示（工作区命名）",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-list\"] div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid=\"project-selector-cloud-search\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid=\"project-selector-this-machine-search\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid^=\"project-selector-machine-search-\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.project.none-switch-projects",
+    "source": "No projects found. Switch locations to continue.",
+    "target": "未找到项目。请切换位置以继续。",
+    "context": "Antigravity 2.39.0 项目选择器当前位置无项目但可切换位置时的空状态提示（项目命名）",
+    "scope": "generic",
+    "selector": "[data-testid=\"project-selector-list\"] div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid=\"project-selector-cloud-search\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid=\"project-selector-this-machine-search\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground, [role=\"menu\"]:has([data-testid^=\"project-selector-machine-search-\"]) div:is(.text-xs,.text-sm).px-2.py-2.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.mention.search-files",
+    "source": "Search workspace files",
+    "target": "搜索工作区文件",
+    "context": "Antigravity 2.39.0 @ 提及菜单中 Files 分类项的固定说明",
+    "scope": "generic",
+    "selector": "[data-mention-menu] [role=\"option\"] [data-testid=\"menu-option-description\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "slashCommand": "Files",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.mention.search-folders",
+    "source": "Search workspace folders",
+    "target": "搜索工作区文件夹",
+    "context": "Antigravity 2.39.0 @ 提及菜单中 Directories 分类项的固定说明",
+    "scope": "generic",
+    "selector": "[data-mention-menu] [role=\"option\"] [data-testid=\"menu-option-description\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "slashCommand": "Directories",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.env.failed-create-workspace",
+    "source": "Failed to create workspace",
+    "target": "创建工作区失败",
+    "context": "Antigravity 2.39.0 创建新工作区失败时的通知标题",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-environment-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.env.failed-create-workspace-detail",
+    "source": "Failed to create workspace: {0}",
+    "target": "创建工作区失败：{0}",
+    "context": "Antigravity 2.39.0 发送前创建工作区失败时的校验通知标题，保留错误详情",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-intent-validation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.env.failed-create-worktree-detail",
+    "source": "Failed to create worktree: {0}",
+    "target": "创建工作树失败：{0}",
+    "context": "Antigravity 2.39.0 发送前创建工作树失败时的校验通知标题，保留错误详情",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-intent-validation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.env.name-timeout-workspace",
+    "source": "Generating workspace name took > 7 seconds",
+    "target": "生成工作区名称耗时超过 7 秒",
+    "context": "Antigravity 2.39.0 自动生成工作区名称超时后的通知说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-environment-error\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.env.name-timeout-worktree",
+    "source": "Generating worktree name took > 7 seconds",
+    "target": "生成工作树名称耗时超过 7 秒",
+    "context": "Antigravity 2.39.0 自动生成工作树名称超时后的通知说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"new-environment-error\"] span.whitespace-pre-line",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.worktree.auto-create-worktree-reuse",
+    "source": "Automatically create a new {0} workspace when the conversation starts, Worktree from {1}, and reuse {2}",
+    "target": "会话开始时自动创建新的 {0} 工作区，从 {1} 创建工作树，并复用 {2}",
+    "context": "Antigravity 2.39.0 环境选择器新建工作区选项副标题（自动创建 VCS 工作区、创建工作树并复用目录），保留 VCS 与仓库目录名",
+    "scope": "generic",
+    "selector": "button.main-row-trigger > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-normal.break-words.leading-tight",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "Fig|Piper|JJ",
+      "1": ".+",
+      "2": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.worktree.auto-create-worktree",
+    "source": "Automatically create a new {0} workspace when the conversation starts, Worktree from {1}",
+    "target": "会话开始时自动创建新的 {0} 工作区，并从 {1} 创建工作树",
+    "context": "Antigravity 2.39.0 环境选择器新建工作区选项副标题（自动创建 VCS 工作区并创建工作树），保留 VCS 与仓库目录名",
+    "scope": "generic",
+    "selector": "button.main-row-trigger > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-normal.break-words.leading-tight",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "Fig|Piper|JJ",
+      "1": "(?!.*, and reuse ).+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.worktree.auto-create-reuse",
+    "source": "Automatically create a new {0} workspace when the conversation starts, and reuse {1}",
+    "target": "会话开始时自动创建新的 {0} 工作区，并复用 {1}",
+    "context": "Antigravity 2.39.0 环境选择器新建工作区选项副标题（自动创建 VCS 工作区并复用目录），保留 VCS 与目录名",
+    "scope": "generic",
+    "selector": "button.main-row-trigger > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-normal.break-words.leading-tight",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "Fig|Piper|JJ",
+      "1": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.worktree.auto-create",
+    "source": "Automatically create a new {0} workspace when the conversation starts",
+    "target": "会话开始时自动创建新的 {0} 工作区",
+    "context": "Antigravity 2.39.0 环境选择器新建工作区选项副标题（自动创建 VCS 工作区），保留 VCS 名称",
+    "scope": "generic",
+    "selector": "button.main-row-trigger > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-normal.break-words.leading-tight",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "Fig|Piper|JJ"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.worktree.from-and-reuse",
+    "source": "Worktree from {0}, and reuse {1}",
+    "target": "从 {0} 创建工作树，并复用 {1}",
+    "context": "Antigravity 2.39.0 环境选择器新建工作树选项副标题（创建工作树并复用目录），保留仓库与目录名",
+    "scope": "generic",
+    "selector": "button.main-row-trigger > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-normal.break-words.leading-tight",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+",
+      "1": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.worktree.from",
+    "source": "Worktree from {0}",
+    "target": "从 {0} 创建工作树",
+    "context": "Antigravity 2.39.0 环境选择器新建工作树选项副标题，保留仓库目录名",
+    "scope": "generic",
+    "selector": "button.main-row-trigger > span:is(.text-xs,.text-sm).text-muted-foreground.whitespace-normal.break-words.leading-tight",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!.*, and reuse ).+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.env.select-tooltip",
+    "source": "Select Environment ({0})",
+    "target": "选择环境（{0}）",
+    "context": "Antigravity 2.39.0 环境选择器触发按钮悬停提示（带快捷键），保留快捷键",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"] span.opacity-70",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.model.disabled-aria",
+    "source": "Model: {0}",
+    "target": "模型：{0}",
+    "context": "Antigravity 2.39.0 模型选择器禁用状态触发按钮的无障碍名称，保留模型名称与附加说明",
+    "scope": "generic",
+    "selector": "[data-testid=\"model-selector-trigger\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.seasonal.hide-snow",
+    "source": "hide snow",
+    "target": "隐藏飘雪",
+    "context": "Antigravity 2.39.0 节日飘雪特效关闭按钮文字",
+    "scope": "generic",
+    "selector": "[data-testid=\"holiday-frost-dismiss-button\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.attachment.pdf",
+    "source": "PDF attachment",
+    "target": "PDF 附件",
+    "context": "Antigravity 2.39.0 输入框 PDF 附件无文件名时的默认悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.attachment.csv",
+    "source": "CSV spreadsheet attachment",
+    "target": "CSV 表格附件",
+    "context": "Antigravity 2.39.0 输入框 CSV 表格附件无文件名时的默认悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.attachment.json",
+    "source": "JSON attachment",
+    "target": "JSON 附件",
+    "context": "Antigravity 2.39.0 输入框 JSON 附件无文件名时的默认悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.attachment.markdown",
+    "source": "Markdown attachment",
+    "target": "Markdown 附件",
+    "context": "Antigravity 2.39.0 输入框 Markdown 附件无文件名时的默认悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.attachment.document",
+    "source": "Document attachment",
+    "target": "文档附件",
+    "context": "Antigravity 2.39.0 输入框文档附件无文件名时的默认悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.attachment.zip",
+    "source": "Zip attachment",
+    "target": "Zip 附件",
+    "context": "Antigravity 2.39.0 输入框压缩包附件无文件名时的默认悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.attachment.file",
+    "source": "File attachment",
+    "target": "文件附件",
+    "context": "Antigravity 2.39.0 输入框通用文件附件无文件名时的默认悬停提示",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.voice.no-audio-device-sr",
+    "source": "No audio from {0}. Switch microphone.",
+    "target": "未检测到来自 {0} 的音频。切换麦克风。",
+    "context": "Antigravity 2.39.0 语音输入未检测到指定麦克风音频时的屏幕阅读器播报，保留设备名",
+    "scope": "generic",
+    "selector": "span.sr-only[role=\"status\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.voice.no-mic-audio-sr",
+    "source": "No mic audio detected. Switch microphone.",
+    "target": "未检测到麦克风音频。切换麦克风。",
+    "context": "Antigravity 2.39.0 语音输入未检测到麦克风音频时的屏幕阅读器播报",
+    "scope": "generic",
+    "selector": "span.sr-only[role=\"status\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.voice.unmute-antigravity-shortcut",
+    "source": "Unmute Antigravity ({0})",
+    "target": "取消静音 Antigravity（{0}）",
+    "context": "Antigravity 2.39.0 语音通话栏取消静音 Antigravity 按钮的悬停提示（带快捷键），保留快捷键",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.voice.mute-antigravity-shortcut",
+    "source": "Mute Antigravity ({0})",
+    "target": "静音 Antigravity（{0}）",
+    "context": "Antigravity 2.39.0 语音通话栏静音 Antigravity 按钮的悬停提示（带快捷键），保留快捷键",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": ".+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.voice.speed-aria",
+    "source": "Voice speed, {0}x",
+    "target": "语音速度，{0}x",
+    "context": "Antigravity 2.39.0 语音通话栏语速按钮的无障碍名称，保留倍速数值",
+    "scope": "generic",
+    "selector": "[data-testid=\"voice-call-speed\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[0-9]+(?:\\.[0-9]+)?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.queued.send-now-aria",
+    "source": "Send now: {0}",
+    "target": "立即发送：{0}",
+    "context": "Antigravity 2.39.0 排队消息栏“立即发送”按钮的无障碍名称，保留消息摘要",
+    "scope": "generic",
+    "selector": "[data-testid=\"queued-decorators\"] button[data-queued-action=\"send-now\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.send-disabled.workspace-switch-toast",
+    "source": "The selected workspace can't be found. Switch locations to send.",
+    "target": "找不到所选工作区。请切换位置后再发送。",
+    "context": "Antigravity 2.39.0 所选工作区在当前位置找不到（可切换位置）时的发送受阻提示（通知标题）",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.send-disabled.workspace-switch-tooltip",
+    "source": "The selected workspace can't be found. Switch locations to send.",
+    "target": "找不到所选工作区。请切换位置后再发送。",
+    "context": "Antigravity 2.39.0 所选工作区在当前位置找不到（可切换位置）时的发送受阻提示（发送按钮悬停提示）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.send-disabled.project-switch-toast",
+    "source": "The selected project can't be found. Switch locations to send.",
+    "target": "找不到所选项目。请切换位置后再发送。",
+    "context": "Antigravity 2.39.0 所选项目在当前位置找不到（可切换位置）时的发送受阻提示（通知标题）",
+    "scope": "generic",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.send-disabled.project-switch-tooltip",
+    "source": "The selected project can't be found. Switch locations to send.",
+    "target": "找不到所选项目。请切换位置后再发送。",
+    "context": "Antigravity 2.39.0 所选项目在当前位置找不到（可切换位置）时的发送受阻提示（发送按钮悬停提示）",
+    "scope": "generic",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.user-message.expand-aria",
+    "source": "Expand message",
+    "target": "展开消息",
+    "context": "Antigravity 2.39.0 折叠状态用户消息容器的无障碍名称",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-input-step\"] [data-testid=\"user-message-content\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "contentBoundary": "[data-testid=\"user-input-step\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.user-message.view-video-aria",
+    "source": "View video attachment {0}",
+    "target": "查看视频附件 {0}",
+    "context": "Antigravity 2.39.0 用户消息中无自定义描述的视频附件预览按钮无障碍名称，序号严格限定正整数",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-input-step\"] [data-testid=\"user-message-media-scroll\"] button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "contentBoundary": "[data-testid=\"user-input-step\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[1-9]\\d*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.user-message.view-image-aria",
+    "source": "View image attachment {0}",
+    "target": "查看图片附件 {0}",
+    "context": "Antigravity 2.39.0 用户消息中无自定义描述的图片附件预览按钮无障碍名称，序号严格限定正整数",
+    "scope": "generic",
+    "selector": "[data-testid=\"user-input-step\"] [data-testid=\"user-message-media-scroll\"] button",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "contentBoundary": "[data-testid=\"user-input-step\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[1-9]\\d*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.rules.fallback-title",
+    "source": "Rule {0}",
+    "target": "规则 {0}",
+    "context": "Antigravity 2.39.0 规则列表中无文件路径时的默认兜底标题，序号严格限定正整数",
+    "scope": "generic",
+    "selector": "[data-testid=\"doc-row-title\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"doc-row-title\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "[1-9]\\d*"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.workspace.declared-perms.no-folder",
+    "source": "No folder selected",
+    "target": "未选择文件夹",
+    "context": "Antigravity 2.39.0 插件声明权限配置表单中目录参数的未选择占位文案",
+    "scope": "permission",
+    "selector": "[data-testid=\"declared-permissions-arg\"] span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "contentBoundary": "[data-testid=\"declared-permissions-arg\"] span.truncate",
+    "reviewed": true
+  }
+]

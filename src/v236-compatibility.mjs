@@ -63,9 +63,22 @@ export function checkV236SearchCompatibility(source, queries, closing) {
   const result = marker('agent-remote-session-search-result').some(button => button.tag === 'button'
     && matching('span', 'truncate font-medium text-foreground').some(sender => contains(button, sender))
     && matching('p', 'm-0 line-clamp-2 text-sm text-muted-foreground').some(snippet => childOf(button, snippet))
-    && marker('agent-remote-session-search-thread-badge').some(badge => contains(button, badge)
-      && /["']Thread reply["']/.test(badge.props) && /`Thread: \$\{/.test(badge.props)
-      && matching('span', 'truncate').some(root => childOf(badge, root) && /["']In thread["']/.test(content(root)))));
+    && marker('agent-remote-session-search-thread-badge').some(badge => {
+      if (!contains(button, badge)) return false;
+      const inline = /["']Thread reply["']/.test(badge.props) && /`Thread: \$\{/.test(badge.props)
+        && matching('span', 'truncate').some(root => childOf(badge, root) && /["']In thread["']/.test(content(root)));
+      if (inline) return true;
+      // 2.39 hoists the thread badge title and fallback label into local variables.
+      const titleVar = badge.props.match(/\btitle\s*:\s*([\w$]+)(?=\s*[,}])/)?.[1];
+      const textNode = matching('span', 'truncate').find(root => childOf(badge, root));
+      const textVar = textNode && content(textNode).match(/^,\s*([\w$]+)\s*$/)?.[1];
+      if (!titleVar || !textVar) return false;
+      const before = source.slice(Math.max(0, button.start - 1500), button.start);
+      const esc = name => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp(`\\b${esc(titleVar)}\\s*=\\s*["']Thread: ["']\\s*\\+`).test(before)
+        && new RegExp(`\\b${esc(titleVar)}\\s*=\\s*["']Thread reply["']`).test(before)
+        && new RegExp(`\\b${esc(textVar)}\\s*=\\s*["']In thread["']`).test(before);
+    }));
   const errors = marker('agent-remote-session-search-error');
   const row = errors.some(node => node.tag === 'div'
     && matching('span', 'min-w-0 truncate').some(text => childOf(node, text)));

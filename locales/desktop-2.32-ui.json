@@ -1445,6 +1445,14 @@
     "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
     "template": true,
     "capturePatterns": ["[^\\n]+", "[^\\n]+", "[\\s\\S]+"],
+    "captureMappings": {
+      "0": {
+        "this site": "此网站"
+      },
+      "1": {
+        "this site": "此网站"
+      }
+    },
     "reviewed": true
   },
   {
@@ -1458,6 +1466,14 @@
     "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
     "template": true,
     "capturePatterns": ["[^\\n]+", "[^\\n]+"],
+    "captureMappings": {
+      "0": {
+        "this site": "此网站"
+      },
+      "1": {
+        "this site": "此网站"
+      }
+    },
     "reviewed": true
   },
   {
@@ -1487,6 +1503,13 @@
     "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
     "template": true,
     "capturePatterns": ["[^\\n]+", "[^\\n]+"],
+    "captureMappings": {
+      "1": {
+        "a HID device": "HID 设备",
+        "a USB device": "USB 设备",
+        "a serial port": "串口设备"
+      }
+    },
     "reviewed": true
   },
   {
@@ -1497,6 +1520,13 @@
     "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
     "template": true,
     "capturePatterns": ["[^\\n]+", "[^\\n]+"],
+    "captureMappings": {
+      "1": {
+        "a HID device": "HID 设备",
+        "a USB device": "USB 设备",
+        "a serial port": "串口设备"
+      }
+    },
     "reviewed": true
   },
   {
@@ -1507,6 +1537,13 @@
     "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
     "template": true,
     "capturePatterns": ["[^\\n]+"],
+    "captureMappings": {
+      "0": {
+        "a HID device": "HID 设备",
+        "a USB device": "USB 设备",
+        "a serial port": "串口设备"
+      }
+    },
     "reviewed": true
   },
   {
@@ -1517,6 +1554,13 @@
     "selector": "[data-testid=\"webview-device-chooser-bubble\"]",
     "template": true,
     "capturePatterns": ["[^\\n]+"],
+    "captureMappings": {
+      "0": {
+        "a HID device": "HID 设备",
+        "a USB device": "USB 设备",
+        "a serial port": "串口设备"
+      }
+    },
     "reviewed": true
   },
   {

@@ -1,0 +1,1997 @@
+[
+  {
+    "id": "v239.computer.policies.title",
+    "source": "Computer Use",
+    "target": "电脑操控",
+    "context": "Antigravity 2.39.0 应用设置页电脑操控应用权限分组新标题",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies\"] h3.m-0.font-medium",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.policies.subtitle",
+    "source": "Control which apps the agent can use without asking. Terminals, code editors, password managers, and System Settings are always blocked.",
+    "target": "控制智能体无需询问即可使用的应用。终端、代码编辑器、密码管理器和“系统设置”始终被禁止使用。",
+    "context": "Antigravity 2.39.0 应用设置页电脑操控应用权限分组说明（权限，重点校审）",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies\"] > div.space-y-2 > div.flex.flex-col.gap-1 > div.text-sm.text-muted-foreground.leading-relaxed",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.policies.status-tampered",
+    "source": "App permissions were reset. Every app asks again.",
+    "target": "应用权限已重置。所有应用都将重新询问。",
+    "context": "Antigravity 2.39.0 电脑操控应用权限存储重置提示（2.39 标点改为句号，重点校审）",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies-status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.policies.empty",
+    "source": "No saved app permissions.",
+    "target": "尚无已保存的应用权限。",
+    "context": "Antigravity 2.39.0 电脑操控应用权限空状态提示",
+    "scope": "settings",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policies\"] div.px-3.py-2\\.5.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.unverified",
+    "source": "Unverified",
+    "target": "未验证",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片未验证身份警示徽标（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-app-policy\"] > span.shrink-0",
+    "contentBoundary": "[data-testid=\"computer-app-policy\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.identity-checking",
+    "source": "Checking app identity…",
+    "target": "正在检查应用身份…",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验中（2.39 外层新增 span.truncate 包裹）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"inline-permission-card\"] span.flex.min-h-5.min-w-0.items-center.gap-1\\.5.text-sm > span.truncate, [data-testid=\"interaction-takeover-card\"] span.flex.min-h-5.min-w-0.items-center.gap-1\\.5.text-sm > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.identity-slow",
+    "source": "App identity check is taking longer than expected",
+    "target": "应用身份检查耗时超出预期",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验超时头部提示（2.39 外层新增 span.truncate 包裹）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"inline-permission-card\"] span.flex.min-h-5.min-w-0.items-center.gap-1\\.5.text-sm.font-medium.text-warning > span.truncate, [data-testid=\"interaction-takeover-card\"] span.flex.min-h-5.min-w-0.items-center.gap-1\\.5.text-sm.font-medium.text-warning > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.identity-failed",
+    "source": "Could not verify app identity",
+    "target": "无法验证应用身份",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验失败头部提示（2.39 外层新增 span.truncate 包裹）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"inline-permission-card\"] span.flex.min-h-5.min-w-0.items-center.gap-1\\.5.text-sm.font-medium.text-warning > span.truncate, [data-testid=\"interaction-takeover-card\"] span.flex.min-h-5.min-w-0.items-center.gap-1\\.5.text-sm.font-medium.text-warning > span.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.never-offered",
+    "source": "Always isn't offered for {0}: it can reach your messages, files, or the web.",
+    "target": "{0} 不提供“始终允许”选项：它可以访问你的消息、文件或网络。",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片高风险应用不提供始终允许说明（重点校审），应用名称保持原文",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-muted-foreground > span:not([data-testid])",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.verify-wait",
+    "source": "Allow stays disabled until {0} verifies this app. You can wait, retry, or deny.",
+    "target": "在 {0} 验证此应用之前，“允许”选项保持禁用。你可以等待、重试或拒绝。",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验超时说明（2.39 改为 text-muted-foreground 与 gap-1.5）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-muted-foreground > span.flex.flex-wrap.items-center.gap-1\\.5 > span:first-child",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.verify-failed-retry",
+    "source": "Couldn’t verify this app with {0}. Allow stays disabled — retry or deny.",
+    "target": "无法通过 {0} 验证此应用。“允许”选项保持禁用，请重试或拒绝。",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验失败且可重试说明（2.39 样式更新，重点校审）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-muted-foreground > span.flex.flex-wrap.items-center.gap-1\\.5 > span:first-child",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.verify-failed-deny",
+    "source": "Couldn’t verify this app with {0}. Allow stays disabled — deny this request.",
+    "target": "无法通过 {0} 验证此应用。“允许”选项保持禁用，请拒绝此请求。",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验失败且不可重试说明（2.39 样式更新，重点校审）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-muted-foreground > span.flex.flex-wrap.items-center.gap-1\\.5 > span:first-child",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.verify-wait-host",
+    "source": "Allow stays disabled until the host verifies this app. You can wait, retry, or deny.",
+    "target": "在宿主应用验证此应用之前，“允许”选项保持禁用。你可以等待、重试或拒绝。",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验超时说明（未取得宿主名称，2.39 样式更新）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-muted-foreground > span.flex.flex-wrap.items-center.gap-1\\.5 > span:first-child",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.verify-failed-retry-host",
+    "source": "Couldn’t verify this app with the host. Allow stays disabled — retry or deny.",
+    "target": "无法通过宿主应用验证此应用。“允许”选项保持禁用，请重试或拒绝。",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验失败且可重试（未取得宿主名称，2.39 样式更新）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-muted-foreground > span.flex.flex-wrap.items-center.gap-1\\.5 > span:first-child",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.verify-failed-deny-host",
+    "source": "Couldn’t verify this app with the host. Allow stays disabled — deny this request.",
+    "target": "无法通过宿主应用验证此应用。“允许”选项保持禁用，请拒绝此请求。",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片身份核验失败且不可重试（未取得宿主名称，2.39 样式更新）",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "div.flex.flex-col.gap-1.text-sm.text-muted-foreground > span.flex.flex-wrap.items-center.gap-1\\.5 > span:first-child",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.card.option-always",
+    "source": "Always allow {0}",
+    "target": "始终允许 {0}",
+    "context": "Antigravity 2.39.0 电脑应用访问卡片“始终允许”选项（权限，重点校审），应用名称保持原文",
+    "scope": "permission-request",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"ask-question-option-text\"] > .md-divider-spacing > p:not(:has(*)), [data-testid=\"ask-question-option-text\"]:not(:has(*)), [data-testid=\"inline-permission-card\"] [data-testid=\"computer-app-policy-always\"] span.break-words.min-w-0",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!.*\\(still asks before deleting or sending\\))[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.badge",
+    "source": "Confirmation",
+    "target": "确认",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片头部类别标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.inline-flex.items-center.gap-1.text-xs.text-muted-foreground > span:not([class])",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.verifying",
+    "source": "Verifying action…",
+    "target": "正在验证操作…",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片加载回执中提示",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] div.flex.items-center.gap-2.text-sm.text-muted-foreground > span:not([class])",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.announce-with-title",
+    "source": "Confirmation required: {0}",
+    "target": "需要确认：{0}",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片无障碍播报（带操作摘要）",
+    "scope": "notification",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.announce",
+    "source": "Confirmation required",
+    "target": "需要确认",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片无障碍播报（无回执摘要）",
+    "scope": "notification",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "#a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.label-to",
+    "source": "To",
+    "target": "发送至",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片回执详情字段标签：收件人",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] dl > dt",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.label-target",
+    "source": "Target",
+    "target": "目标",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片回执详情字段标签：目标元素",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] dl > dt",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.label-window",
+    "source": "Window",
+    "target": "窗口",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片回执详情字段标签：窗口标题",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] dl > dt",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.label-site",
+    "source": "Site",
+    "target": "网站",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片回执详情字段标签：网站域名",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] dl > dt",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.label-message",
+    "source": "Message",
+    "target": "消息",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片回执详情字段标签：发送/共享消息正文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] dl > dt",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.label-text",
+    "source": "Text",
+    "target": "文本",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片回执详情字段标签：输入文本内容",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] dl > dt",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.status-allowed",
+    "source": "Action allowed.",
+    "target": "已允许此操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片已处理状态：允许",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.status-denied",
+    "source": "Action denied.",
+    "target": "已拒绝此操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片已处理状态：拒绝",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.status-dismissed",
+    "source": "Action dismissed.",
+    "target": "已忽略此操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片已处理状态：忽略/接管",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.status-gone",
+    "source": "This request is no longer available.",
+    "target": "此请求已不再可用。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片请求失效提示（2.39 迁移为 p 元素）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.status-answered",
+    "source": "Already answered — nothing was performed.",
+    "target": "该请求已处理，未执行任何操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片已处理状态说明（2.39 迁移为 p 元素，重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.credentials-app",
+    "source": "Enter credentials directly in the app, then reply in chat.",
+    "target": "请直接在应用中输入凭据，然后在聊天中回复。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片安全输入框提示（未取得应用名称，重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.credentials-named",
+    "source": "Enter credentials directly in {0}, then reply in chat.",
+    "target": "请直接在 {0} 中输入凭据，然后在聊天中回复。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片安全输入框提示（重点校审），应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!the app$)[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.cannot-allow-curly",
+    "source": "This action can’t be allowed.",
+    "target": "无法允许此操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片不可允许提示（弯撇号，重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.cannot-allow-preview",
+    "source": "Target preview unavailable. This action can’t be allowed.",
+    "target": "目标预览不可用。无法允许此操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片缺少目标预览不可允许提示（重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.msg-cannot-allow",
+    "source": "This action can't be allowed.",
+    "target": "无法允许此操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片错误提示与播报（直撇号，重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-message\"], [data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground, #a11y-live-announcer-polite, #a11y-live-announcer-assertive",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.open-desktop-app",
+    "source": "Open the desktop app to review and allow this action.",
+    "target": "请打开桌面应用查看并允许此操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片无本地桥接时的引导提示（未取得宿主名称，重点校审）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.open-host",
+    "source": "Open {0} to review and allow this action.",
+    "target": "请打开 {0} 查看并允许此操作。",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片无本地桥接时的引导提示（重点校审），宿主应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] p.m-0.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!the desktop app$)[\\s\\S]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.enter-myself",
+    "source": "I’ll enter it",
+    "target": "我来输入",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片安全输入框自行输入按钮",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-take-over\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.title-ready",
+    "source": "Computer access ready",
+    "target": "电脑访问已就绪",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片标题：权限已就绪",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] span.min-w-0.truncate.text-compact.font-medium.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.title-required",
+    "source": "Computer access required",
+    "target": "需要电脑访问权限",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片标题：需要系统权限",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] span.min-w-0.truncate.text-compact.font-medium.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.pane-accessibility",
+    "source": "Accessibility",
+    "target": "辅助功能",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片权限项：辅助功能",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid^=\"computer-permissions-row-\"] > span.min-w-0.truncate.text-sm.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.pane-device-control",
+    "source": "Device Control and Data Access",
+    "target": "设备控制与数据访问",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片权限项：设备控制与数据访问",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid^=\"computer-permissions-row-\"] > span.min-w-0.truncate.text-sm.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.badge-granted",
+    "source": "Granted",
+    "target": "已授予",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片已授予无障碍状态文本",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid^=\"computer-permissions-badge-\"] > span.sr-only",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.badge-required",
+    "source": "Required",
+    "target": "必需",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片缺失权限状态标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid^=\"computer-permissions-badge-\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.relaunch-btn",
+    "source": "Relaunch",
+    "target": "重新启动",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片重新启动按钮",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-relaunch\"], [data-testid=\"computer-permissions-relaunch-hint\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.open-aria",
+    "source": "Open Settings for {0}",
+    "target": "打开{0}设置",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片打开设置按钮无障碍标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"computer-permissions-open-\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "Accessibility|Device Control and Data Access|Screen Recording"
+    },
+    "captureMappings": {
+      "0": {
+        "Accessibility": "辅助功能",
+        "Device Control and Data Access": "设备控制与数据访问",
+        "Screen Recording": "屏幕录制"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.open-again-aria",
+    "source": "Open Settings again for {0}",
+    "target": "再次打开{0}设置",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片等待中再次打开设置按钮无障碍标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid^=\"computer-permissions-open-\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "Accessibility|Device Control and Data Access|Screen Recording"
+    },
+    "captureMappings": {
+      "0": {
+        "Accessibility": "辅助功能",
+        "Device Control and Data Access": "设备控制与数据访问",
+        "Screen Recording": "屏幕录制"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.status-granted",
+    "source": "Computer access granted.",
+    "target": "已授予电脑访问权限。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片状态提示：权限已全部授予",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.status-relaunch-app",
+    "source": "Relaunch the app to apply Screen Recording.",
+    "target": "重新启动此应用以应用屏幕录制权限。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片状态提示：需重启以生效录屏权限（未取得宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.status-relaunch-host",
+    "source": "Relaunch {0} to apply Screen Recording.",
+    "target": "重新启动 {0} 以应用屏幕录制权限。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片状态提示：需重启以生效录屏权限，宿主应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!the app$)[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.status-app-needs-one",
+    "source": "The app needs {0} to use your computer.",
+    "target": "此应用需要{0}权限才能使用你的电脑。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片状态提示：缺少单项权限（未取得宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "Accessibility|Device Control and Data Access|Screen Recording"
+    },
+    "captureMappings": {
+      "0": {
+        "Accessibility": "辅助功能",
+        "Device Control and Data Access": "设备控制与数据访问",
+        "Screen Recording": "屏幕录制"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.status-host-needs-one",
+    "source": "{0} needs {1} to use your computer.",
+    "target": "{0} 需要{1}权限才能使用你的电脑。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片状态提示：缺少单项权限（2.39 迁移为 p[role=status]），宿主名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!The app$)[^\\n]+?",
+      "1": "Accessibility|Device Control and Data Access|Screen Recording"
+    },
+    "captureMappings": {
+      "1": {
+        "Accessibility": "辅助功能",
+        "Device Control and Data Access": "设备控制与数据访问",
+        "Screen Recording": "屏幕录制"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.status-app-needs-both",
+    "source": "The app needs both permissions to use your computer.",
+    "target": "此应用需要这两项权限才能使用你的电脑。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片状态提示：同时缺少两项权限（未取得宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.status-host-needs-both",
+    "source": "{0} needs both permissions to use your computer.",
+    "target": "{0} 需要这两项权限才能使用你的电脑。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片状态提示：同时缺少两项权限，宿主名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!The app$)[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.guide-enable-app-stale",
+    "source": "Enable the app in System Settings, or drag it in. Already enabled? Remove and re-add the app.",
+    "target": "请在“系统设置”中启用此应用，或将其拖入。已启用？请移除后重新添加此应用。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片等待超时引导（有辅助拖入窗口，未取得宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.guide-enable-app",
+    "source": "Enable the app in System Settings, or drag it in.",
+    "target": "请在“系统设置”中启用此应用，或将其拖入。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片引导（有辅助拖入窗口，未取得宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.guide-enable-host-stale",
+    "source": "Enable {0} in System Settings, or drag it in. Already enabled? Remove and re-add {1}.",
+    "target": "请在“系统设置”中启用 {0}，或将其拖入。已启用？请移除后重新添加 {1}。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片等待超时引导（有辅助拖入窗口），宿主名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!the app$)[^\\n]+?",
+      "1": "(?!the app$)[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.guide-enable-host",
+    "source": "Enable {0} in System Settings, or drag it in.",
+    "target": "请在“系统设置”中启用 {0}，或将其拖入。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片引导（有辅助拖入窗口），宿主名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!the app$)[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.guide-add-app-stale",
+    "source": "Add the app in System Settings and enable it. Already enabled? Remove and re-add the app.",
+    "target": "请在“系统设置”中添加此应用并启用。已启用？请移除后重新添加此应用。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片等待超时引导（手动添加，未取得宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.guide-add-app",
+    "source": "Add the app in System Settings and enable it.",
+    "target": "请在“系统设置”中添加此应用并启用。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片引导（手动添加，未取得宿主名称）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.guide-add-host-stale",
+    "source": "Add {0} in System Settings and enable it. Already enabled? Remove and re-add {1}.",
+    "target": "请在“系统设置”中添加 {0} 并启用。已启用？请移除后重新添加 {1}。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片等待超时引导（手动添加），宿主名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!the app$)[^\\n]+?",
+      "1": "(?!the app$)[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.permissions.guide-add-host",
+    "source": "Add {0} in System Settings and enable it.",
+    "target": "请在“系统设置”中添加 {0} 并启用。",
+    "context": "Antigravity 2.39.0 电脑系统权限引导卡片引导（手动添加），宿主名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-permissions-card\"] p[role=\"status\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!the app$)[^\\n]+?"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.subagent.starting-browser",
+    "source": "Starting Browser Use",
+    "target": "正在启动浏览器操控",
+    "context": "Antigravity 2.39.0 浏览器子智能体工作反馈行：启动默认浏览器操控",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"browser-subagent-row\"] span.truncate.min-w-0, [data-testid=\"computer-subagent-row\"] span.min-w-0.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.subagent.started-browser",
+    "source": "Started Browser Use",
+    "target": "已启动浏览器操控",
+    "context": "Antigravity 2.39.0 浏览器子智能体工作反馈行：已启动默认浏览器操控",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"browser-subagent-row\"] span.truncate.min-w-0, [data-testid=\"computer-subagent-row\"] span.min-w-0.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.subagent.starting-computer",
+    "source": "Starting Computer Use",
+    "target": "正在启动电脑操控",
+    "context": "Antigravity 2.39.0 电脑子智能体工作反馈行：启动默认电脑操控",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"browser-subagent-row\"] span.truncate.min-w-0, [data-testid=\"computer-subagent-row\"] span.min-w-0.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.subagent.started-computer",
+    "source": "Started Computer Use",
+    "target": "已启动电脑操控",
+    "context": "Antigravity 2.39.0 电脑子智能体工作反馈行：已启动默认电脑操控",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"browser-subagent-row\"] span.truncate.min-w-0, [data-testid=\"computer-subagent-row\"] span.min-w-0.truncate",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.subagent.starting-custom",
+    "source": "Starting {0}",
+    "target": "正在启动 {0}",
+    "context": "Antigravity 2.39.0 浏览器/电脑子智能体工作反馈行启动前缀，自定义角色名保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"browser-subagent-row\"] span.truncate.min-w-0, [data-testid=\"computer-subagent-row\"] span.min-w-0.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.subagent.started-custom",
+    "source": "Started {0}",
+    "target": "已启动 {0}",
+    "context": "Antigravity 2.39.0 浏览器/电脑子智能体工作反馈行已启动前缀，自定义角色名保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"browser-subagent-row\"] span.truncate.min-w-0, [data-testid=\"computer-subagent-row\"] span.min-w-0.truncate",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.toggle-one",
+    "source": "1 computer step",
+    "target": "1 个电脑步骤",
+    "context": "Antigravity 2.39.0 侧栏子智能体折叠按钮：1 个电脑步骤",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"subagent-steps-toggle\"] > span.tabular-nums",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.toggle-many",
+    "source": "{0} computer steps",
+    "target": "{0} 个电脑步骤",
+    "context": "Antigravity 2.39.0 侧栏子智能体折叠按钮：多个电脑步骤",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"subagent-steps-toggle\"] > span.tabular-nums",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.toggle-show-one-aria",
+    "source": "Show 1 computer step",
+    "target": "显示 1 个电脑步骤",
+    "context": "Antigravity 2.39.0 侧栏子智能体折叠按钮无障碍标签：显示 1 个电脑步骤",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"subagent-steps-toggle\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.toggle-hide-one-aria",
+    "source": "Hide 1 computer step",
+    "target": "隐藏 1 个电脑步骤",
+    "context": "Antigravity 2.39.0 侧栏子智能体折叠按钮无障碍标签：隐藏 1 个电脑步骤",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"subagent-steps-toggle\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.toggle-show-many-aria",
+    "source": "Show {0} computer steps",
+    "target": "显示 {0} 个电脑步骤",
+    "context": "Antigravity 2.39.0 侧栏子智能体折叠按钮无障碍标签：显示多个电脑步骤",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"subagent-steps-toggle\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.toggle-hide-many-aria",
+    "source": "Hide {0} computer steps",
+    "target": "隐藏 {0} 个电脑步骤",
+    "context": "Antigravity 2.39.0 侧栏子智能体折叠按钮无障碍标签：隐藏多个电脑步骤",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"subagent-steps-toggle\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.earlier-hide",
+    "source": "Hide earlier steps",
+    "target": "隐藏较早的步骤",
+    "context": "Antigravity 2.39.0 电脑子智能体步骤列表：隐藏较早步骤按钮",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-steps-earlier\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.earlier-show-one",
+    "source": "Show 1 earlier step",
+    "target": "显示 1 个较早的步骤",
+    "context": "Antigravity 2.39.0 电脑子智能体步骤列表：显示 1 个较早步骤按钮",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-steps-earlier\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.earlier-show-many",
+    "source": "Show {0} earlier steps",
+    "target": "显示 {0} 个较早的步骤",
+    "context": "Antigravity 2.39.0 电脑子智能体步骤列表：显示多个较早步骤按钮",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-steps-earlier\"]",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.loading",
+    "source": "Loading computer steps…",
+    "target": "正在加载电脑操控步骤…",
+    "context": "Antigravity 2.39.0 电脑子智能体步骤列表加载中提示",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-steps\"] div.px-2.py-1.text-xs.text-muted-foreground.tabular-nums",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.starting",
+    "source": "Starting computer…",
+    "target": "正在启动电脑操控…",
+    "context": "Antigravity 2.39.0 电脑子智能体步骤列表启动中空状态",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-steps\"] div.px-2.py-1.text-xs.text-muted-foreground.tabular-nums",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.empty",
+    "source": "No computer steps recorded",
+    "target": "未记录到电脑操控步骤",
+    "context": "Antigravity 2.39.0 电脑子智能体步骤列表空状态",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-steps\"] div.px-2.py-1.text-xs.text-muted-foreground.tabular-nums",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.showing-latest",
+    "source": "Showing latest {0} computer steps",
+    "target": "仅显示最近 {0} 个电脑操控步骤",
+    "context": "Antigravity 2.39.0 电脑子智能体步骤列表截断提示",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-steps\"] div.px-2.py-1.text-xs.text-muted-foreground.tabular-nums",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.steps.open-screenshot-aria",
+    "source": "Open computer screenshot",
+    "target": "打开电脑截图",
+    "context": "Antigravity 2.39.0 电脑子智能体步骤截图缩略图默认无障碍标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"computer-subagent-step-media\"] button",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.use-computer",
+    "source": "Use computer",
+    "target": "操控电脑",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：默认动作标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.using-computer",
+    "source": "Using computer",
+    "target": "正在操控电脑",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：进行中默认动作标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.open-app",
+    "source": "Open app",
+    "target": "打开应用",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：打开应用（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.focus-app",
+    "source": "Focus app",
+    "target": "聚焦应用",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：聚焦应用（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.inspect-window",
+    "source": "Inspect window",
+    "target": "检查窗口",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：检查窗口（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.capture-window",
+    "source": "Capture window",
+    "target": "截取窗口",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：截取窗口（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.capture-screen",
+    "source": "Capture screen",
+    "target": "截取屏幕",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：截取屏幕",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.click",
+    "source": "Click",
+    "target": "点击",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：点击",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.double-click",
+    "source": "Double-click",
+    "target": "双击",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：双击",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.right-click",
+    "source": "Right-click",
+    "target": "右键点击",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：右键点击",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.move-pointer",
+    "source": "Move pointer",
+    "target": "移动指针",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：移动指针",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.drag",
+    "source": "Drag",
+    "target": "拖动",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：拖动",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.type-text",
+    "source": "Type text",
+    "target": "输入文本",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：输入文本",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.select-option",
+    "source": "Select option",
+    "target": "选择选项",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：选择选项",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.press-key",
+    "source": "Press key",
+    "target": "按键",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：按键（无具体键位）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.scroll-up",
+    "source": "Scroll up",
+    "target": "向上滚动",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：向上滚动",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.scroll-down",
+    "source": "Scroll down",
+    "target": "向下滚动",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：向下滚动",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.scroll-left",
+    "source": "Scroll left",
+    "target": "向左滚动",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：向左滚动",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.scroll-right",
+    "source": "Scroll right",
+    "target": "向右滚动",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：向右滚动",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.scroll",
+    "source": "Scroll",
+    "target": "滚动",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：滚动（未指定方向）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.wait",
+    "source": "Wait",
+    "target": "等待",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：等待",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.one-action",
+    "source": "1 action",
+    "target": "1 项操作",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：批量操作 1 项",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.access-app",
+    "source": "Access app",
+    "target": "访问应用",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：访问应用（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.confirm-action",
+    "source": "Confirm action",
+    "target": "确认操作",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：等待敏感操作确认",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.many-actions",
+    "source": "{0} actions",
+    "target": "{0} 项操作",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：批量操作多项",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.open-named",
+    "source": "Open {0}",
+    "target": "打开 {0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：打开指定应用，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.focus-named",
+    "source": "Focus {0}",
+    "target": "聚焦 {0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：聚焦指定应用，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.inspect-named",
+    "source": "Inspect {0}",
+    "target": "检查 {0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：检查指定应用窗口，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.capture-named",
+    "source": "Capture {0}",
+    "target": "截取 {0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：截取指定应用窗口，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.press-named",
+    "source": "Press {0}",
+    "target": "按下 {0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：按下指定按键，键位名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.access-named",
+    "source": "Access {0}",
+    "target": "访问 {0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：请求访问指定应用，应用标识保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.use-named",
+    "source": "Use {0}",
+    "target": "使用 {0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：脚本操作单个应用，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.rejected",
+    "source": "Rejected {0}",
+    "target": "已拒绝：{0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：被用户拒绝的步骤前缀，步骤描述保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.canceled",
+    "source": "Canceled {0}",
+    "target": "已取消：{0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：被取消的步骤前缀，步骤描述保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.step.interrupted",
+    "source": "Interrupted {0}",
+    "target": "已中断：{0}",
+    "context": "Antigravity 2.39.0 电脑工具步骤摘要：被中断的步骤前缀，步骤描述保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-subagent-step\"] span.shimmer-text-mask span.shimmer-text-content",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^↔\\n]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.pill-thinking",
+    "source": "Thinking…",
+    "target": "正在思考…",
+    "context": "Antigravity 2.39.0 电脑实时视图光标标签：思考中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": ".agc-comp-pill span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.pill-dragging",
+    "source": "Dragging",
+    "target": "正在拖动",
+    "context": "Antigravity 2.39.0 电脑实时视图光标标签：拖动中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": ".agc-comp-pill span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.pill-clicking",
+    "source": "Clicking",
+    "target": "正在点击",
+    "context": "Antigravity 2.39.0 电脑实时视图光标标签：点击中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": ".agc-comp-pill span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.pill-selecting",
+    "source": "Selecting",
+    "target": "正在选择",
+    "context": "Antigravity 2.39.0 电脑实时视图光标标签：选择中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": ".agc-comp-pill span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.pill-typing",
+    "source": "Typing",
+    "target": "正在输入",
+    "context": "Antigravity 2.39.0 电脑实时视图光标标签：输入中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": ".agc-comp-pill span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.pill-scrolling",
+    "source": "Scrolling",
+    "target": "正在滚动",
+    "context": "Antigravity 2.39.0 电脑实时视图光标标签：滚动中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": ".agc-comp-pill span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.pill-reading",
+    "source": "Reading",
+    "target": "正在查看",
+    "context": "Antigravity 2.39.0 电脑实时视图光标标签：查看屏幕中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": ".agc-comp-pill span.shimmer-text-mask span.shimmer-text-content",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.tile-typing",
+    "source": "Typing",
+    "target": "正在输入",
+    "context": "Antigravity 2.39.0 智能体面板电脑视图卡片活动标签：输入中",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-agy-agents-pane] span.agy-tile-activity",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.reconnecting",
+    "source": "Reconnecting…",
+    "target": "正在重新连接…",
+    "context": "Antigravity 2.39.0 电脑实时视图断流重连角标",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-agy-reconnecting] > span",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.redacted-title",
+    "source": "Window hidden for privacy",
+    "target": "窗口已因隐私保护而隐藏",
+    "context": "Antigravity 2.39.0 电脑实时视图隐私遮罩标题",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-redacted\"] > span.text-compact.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.redact-secure-field",
+    "source": "A password or secure field is on screen",
+    "target": "屏幕上包含密码或安全输入字段",
+    "context": "Antigravity 2.39.0 电脑实时视图隐私遮罩原因：密码或安全输入框",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-redacted\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.redact-denied-app",
+    "source": "This app is excluded from computer view",
+    "target": "此应用已从电脑视图中排除",
+    "context": "Antigravity 2.39.0 电脑实时视图隐私遮罩原因：应用被排除",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-redacted\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.redact-browser-page",
+    "source": "This page is excluded from computer view",
+    "target": "此页面已从电脑视图中排除",
+    "context": "Antigravity 2.39.0 电脑实时视图隐私遮罩原因：页面被排除",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-redacted\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.redact-title-rule",
+    "source": "Window title matches a privacy rule",
+    "target": "窗口标题匹配隐私保护规则",
+    "context": "Antigravity 2.39.0 电脑实时视图隐私遮罩原因：窗口标题命中隐私规则",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-redacted\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.minimized",
+    "source": "{0} is minimized",
+    "target": "{0} 已最小化",
+    "context": "Antigravity 2.39.0 电脑实时视图窗口已最小化状态，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-minimized\"] > span.text-sm.text-muted-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.idle",
+    "source": "No active computer session",
+    "target": "当前没有活跃的电脑操控会话",
+    "context": "Antigravity 2.39.0 电脑实时视图无活跃会话空状态",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-idle\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.starting",
+    "source": "Starting computer view…",
+    "target": "正在启动电脑视图…",
+    "context": "Antigravity 2.39.0 电脑实时视图启动中状态",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-starting\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.locked",
+    "source": "Screen is locked",
+    "target": "屏幕已锁定",
+    "context": "Antigravity 2.39.0 电脑实时视图屏幕已锁定状态",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-locked\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.working",
+    "source": "Computer is working",
+    "target": "正在操控电脑",
+    "context": "Antigravity 2.39.0 电脑实时视图无预览但仍在工作的主标题",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-no-preview\"] > span.text-compact.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.preview-unavailable",
+    "source": "Live preview unavailable",
+    "target": "实时预览不可用",
+    "context": "Antigravity 2.39.0 电脑实时视图无预览副标题及未安装错误提示",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-error\"] > span.text-sm.text-muted-foreground, [data-testid=\"computer-live-state-no-preview\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.connect-failed",
+    "source": "Could not connect to computer view",
+    "target": "无法连接到电脑视图",
+    "context": "Antigravity 2.39.0 电脑实时视图可重试连接失败提示",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-error\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.unavailable",
+    "source": "Computer view is unavailable",
+    "target": "电脑视图不可用",
+    "context": "Antigravity 2.39.0 电脑实时视图不可用错误提示",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-live-state-error\"] > span.text-sm.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.windows-tablist-aria",
+    "source": "Computer windows",
+    "target": "电脑窗口",
+    "context": "Antigravity 2.39.0 电脑实时视图顶部窗口标签条无障碍标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "selector": "[data-testid=\"computer-live-window-strip\"]",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-confirm",
+    "source": "Confirm action",
+    "target": "确认操作",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：默认确认操作（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-sign-in",
+    "source": "Sign in",
+    "target": "登录",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：登录/安全输入（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-delete",
+    "source": "Delete",
+    "target": "删除",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：删除类别（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-send",
+    "source": "Send",
+    "target": "发送",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：发送类别（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-purchase",
+    "source": "Purchase",
+    "target": "购买",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：购买类别（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-share",
+    "source": "Share",
+    "target": "共享",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：共享类别（无应用名）",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-sign-in-to",
+    "source": "Sign in to {0}",
+    "target": "登录 {0}",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：登录指定应用，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-delete-in",
+    "source": "Delete in {0}",
+    "target": "在 {0} 中删除",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：在指定应用中删除，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-send-in",
+    "source": "Send in {0}",
+    "target": "在 {0} 中发送",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：在指定应用中发送，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-purchase-in",
+    "source": "Purchase in {0}",
+    "target": "在 {0} 中购买",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：在指定应用中购买，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-share-in",
+    "source": "Share in {0}",
+    "target": "在 {0} 中共享",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：在指定应用中共享，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-confirm-in",
+    "source": "Confirm action in {0}",
+    "target": "在 {0} 中确认操作",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片标题：在指定应用中确认操作，应用名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.title-allow-fallback",
+    "source": "Allow {0}?",
+    "target": "是否允许 {0}？",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片无本地桥接时的标题，操作描述保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "contentBoundary": "[data-testid=\"computer-confirmation-card\"] span.text-compact.font-semibold.text-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.confirm.agent-note",
+    "source": "Agent note: {0}",
+    "target": "智能体说明：{0}",
+    "context": "Antigravity 2.39.0 敏感操作确认卡片单节点智能体自述前缀，自述正文保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-testid=\"computer-confirmation-agent\"]:not(:has(> div.whitespace-pre-wrap))",
+    "contentBoundary": "[data-testid=\"computer-confirmation-agent\"]:not(:has(> div.whitespace-pre-wrap))",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.agent-unnamed",
+    "source": "Agent: unnamed",
+    "target": "智能体：未命名",
+    "context": "Antigravity 2.39.0 智能体面板卡片头与窗口条默认未命名智能体标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-agy-agents-pane] :is([data-agy-header], [data-agy-strip-row]) > span.truncate.shrink.min-w-0.text-muted-foreground",
+    "contentBoundary": "[data-agy-agents-pane] :is([data-agy-header], [data-agy-strip-row]) > span.truncate.shrink.min-w-0.text-muted-foreground",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.agent-named",
+    "source": "Agent: {0}",
+    "target": "智能体：{0}",
+    "context": "Antigravity 2.39.0 智能体面板卡片头与窗口条智能体标签前缀，动态名称保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-agy-agents-pane] :is([data-agy-header], [data-agy-strip-row]) > span.truncate.shrink.min-w-0.text-muted-foreground",
+    "contentBoundary": "[data-agy-agents-pane] :is([data-agy-header], [data-agy-strip-row]) > span.truncate.shrink.min-w-0.text-muted-foreground",
+    "template": true,
+    "capturePatterns": {
+      "0": "(?!unnamed$)[\\s\\S]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.chip-computer",
+    "source": "Computer",
+    "target": "电脑",
+    "context": "Antigravity 2.39.0 智能体面板电脑状态胶囊默认标签",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-agy-agents-pane] [data-agy-chip^=\"computer:\"]:not([data-agy-chip=\"computer:status\"])",
+    "contentBoundary": "[data-agy-agents-pane] [data-agy-chip^=\"computer:\"]:not([data-agy-chip=\"computer:status\"])",
+    "reviewed": true
+  },
+  {
+    "id": "v239.computer.live.chip-computer-app",
+    "source": "Computer · {0}",
+    "target": "电脑 · {0}",
+    "context": "Antigravity 2.39.0 智能体面板电脑状态胶囊默认标签带当前应用名，应用名保持原文",
+    "scope": "generic",
+    "selectorMode": "self",
+    "kind": "text",
+    "selector": "[data-agy-agents-pane] [data-agy-chip^=\"computer:\"]:not([data-agy-chip=\"computer:status\"])",
+    "contentBoundary": "[data-agy-agents-pane] [data-agy-chip^=\"computer:\"]:not([data-agy-chip=\"computer:status\"])",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]+"
+    },
+    "reviewed": true
+  }
+]

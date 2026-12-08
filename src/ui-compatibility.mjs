@@ -8,6 +8,7 @@ import { checkV236ContentCompatibility, checkV236FeedCardCompatibility, checkV23
 import { checkV237ContentCompatibility, checkV237MentionCompatibility, checkV237ReactionCompatibility,
   checkV237QuoteCompatibility, checkV237PlanFooterCompatibility } from './v237-compatibility.mjs';
 import { checkV238ComputerCompatibility, checkV238BrowserCompatibility, checkV238SettingsCompatibility, checkV238ContentCompatibility } from './v238-compatibility.mjs';
+import { checkV239SettingsCompatibility, checkV239TopicRouteCompatibility, checkV239ChatUiCompatibility, checkV239ComputerCompatibility, checkV239WorkspaceCompatibility, checkV239ContentCompatibility } from './v239-compatibility.mjs';
 import { closing, readElements } from './ui-structure.mjs';
 
 function structureQueries(source, nodes) {
@@ -161,6 +162,7 @@ export function checkUiCompatibility(source) {
   missing.push(...checkV236ContentCompatibility(source, queries, closing));
   missing.push(...checkV237ContentCompatibility(source, queries, closing));
   missing.push(...checkV238ContentCompatibility(source, queries, closing));
+  missing.push(...checkV239ContentCompatibility(source, queries, closing));
   const { matching, childOf, marker } = queries;
   const customizations = customizationStructures(queries);
   const requireRule = (name, valid) => { if (!valid) missing.push(name); };
@@ -229,7 +231,7 @@ export async function assertUiCompatibility(client, origin) {
       const response = await fetch('/main.js', { method: 'GET', credentials: 'omit',
         redirect: 'error', mode: 'same-origin', cache: 'force-cache', signal: AbortSignal.timeout(5000) });
       if (!response.ok) return { compatible: false, missing: ['static-script'] };
-      ${[closing, readElements, structureQueries, customizationStructures, checkPluginConfiguration, hasActivityRows, checkOwnedLabelCompatibility, checkContentCompatibility, checkFixedControlCompatibility, checkAdditionalContentCompatibility, checkV234ContentCompatibility, checkV235ContentCompatibility, checkV236FeedCardCompatibility, checkV236FeedDetailsCompatibility, checkV236SearchCompatibility, checkV236AgentMessageCompatibility, checkV236SessionRefCompatibility, checkV236ContentCompatibility, checkV237MentionCompatibility, checkV237ReactionCompatibility, checkV237QuoteCompatibility, checkV237PlanFooterCompatibility, checkV237ContentCompatibility, checkV238ComputerCompatibility, checkV238BrowserCompatibility, checkV238SettingsCompatibility, checkV238ContentCompatibility, checkUiCompatibility].map(fn => fn.toString()).join('\n')}
+      ${[closing, readElements, structureQueries, customizationStructures, checkPluginConfiguration, hasActivityRows, checkOwnedLabelCompatibility, checkContentCompatibility, checkFixedControlCompatibility, checkAdditionalContentCompatibility, checkV234ContentCompatibility, checkV235ContentCompatibility, checkV236FeedCardCompatibility, checkV236FeedDetailsCompatibility, checkV236SearchCompatibility, checkV236AgentMessageCompatibility, checkV236SessionRefCompatibility, checkV236ContentCompatibility, checkV237MentionCompatibility, checkV237ReactionCompatibility, checkV237QuoteCompatibility, checkV237PlanFooterCompatibility, checkV237ContentCompatibility, checkV238ComputerCompatibility, checkV238BrowserCompatibility, checkV238SettingsCompatibility, checkV238ContentCompatibility, checkV239SettingsCompatibility, checkV239TopicRouteCompatibility, checkV239ChatUiCompatibility, checkV239ComputerCompatibility, checkV239WorkspaceCompatibility, checkV239ContentCompatibility, checkUiCompatibility].map(fn => fn.toString()).join('\n')}
       return checkUiCompatibility(await response.text());
     } catch { return { compatible: false, missing: ['static-script'] }; }
   })()`;

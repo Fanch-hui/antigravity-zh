@@ -188,9 +188,18 @@ export function checkFixedControlCompatibility(source, queries, closing) {
       matching('div', 'flex-1 flex flex-col gap-1 min-w-0').some(body => childOf(owner, body)
         && matching('span', 'font-medium text-foreground').some(node => childOf(body, node)
           && /^,\s*["']Failed to parse settings\. Fix and restart\.["']\s*$/.test(content(node))))
-      && marker('settings-error-messages-copy-button').some(node => childOf(owner, node)
-        && /["']aria-label["']\s*:\s*[\w$]+\s*\?\s*["']Copied["']\s*:\s*["']Copy error messages["']/.test(node.props)
-        && /\btitle\s*:\s*[\w$]+\s*\?\s*["']Copied["']\s*:\s*["']Copy error messages["']/.test(node.props)));
+      && marker('settings-error-messages-copy-button').some(node => {
+        if (!childOf(owner, node)) return false;
+        const inline = /["']aria-label["']\s*:\s*[\w$]+\s*\?\s*["']Copied["']\s*:\s*["']Copy error messages["']/.test(node.props)
+          && /\btitle\s*:\s*[\w$]+\s*\?\s*["']Copied["']\s*:\s*["']Copy error messages["']/.test(node.props);
+        if (inline) return true;
+        // 2.39 hoists the copied/copy label ternary into a shared local variable.
+        const ariaVar = node.props.match(/["']aria-label["']\s*:\s*([\w$]+)(?=\s*[,}])/)?.[1];
+        const titleVar = node.props.match(/\btitle\s*:\s*([\w$]+)(?=\s*[,}])/)?.[1];
+        return Boolean(ariaVar && ariaVar === titleVar
+          && new RegExp(`\\b${escape(ariaVar)}\\s*=\\s*[\\w$]+\\s*\\?\\s*["']Copied["']\\s*:\\s*["']Copy error messages["']`)
+            .test(source.slice(Math.max(0, owner.start - 1500), owner.start)));
+      }));
     requireRule('settings-error-controls', valid);
   }
 
@@ -234,7 +243,7 @@ export function checkAdditionalContentCompatibility(source, queries, closing) {
       && marker('side-question-tab-header-prefix').some(prefix => childOf(owner, prefix)
         && /^,\s*[\w$]+\s*\|\|[\w$]+\.isEditing\s*\?\s*["']Side Question: ["']\s*:\s*["']Side Question["']\s*$/.test(content(prefix)))
       && marker('side-question-tab-header-name').some(name => childOf(owner, name)
-        && /["']aria-label["']\s*:\s*[\w$]+\.isEditing\s*\?\s*void 0\s*:\s*`Edit side question title: \$\{[\w$]+\}`/.test(name.props)));
+        && /["']aria-label["']\s*:\s*[\w$]+\.isEditing\s*\?\s*void 0\s*:\s*(?:`Edit side question title: \$\{[\w$]+\}`|["']Edit side question title: ["']\s*\+\s*[\w$]+)/.test(name.props)));
     const newHeader = marker('side-question-tab-header-title').some(owner =>
       /\btitle\s*:\s*["']New Side Question["']/.test(owner.props)
       && /,\s*["']New Side Question["']\s*$/.test(content(owner)));
@@ -352,12 +361,22 @@ export function checkAdditionalContentCompatibility(source, queries, closing) {
       });
     });
     const siteData = !marker('url-security-site-data-cleared').length || marker('url-security-popover').some(owner => {
+      const before = source.slice(Math.max(0, owner.start - 3500), owner.start);
+      const localTemplate = (node, prefix, suffix) => {
+        const variable = content(node).match(/^,\s*([\w$]+)\s*$/)?.[1];
+        return Boolean(variable && new RegExp(
+          `\\b${escape(variable)}\\s*=\\s*["']${prefix}["']\\s*\\+\\s*[\\w$]+\\.host\\s*\\+\\s*["']${suffix}["']`
+        ).test(before));
+      };
       const warning = matching('span', 'text-secondary-foreground leading-relaxed').some(node => contains(owner, node)
-        && /^,\s*["']Clearing cookies and site data for ["']\s*,\s*[\w$]+\.host\s*,\s*["'] may sign you out of this site\.["']\s*$/.test(content(node)));
+        && (/^,\s*["']Clearing cookies and site data for ["']\s*,\s*[\w$]+\.host\s*,\s*["'] may sign you out of this site\.["']\s*$/.test(content(node))
+          || localTemplate(node, 'Clearing cookies and site data for ', ' may sign you out of this site\\.')));
       const cleared = marker('url-security-site-data-cleared').some(node => contains(owner, node)
-        && /^,\s*["']Site data cleared for ["']\s*,\s*[\w$]+\.host\s*,\s*["']\.["']\s*$/.test(content(node)));
+        && (/^,\s*["']Site data cleared for ["']\s*,\s*[\w$]+\.host\s*,\s*["']\.["']\s*$/.test(content(node))
+          || localTemplate(node, 'Site data cleared for ', '\\.')));
       const failed = matching('span', 'text-error').some(node => contains(owner, node)
-        && /^,\s*["']Could not clear site data for ["']\s*,\s*[\w$]+\.host\s*,\s*["']\.["']\s*$/.test(content(node)));
+        && (/^,\s*["']Could not clear site data for ["']\s*,\s*[\w$]+\.host\s*,\s*["']\.["']\s*$/.test(content(node))
+          || localTemplate(node, 'Could not clear site data for ', '\\.')));
       return warning && cleared && failed;
     });
     requireRule('security-certificate-content', host && origin && summary && certificate && siteData);

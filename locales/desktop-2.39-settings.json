@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "v239.settings.shortcut-search-settings",
+    "source": "Search Settings",
+    "target": "搜索设置",
+    "context": "Antigravity 2.39.0 快捷键列表与命令面板中的“搜索设置”操作名称",
+    "scope": "generic",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.sandbox-command-policy",
+    "source": "Run commands in sandbox; ask before sensitive operations.",
+    "target": "在沙盒中运行命令；在进行敏感操作前询问。",
+    "context": "Antigravity 2.39.0 设置与权限预设中的默认沙盒命令策略说明（重点校审：权限）",
+    "scope": "generic",
+    "selector": ".max-w-2xl.mx-auto.flex-col.gap-4, [id^=\"dropdown-description-\"], [data-select-popup], [role=\"listbox\"], [data-testid^=\"permissions-preset-option-\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.search-result-model-selection",
+    "source": "Models › Model Selection",
+    "target": "模型 › 模型选择",
+    "context": "Antigravity 2.39.0 设置搜索结果项第二行：页面与分组名",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.search-result-model-selection-title",
+    "source": "Models › Model Selection",
+    "target": "模型 › 模型选择",
+    "context": "Antigravity 2.39.0 设置搜索结果项第二行悬停标题",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.guided-model-selection-label",
+    "source": "Guided model selection",
+    "target": "引导式模型选择",
+    "context": "Antigravity 2.39.0 设置“模型 › 模型选择”页开关标题与设置搜索项名称",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.guided-model-selection-description",
+    "source": "Use each model's recommended thinking level. Turn off to choose thinking levels manually.",
+    "target": "使用各模型推荐的思考强度。关闭后可手动选择思考强度。",
+    "context": "Antigravity 2.39.0 设置“模型 › 模型选择”页开关说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.telemetry-off-standalone",
+    "source": "Telemetry is turned off for your account. This means {0} does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts).",
+    "target": "你的账号已关闭遥测。这意味着 {0} 不会收集你的任何提示词、内容或模型回复，但仍会收集常规使用模式（例如功能采用率、活跃用户数）。",
+    "context": "Antigravity 2.39.0 设置页遥测关闭时的独立说明段落；产品名保持原值",
+    "scope": "settings",
+    "selector": "[data-testid=\"telemetry-setting-row\"]",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,80}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.browser-approved-sites-chrome",
+    "source": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires Google Chrome.",
+    "target": "允许、询问或禁止智能体在浏览器中访问或直接读取的网站（与“常规 → 权限”中的列表相同）。浏览器子智能体需要安装 Google Chrome。",
+    "context": "Antigravity 2.39.0 设置“浏览器”页已批准网站完整说明（需要 Google Chrome）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.browser-subagent-urls-chrome",
+    "source": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires Google Chrome.",
+    "target": "配置浏览器子智能体允许和禁止访问的网址（通过 /browser 调用）。需要安装 Google Chrome。",
+    "context": "Antigravity 2.39.0 设置“浏览器”页浏览器操作规则完整说明（需要 Google Chrome）",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.account-plan-adc",
+    "source": "Your plan (ADC)",
+    "target": "你的订阅方案 (ADC)",
+    "context": "Antigravity 2.39.0 设置“账号”页 ADC 认证状态下的方案标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.dictation-section",
+    "source": "Dictation",
+    "target": "听写",
+    "context": "Antigravity 2.39.0 设置“常规”页听写分组标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.search-result-dictation",
+    "source": "General › Dictation",
+    "target": "常规 › 听写",
+    "context": "Antigravity 2.39.0 设置搜索结果项第二行：常规 › 听写",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.search-result-dictation-title",
+    "source": "General › Dictation",
+    "target": "常规 › 听写",
+    "context": "Antigravity 2.39.0 设置搜索结果项第二行悬停标题：常规 › 听写",
+    "selector": "[data-testid=\"settings-search-results\"] li > span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "title",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.agent-emotes-label",
+    "source": "Agent emotes",
+    "target": "智能体表情动画",
+    "context": "Antigravity 2.39.0 设置“外观”页智能体头像表情动画开关标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.agent-emotes-description",
+    "source": "Play hover and status emotes on agent avatars",
+    "target": "在智能体头像上播放悬停和状态表情动画",
+    "context": "Antigravity 2.39.0 设置“外观”页智能体头像表情动画开关说明",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.nav-agent-access",
+    "source": "Agent Access",
+    "target": "智能体访问权限",
+    "context": "Antigravity 2.39.0 设置侧栏“智能体访问权限”导航项与页面标题",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.preset-full-machine",
+    "source": "Full machine",
+    "target": "完整本机",
+    "context": "Antigravity 2.39.0 设置“权限”中安全预设“完整本机”显示名称（重点校审：权限）",
+    "scope": "settings",
+    "selector": "[id^=\"dropdown-value-\"], [data-select-popup] [role=\"option\"] .truncate, span.font-semibold",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.preset-turbo-mode",
+    "source": "Turbo mode",
+    "target": "Turbo 模式",
+    "context": "Antigravity 2.39.0 设置“权限”中安全预设“Turbo 模式”显示名称（重点校审：权限）",
+    "scope": "settings",
+    "selector": "[id^=\"dropdown-value-\"], [data-select-popup] [role=\"option\"] .truncate, span.font-semibold",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.workspace-unavailable",
+    "source": "This workspace isn't available here right now.",
+    "target": "此工作区当前无法在此处使用。",
+    "context": "Antigravity 2.39.0 工作区设置页在当前环境不可用时的占位说明",
+    "selector": "div.p-6.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.project-unavailable",
+    "source": "This project isn't available here right now.",
+    "target": "此项目当前无法在此处使用。",
+    "context": "Antigravity 2.39.0 项目设置页在当前环境不可用时的占位说明",
+    "selector": "div.p-6.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cloud-setup-script-placeholder",
+    "source": "example:\nnpm ci && npm run build",
+    "target": "示例：\nnpm ci && npm run build",
+    "context": "Antigravity 2.39.0 云端项目设置脚本输入框占位提示；保留命令原值",
+    "scope": "settings",
+    "selector": "textarea",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "placeholder",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.delete-project-row",
+    "source": "Delete project",
+    "target": "删除项目",
+    "context": "Antigravity 2.39.0 项目设置“危险区域”中删除项目设置行标题（重点校审：删除）",
+    "scope": "settings",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.flags-unreferenced",
+    "source": "Not referenced by any feature ({0})",
+    "target": "未被任何功能引用（{0}）",
+    "context": "Antigravity 2.39.0 设置“开发者 › 自定义标志”未引用标志分组标题",
+    "scope": "settings",
+    "selector": "span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.feedback-general-desc",
+    "source": "For any feedback that does not fit into the above categories.",
+    "target": "适用于不属于上述类别的任何反馈。",
+    "context": "Antigravity 2.39.0 设置“提供反馈”页通用反馈类型的说明文字",
+    "scope": "settings",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.feedback-send-as",
+    "source": "Send feedback as {0}",
+    "target": "以 {0} 身份发送反馈",
+    "context": "Antigravity 2.39.0 设置“提供反馈”页附带账号邮箱复选框标签；邮箱地址保持原值",
+    "scope": "settings",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\s@]+@[^\\s@]+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.api-key-relaunch-button",
+    "source": "Relaunch",
+    "target": "重新启动",
+    "context": "Antigravity 2.39.0 设置“模型 › API 密钥”页立即重启按钮文字",
+    "selector": "[data-testid=\"gemini-api-key-relaunch-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.api-key-relaunching-button",
+    "source": "Relaunching...",
+    "target": "正在重新启动...",
+    "context": "Antigravity 2.39.0 设置“模型 › API 密钥”页立即重启按钮进行中状态文字",
+    "selector": "[data-testid=\"gemini-api-key-relaunch-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.api-key-relaunch-note",
+    "source": "Changes take effect after relaunching {0}.",
+    "target": "更改将在重启 {0} 后生效。",
+    "context": "Antigravity 2.39.0 设置“模型 › API 密钥”页更改后的重启提示；产品名保持原值",
+    "selector": "[data-testid=\"api-keys-status-badge\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,80}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.running-row-select-sr",
+    "source": "Select {0}",
+    "target": "选择 {0}",
+    "context": "Antigravity 2.39.0 设置“正在运行”列表行复选框的屏幕阅读器标签；任务名保持原值",
+    "selector": "[data-testid=\"running-row-select\"] span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.build-with-empty",
+    "source": "There are currently no Build with {0} plugins available.",
+    "target": "当前没有可用的“使用 {0} 开发”插件。",
+    "context": "Antigravity 2.39.0 “使用 Google/Antigravity 开发”插件空状态提示；品牌名保持原值",
+    "scope": "settings",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,60}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.hook-handler-index",
+    "source": "Handler #{0}",
+    "target": "处理程序 #{0}",
+    "context": "Antigravity 2.39.0 钩子编辑器中单个处理程序卡片标题",
+    "selector": "div.border.border-border.p-4.rounded-lg > div.flex.justify-between.items-center.mb-2 > div.text-sm",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-project-unusable",
+    "source": "This project could not be used.",
+    "target": "无法使用此项目。",
+    "context": "Antigravity 2.39.0 套餐与项目选择页校验项目失败时的兜底错误提示",
+    "scope": "notification",
+    "selector": "[role=\"alert\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-unselectable",
+    "source": "This plan could not be selected.",
+    "target": "无法选择此套餐。",
+    "context": "Antigravity 2.39.0 套餐选择页提交套餐失败时的兜底错误提示",
+    "scope": "notification",
+    "selector": "[role=\"alert\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-enterprise-desc",
+    "source": "Use a Gemini Enterprise license purchased on your own Google Cloud project.",
+    "target": "使用在你自己的 Google Cloud 项目上购买的 Gemini Enterprise 许可证。",
+    "context": "Antigravity 2.39.0 套餐选择页“其他套餐选项”中 Gemini Enterprise 卡片说明（重点校审：计费）",
+    "selector": "[data-testid=\"select-plan-other-options\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-paygo-title",
+    "source": "Gemini platform API",
+    "target": "Gemini 平台 API",
+    "context": "Antigravity 2.39.0 套餐选择页“其他套餐选项”中按量付费卡片标题",
+    "selector": "[data-testid=\"select-plan-other-options\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-paygo-desc",
+    "source": "Pay only for the tokens you use, billed through Gemini platform API.",
+    "target": "仅为实际使用的 token 付费，通过 Gemini 平台 API 计费。",
+    "context": "Antigravity 2.39.0 套餐选择页“其他套餐选项”中按量付费卡片说明（保留 token 英文，重点校审：计费）",
+    "selector": "[data-testid=\"select-plan-other-options\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-other-options",
+    "source": "Other plan options",
+    "target": "其他套餐选项",
+    "context": "Antigravity 2.39.0 套餐选择页“其他套餐选项”页面标题与入口按钮文字",
+    "selector": "[data-testid=\"select-plan-screen\"] h1, [data-testid=\"select-plan-other-billing\"] span, .max-w-2xl.mx-auto.flex-col.gap-4 h1, .max-w-2xl.mx-auto.flex-col.gap-4 h2",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-other-options-aria",
+    "source": "Other plan options",
+    "target": "其他套餐选项",
+    "context": "Antigravity 2.39.0 套餐选择页“其他套餐选项”单选组无障碍标签",
+    "selector": "[data-testid=\"select-plan-other-options\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-select-title",
+    "source": "Select plan",
+    "target": "选择套餐",
+    "context": "Antigravity 2.39.0 套餐选择页主标题及设置页子页标题",
+    "selector": "[data-testid=\"select-plan-screen\"] h1, .max-w-2xl.mx-auto.flex-col.gap-4 h1, .max-w-2xl.mx-auto.flex-col.gap-4 h2",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-your-plans",
+    "source": "Your plans",
+    "target": "你的套餐",
+    "context": "Antigravity 2.39.0 套餐选择页“你的套餐”分组标题",
+    "selector": "[data-testid=\"select-plan-scroll-area\"] > h2, [data-testid=\"select-plan-scroll-area\"] > h3",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-available-aria",
+    "source": "Available plans",
+    "target": "可用套餐",
+    "context": "Antigravity 2.39.0 套餐选择页可用套餐单选组无障碍标签",
+    "selector": "[data-testid=\"select-plan-scroll-area\"] [role=\"radiogroup\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-empty-title",
+    "source": "No plan found",
+    "target": "未找到套餐",
+    "context": "Antigravity 2.39.0 套餐选择页无可用套餐空状态标题",
+    "selector": "[data-testid=\"select-plan-empty\"] span.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-empty-desc",
+    "source": "No plan found for this account. Antigravity may not be set up or available for your organization yet.",
+    "target": "未找到此账号对应的套餐。你的组织可能尚未设置或启用 Antigravity。",
+    "context": "Antigravity 2.39.0 套餐选择页无可用套餐空状态说明",
+    "selector": "[data-testid=\"select-plan-empty\"] span.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-request-access",
+    "source": "Request access",
+    "target": "申请访问权限",
+    "context": "Antigravity 2.39.0 套餐选择页空状态操作按钮（Workspace 账号）",
+    "selector": "[data-testid=\"select-plan-empty\"] a",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-get-org-access",
+    "source": "Get access through my organization",
+    "target": "通过我的组织获取访问权限",
+    "context": "Antigravity 2.39.0 套餐选择页空状态操作按钮（普通账号）",
+    "selector": "[data-testid=\"select-plan-empty\"] a",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-other-billing-sub",
+    "source": "I have a Gemini Enterprise plan or a Google Cloud project",
+    "target": "我已有 Gemini Enterprise 套餐或 Google Cloud 项目",
+    "context": "Antigravity 2.39.0 套餐选择页底部“其他套餐选项”入口副标题",
+    "selector": "[data-testid=\"select-plan-other-billing\"] span.text-sm",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-free-tier-notice",
+    "source": "Free tier conversations may be used to improve Google products and AI models, and may be reviewed by people. Avoid sharing confidential information.",
+    "target": "免费版会话可能会用于改进 Google 产品和 AI 模型，并可能由人工审阅。请避免分享机密信息。",
+    "context": "Antigravity 2.39.0 套餐选择页选中免费版时底部隐私与数据使用说明（重点校审：隐私）",
+    "selector": "[data-testid=\"select-plan-screen\"] > p",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-loading",
+    "source": "Loading plans...",
+    "target": "正在加载套餐...",
+    "context": "Antigravity 2.39.0 套餐选择页加载状态提示",
+    "scope": "notification",
+    "selector": "div[role=\"status\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cred-modal-add-env",
+    "source": "Add environment variable: {0}",
+    "target": "添加环境变量：{0}",
+    "context": "Antigravity 2.39.0 凭据弹窗添加指定环境变量标题；名称保持原值",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"credential-modal\"])",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cred-modal-add-secret",
+    "source": "Add network secret: {0}",
+    "target": "添加网络密钥：{0}",
+    "context": "Antigravity 2.39.0 凭据弹窗添加指定网络密钥标题；名称保持原值",
+    "scope": "dialog",
+    "selector": "[role=\"dialog\"]:has([data-testid=\"credential-modal\"])",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.mcp-config-save-failed",
+    "source": "Failed to save configuration: {0}",
+    "target": "保存配置失败：{0}",
+    "context": "Antigravity 2.39.0 MCP 服务器配置弹窗保存失败提示；服务端原因保持原值",
+    "scope": "dialog",
+    "selector": "[data-testid=\"mcp-config-modal\"] > div.text-red-500",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.mcp-tool-disable-aria",
+    "source": "Disable {0} tool for {1}",
+    "target": "为 {1} 禁用 {0} 工具",
+    "context": "Antigravity 2.39.0 MCP 服务器工具列表禁用按钮无障碍标签；工具名与服务器名保持原值",
+    "selector": "button[aria-pressed]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}?",
+      "1": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.mcp-tool-enable-aria",
+    "source": "Enable {0} tool for {1}",
+    "target": "为 {1} 启用 {0} 工具",
+    "context": "Antigravity 2.39.0 MCP 服务器工具列表启用按钮无障碍标签；工具名与服务器名保持原值",
+    "selector": "button[aria-pressed]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}?",
+      "1": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.mcp-config-read-error",
+    "source": "Could not read MCP config file",
+    "target": "无法读取 MCP 配置文件",
+    "context": "Antigravity 2.39.0 MCP 配置错误横幅正文的读取失败提示",
+    "selector": "div.border.border-border.rounded.p-4 span.opacity-80, [role=\"alert\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plugin-account-api-key",
+    "source": "API key",
+    "target": "API 密钥",
+    "context": "Antigravity 2.39.0 插件详情页“账户”分组中的 API 密钥认证方式徽标",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) span.rounded.bg-muted.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plugin-account-basic-auth",
+    "source": "Basic auth",
+    "target": "基本认证",
+    "context": "Antigravity 2.39.0 插件详情页“账户”分组中的基本认证方式徽标",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) span.rounded.bg-muted.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plugin-account-domains",
+    "source": "Domains: {0}",
+    "target": "域名：{0}",
+    "context": "Antigravity 2.39.0 插件详情页“账户”分组中的域名列表行；域名保持原值",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p.mt-1.truncate.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plugin-account-sign-in-failed",
+    "source": "Sign-in failed: {0}",
+    "target": "登录失败：{0}",
+    "context": "Antigravity 2.39.0 插件详情页“账户”分组中的登录失败提示；服务端错误信息保持原值",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p.text-red-500[role=\"alert\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plugin-account-used-for",
+    "source": "Used for: {0}",
+    "target": "用于：{0}",
+    "context": "Antigravity 2.39.0 插件详情页“账户”分组中的 CLI/服务用途行；名称保持原值",
+    "selector": "section:is([aria-label=\"Accounts\"], [aria-label=\"账户\"]) p.mt-1.truncate:is(.text-xs,.text-sm).text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plugin-default-account-error",
+    "source": "Couldn't make {0} the default: {1}",
+    "target": "无法将 {0} 设为默认账号：{1}",
+    "context": "Antigravity 2.39.0 远程插件设置默认账号失败错误横幅；账号名与错误原因保持原值",
+    "selector": "div.border.border-border.rounded.p-4 span.opacity-80",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}?",
+      "1": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.resource-connect-browse",
+    "source": "Connect your account to browse {0}.",
+    "target": "连接你的账号以浏览 {0}。",
+    "context": "Antigravity 2.39.0 添加资源选择器中未连接账号时的提示；服务名保持原值",
+    "selector": "div.flex.flex-col.items-center.gap-2.py-2.text-center > span.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.sso-toggle",
+    "source": "Use enterprise SSO",
+    "target": "使用企业 SSO",
+    "context": "Antigravity 2.39.0 登录面板中展开企业 SSO 登录表单的切换按钮",
+    "selector": "[data-testid=\"onboarding-enterprise-sso-toggle\"] > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.sso-wif-url-label",
+    "source": "Workforce Identity Federation URL",
+    "target": "Workforce Identity Federation 网址",
+    "context": "Antigravity 2.39.0 登录面板企业 SSO 表单的 WIF 网址输入框标签",
+    "selector": ".entrance-auth-panel label",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.sso-submit",
+    "source": "Sign in with SSO",
+    "target": "使用 SSO 登录",
+    "context": "Antigravity 2.39.0 登录面板企业 SSO 提交按钮（2.39 改为句首大写）",
+    "selector": "[data-testid=\"onboarding-sso-submit\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.discovery-included-by-tooltip",
+    "source": "Included by {0}",
+    "target": "由 {0} 引入",
+    "context": "Antigravity 2.39.0 自定义项来源徽标悬停提示（配置文件引入）；路径保持原值",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.discovery-installed-in-tooltip",
+    "source": "Installed in {0}",
+    "target": "安装于 {0}",
+    "context": "Antigravity 2.39.0 自定义项来源徽标悬停提示（目录安装）；路径保持原值",
+    "selector": "[role=\"tooltip\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.discovery-included-by-aria",
+    "source": "{0}: Included by {1}",
+    "target": "{0}：由 {1} 引入",
+    "context": "Antigravity 2.39.0 自定义项来源徽标无障碍标签（配置文件引入）；路径保持原值",
+    "selector": "span.rounded-full[data-tooltip-id][aria-label]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "Built In|Global|Google3|Workspace",
+      "1": "[^\\r\\n]{1,500}"
+    },
+    "captureMappings": {
+      "0": {
+        "Built In": "内置",
+        "Global": "全局",
+        "Google3": "Google3",
+        "Workspace": "工作区"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.discovery-installed-in-aria",
+    "source": "{0}: Installed in {1}",
+    "target": "{0}：安装于 {1}",
+    "context": "Antigravity 2.39.0 自定义项来源徽标无障碍标签（目录安装）；路径保持原值",
+    "selector": "span.rounded-full[data-tooltip-id][aria-label]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "Built In|Global|Google3|Workspace",
+      "1": "[^\\r\\n]{1,500}"
+    },
+    "captureMappings": {
+      "0": {
+        "Built In": "内置",
+        "Global": "全局",
+        "Google3": "Google3",
+        "Workspace": "工作区"
+      }
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-add-button",
+    "source": "Add MCP server",
+    "target": "添加 MCP 服务器",
+    "context": "Antigravity 2.39.0 远程 MCP 服务器分组添加按钮与弹窗标题",
+    "selector": "[data-testid=\"add-user-mcp-server\"], [role=\"dialog\"]:has([data-testid=\"add-user-mcp-server-form\"])",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-server-url",
+    "source": "Server URL",
+    "target": "服务器 URL",
+    "context": "Antigravity 2.39.0 添加远程 MCP 服务器弹窗中的服务器 URL 标签",
+    "selector": "[data-testid=\"add-user-mcp-server-form\"] label",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-auth",
+    "source": "Authentication",
+    "target": "身份验证",
+    "context": "Antigravity 2.39.0 添加远程 MCP 服务器弹窗中的身份验证分组标题",
+    "selector": "[data-testid=\"add-user-mcp-server-form\"] legend",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-auth-oauth",
+    "source": "Sign in with OAuth",
+    "target": "使用 OAuth 登录",
+    "context": "Antigravity 2.39.0 添加远程 MCP 服务器弹窗中的 OAuth 登录单选项",
+    "selector": "[data-testid=\"add-user-mcp-server-form\"] label",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-section-title",
+    "source": "Your MCP servers",
+    "target": "你的 MCP 服务器",
+    "context": "Antigravity 2.39.0 插件页“你的 MCP 服务器”折叠分组标题",
+    "selector": "[data-testid=\"user-mcp-servers\"] h3 > button",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-empty",
+    "source": "Add a remote MCP server by URL to use its tools in your agents.",
+    "target": "通过 URL 添加远程 MCP 服务器，以便在你的智能体中使用其工具。",
+    "context": "Antigravity 2.39.0 插件页“你的 MCP 服务器”空状态说明",
+    "selector": "[data-testid=\"user-mcp-servers\"] p.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.access-policy-merge",
+    "source": "Merge",
+    "target": "合并",
+    "context": "Antigravity 2.39.0 智能体访问权限 PR 策略下拉多选中的“合并”操作项（重点校审：权限）",
+    "selector": "[data-section=\"pulls\"] label > span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.theme-legacy-light",
+    "source": "Legacy Light",
+    "target": "经典浅色",
+    "context": "Antigravity 2.39.0 设置“外观”页浅色主题下拉框中的“经典浅色”预设",
+    "scope": "settings",
+    "selector": "[id^=\"dropdown-value-\"], [data-select-popup] [role=\"option\"] .truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.theme-legacy-dark",
+    "source": "Legacy Dark",
+    "target": "经典深色",
+    "context": "Antigravity 2.39.0 设置“外观”页深色主题下拉框中的“经典深色”预设",
+    "scope": "settings",
+    "selector": "[id^=\"dropdown-value-\"], [data-select-popup] [role=\"option\"] .truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.theme-from-plugin-named",
+    "source": ", from {0}",
+    "target": "，来自 {0}",
+    "context": "Antigravity 2.39.0 主题预设插件图标的屏幕阅读器来源标注；插件名保持原值",
+    "selector": "[data-testid=\"theme-preset-plugin-icon\"] > span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.theme-from-plugin",
+    "source": ", from a plugin",
+    "target": "，来自插件",
+    "context": "Antigravity 2.39.0 主题预设插件图标的屏幕阅读器默认来源标注",
+    "selector": "[data-testid=\"theme-preset-plugin-icon\"] > span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.stream-host-missing-title",
+    "source": "Open Desktop Hub window required",
+    "target": "需要打开 Desktop Hub 窗口",
+    "context": "Antigravity 2.39.0 远程流式浏览器缺少宿主机 Desktop Hub 窗口时的提示标题",
+    "selector": "[data-testid=\"remote-stream-host-missing\"] > div.text-base.font-medium",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.stream-host-missing-desc",
+    "source": "Open a Desktop Hub window on your host machine to stream and control built-in browser tabs.",
+    "target": "请在宿主机上打开一个 Desktop Hub 窗口，以串流并控制内置浏览器标签页。",
+    "context": "Antigravity 2.39.0 远程流式浏览器缺少宿主机 Desktop Hub 窗口时的提示说明",
+    "selector": "[data-testid=\"remote-stream-host-missing\"] > div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.stream-viewport-aria",
+    "source": "Streamed browser viewport",
+    "target": "串流浏览器视口",
+    "context": "Antigravity 2.39.0 远程流式浏览器交互视口区域的无障碍标签",
+    "selector": "[data-testid=\"remote-stream-input-surface\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cert-proceed-this-site",
+    "source": "Proceed to this site (unsafe)",
+    "target": "继续前往此网站（不安全）",
+    "context": "Antigravity 2.39.0 浏览器证书错误拦截页无法解析域名时的继续访问链接（重点校审：安全风险）",
+    "selector": "[data-testid=\"browser-cert-proceed-button\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cert-advanced-this-site-date",
+    "source": "this site normally uses encryption to protect your information. When the browser tried to connect to this site this time, the website sent back unusual and incorrect credentials. The certificate has expired or is not yet valid.",
+    "target": "此网站通常会使用加密技术保护你的信息。但本次浏览器尝试连接此网站时，该网站发回了异常且不正确的凭据。证书已过期或尚未生效。",
+    "context": "Antigravity 2.39.0 浏览器证书错误拦截页高级面板解释（无域名，证书过期或尚未生效）",
+    "selector": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cert-advanced-this-site-authority",
+    "source": "this site normally uses encryption to protect your information. When the browser tried to connect to this site this time, the website sent back unusual and incorrect credentials. The certificate is not issued by a trusted authority.",
+    "target": "此网站通常会使用加密技术保护你的信息。但本次浏览器尝试连接此网站时，该网站发回了异常且不正确的凭据。证书并非由受信任的机构颁发。",
+    "context": "Antigravity 2.39.0 浏览器证书错误拦截页高级面板解释（无域名，非受信任机构颁发）",
+    "selector": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cert-advanced-this-site-cn",
+    "source": "this site normally uses encryption to protect your information. When the browser tried to connect to this site this time, the website sent back unusual and incorrect credentials. The certificate is not valid for this site.",
+    "target": "此网站通常会使用加密技术保护你的信息。但本次浏览器尝试连接此网站时，该网站发回了异常且不正确的凭据。证书对该网站无效。",
+    "context": "Antigravity 2.39.0 浏览器证书错误拦截页高级面板解释（无域名，域名不匹配）",
+    "selector": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cert-advanced-this-site-revoked",
+    "source": "this site normally uses encryption to protect your information. When the browser tried to connect to this site this time, the website sent back unusual and incorrect credentials. The certificate has been revoked.",
+    "target": "此网站通常会使用加密技术保护你的信息。但本次浏览器尝试连接此网站时，该网站发回了异常且不正确的凭据。证书已被吊销。",
+    "context": "Antigravity 2.39.0 浏览器证书错误拦截页高级面板解释（无域名，证书已吊销）",
+    "selector": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cert-advanced-this-site-ssl",
+    "source": "this site normally uses encryption to protect your information. When the browser tried to connect to this site this time, the website sent back unusual and incorrect credentials. This site cannot provide a secure connection.",
+    "target": "此网站通常会使用加密技术保护你的信息。但本次浏览器尝试连接此网站时，该网站发回了异常且不正确的凭据。此网站无法提供安全连接。",
+    "context": "Antigravity 2.39.0 浏览器证书错误拦截页高级面板解释（无域名，SSL 协议错误）",
+    "selector": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.cert-advanced-this-site-cipher",
+    "source": "this site normally uses encryption to protect your information. When the browser tried to connect to this site this time, the website sent back unusual and incorrect credentials. This site uses an unsupported TLS protocol or cipher suite.",
+    "target": "此网站通常会使用加密技术保护你的信息。但本次浏览器尝试连接此网站时，该网站发回了异常且不正确的凭据。此网站使用了不受支持的 TLS 协议或加密套件。",
+    "context": "Antigravity 2.39.0 浏览器证书错误拦截页高级面板解释（无域名，TLS/加密套件不支持）",
+    "selector": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"browser-cert-advanced-panel\"] > p",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.device-embed-page-hid",
+    "source": "An embedded page on this page wants to connect to a HID device",
+    "target": "此页面中的嵌入页面请求连接到 HID 设备",
+    "context": "Antigravity 2.39.0 内置浏览器设备选择器弹窗标题（当前页面嵌入页请求 HID 设备权限）",
+    "selector": "[data-testid=\"webview-device-chooser-heading\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.device-embed-page-usb",
+    "source": "An embedded page on this page wants to connect to a USB device",
+    "target": "此页面中的嵌入页面请求连接到 USB 设备",
+    "context": "Antigravity 2.39.0 内置浏览器设备选择器弹窗标题（当前页面嵌入页请求 USB 设备权限）",
+    "selector": "[data-testid=\"webview-device-chooser-heading\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.device-embed-page-serial",
+    "source": "An embedded page on this page wants to connect to a serial port",
+    "target": "此页面中的嵌入页面请求连接到串口设备",
+    "context": "Antigravity 2.39.0 内置浏览器设备选择器弹窗标题（当前页面嵌入页请求串口权限）",
+    "selector": "[data-testid=\"webview-device-chooser-heading\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.device-page-hid",
+    "source": "This page wants to connect to a HID device",
+    "target": "此页面请求连接到 HID 设备",
+    "context": "Antigravity 2.39.0 内置浏览器设备选择器弹窗标题（当前页面请求 HID 设备权限）",
+    "selector": "[data-testid=\"webview-device-chooser-heading\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.device-page-usb",
+    "source": "This page wants to connect to a USB device",
+    "target": "此页面请求连接到 USB 设备",
+    "context": "Antigravity 2.39.0 内置浏览器设备选择器弹窗标题（当前页面请求 USB 设备权限）",
+    "selector": "[data-testid=\"webview-device-chooser-heading\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.device-page-serial",
+    "source": "This page wants to connect to a serial port",
+    "target": "此页面请求连接到串口设备",
+    "context": "Antigravity 2.39.0 内置浏览器设备选择器弹窗标题（当前页面请求串口权限）",
+    "selector": "[data-testid=\"webview-device-chooser-heading\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.voice-ssh-mic-denied",
+    "source": "Microphone access for this SSH host was denied. Quit and reopen the app to be asked again.",
+    "target": "此 SSH 主机的麦克风访问已被拒绝。请退出并重新打开应用以再次询问。",
+    "context": "Antigravity 2.39.0 语音状态条中 SSH 主机麦克风权限被拒错误提示",
+    "selector": "[data-testid=\"voice-error-tip\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.voice-ssh-mic-denied-host",
+    "source": "Microphone access for {0} was denied. Quit and reopen the app to be asked again.",
+    "target": "{0} 的麦克风访问已被拒绝。请退出并重新打开应用以再次询问。",
+    "context": "Antigravity 2.39.0 语音状态条中指定 SSH 主机麦克风权限被拒错误提示；主机名保持原值",
+    "selector": "[data-testid=\"voice-error-tip\"]",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.voice-tone-clear-friendly",
+    "source": "Clear and friendly",
+    "target": "清晰友善",
+    "context": "Antigravity 2.39.0 语音选择器弹窗音色风格描述",
+    "selector": "div:has(> [data-testid=\"voice-picker-close\"]) div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.voice-tone-confident-clear",
+    "source": "Confident and clear",
+    "target": "自信清晰",
+    "context": "Antigravity 2.39.0 语音选择器弹窗音色风格描述",
+    "selector": "div:has(> [data-testid=\"voice-picker-close\"]) div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.voice-tone-warm-engaging",
+    "source": "Warm and engaging",
+    "target": "温暖亲和",
+    "context": "Antigravity 2.39.0 语音选择器弹窗音色风格描述",
+    "selector": "div:has(> [data-testid=\"voice-picker-close\"]) div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.voice-tone-warm-approachable",
+    "source": "Warm and approachable",
+    "target": "温和亲切",
+    "context": "Antigravity 2.39.0 语音选择器弹窗音色风格描述",
+    "selector": "div:has(> [data-testid=\"voice-picker-close\"]) div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.voice-tone-deep-velvety",
+    "source": "Deep and velvety",
+    "target": "低沉柔和",
+    "context": "Antigravity 2.39.0 语音选择器弹窗音色风格描述",
+    "selector": "div:has(> [data-testid=\"voice-picker-close\"]) div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.voice-tone-light-precise",
+    "source": "Light and precise",
+    "target": "轻快精准",
+    "context": "Antigravity 2.39.0 语音选择器弹窗音色风格描述",
+    "selector": "div:has(> [data-testid=\"voice-picker-close\"]) div.text-sm.text-muted-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-type-or-attach",
+    "source": "Type a message or attach a file to send",
+    "target": "输入消息或添加文件后即可发送",
+    "context": "Antigravity 2.39.0 发送按钮禁用时的悬停提示与屏幕阅读器说明",
+    "selector": "[role=\"tooltip\"], span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-dismiss-attachment-error",
+    "source": "Dismiss attachment error",
+    "target": "关闭附件错误提示",
+    "context": "Antigravity 2.39.0 聊天输入框附件错误条关闭按钮无障碍标签",
+    "selector": "[data-testid=\"chat-composer-media-error-dismiss\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-max-attachments",
+    "source": "Maximum number of attachments reached",
+    "target": "已达到附件数量上限",
+    "context": "Antigravity 2.39.0 聊天输入框附件数量超限错误提示",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words, [role=\"alert\"]",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-attach-image-max-size",
+    "source": "Could not attach image: Image exceeds the 20 MB maximum size",
+    "target": "无法添加图片：图片超过 20 MB 大小上限",
+    "context": "Antigravity 2.39.0 聊天输入框添加图片超 20 MB 大小限制错误提示",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-attach-image-fetch-status",
+    "source": "Could not attach image: Image fetch failed (status {0})",
+    "target": "无法添加图片：获取图片失败（状态码 {0}）",
+    "context": "Antigravity 2.39.0 聊天输入框拖放远程图片拉取失败错误提示",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-attach-image-error",
+    "source": "Could not attach image: {0}",
+    "target": "无法添加图片：{0}",
+    "context": "Antigravity 2.39.0 聊天输入框添加图片失败通用错误提示；具体错误原因保持原值",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-attach-folder-1000-files",
+    "source": "Could not attach folder \"{0}\": Folder has more than 1000 files",
+    "target": "无法添加文件夹“{0}”：文件夹内文件超过 1000 个",
+    "context": "Antigravity 2.39.0 聊天输入框添加文件夹文件数超限错误提示；文件夹名保持原值",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n\"]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-attach-folder-error",
+    "source": "Could not attach folder \"{0}\": {1}",
+    "target": "无法添加文件夹“{0}”：{1}",
+    "context": "Antigravity 2.39.0 聊天输入框添加文件夹失败通用错误提示；文件夹名与错误原因保持原值",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n\"]{1,300}",
+      "1": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-image-max-size",
+    "source": "Image exceeds the 20 MB maximum size",
+    "target": "图片超过 20 MB 大小上限",
+    "context": "Antigravity 2.39.0 聊天输入框图片大小超限独立错误提示",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-image-fetch-status",
+    "source": "Image fetch failed (status {0})",
+    "target": "获取图片失败（状态码 {0}）",
+    "context": "Antigravity 2.39.0 聊天输入框图片拉取失败独立错误提示",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.composer-folder-1000-files",
+    "source": "Folder has more than 1000 files",
+    "target": "文件夹内文件超过 1000 个",
+    "context": "Antigravity 2.39.0 聊天输入框文件夹文件数超限独立错误提示",
+    "selector": "[data-testid=\"chat-composer-media-error\"] > span.min-w-0.break-words",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.quota-model-reset-on",
+    "source": "Your quota for this model will reset on {0}. Switch to another available model to continue.",
+    "target": "此模型的配额将于 {0} 重置。请切换到其他可用模型以继续。",
+    "context": "Antigravity 2.39.0 模型配额耗尽并显示重置时间的提示文案；本地化时间保持原值",
+    "selector": "[data-testid=\"input-box-notification-card\"] span, [role=\"alert\"] span, [role=\"status\"] span, div.text-foreground span",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,120}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.quota-model-reached-switch",
+    "source": "Your quota for this model has been reached. Switch to another available model to continue.",
+    "target": "此模型的配额已用尽。请切换到其他可用模型以继续。",
+    "context": "Antigravity 2.39.0 模型配额耗尽（无重置时间）的提示文案",
+    "selector": "[data-testid=\"input-box-notification-card\"] span, [role=\"alert\"] span, [role=\"status\"] span, div.text-foreground span",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.hover-card-show-submitted",
+    "source": "Show submitted ({0})",
+    "target": "显示已提交项（{0}）",
+    "context": "Antigravity 2.39.0 会话悬停卡片中展开已提交项按钮",
+    "selector": "[data-testid=\"hover-card-show-submitted-items\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.hover-card-show-more",
+    "source": "Show more ({0})",
+    "target": "展开更多（{0}）",
+    "context": "Antigravity 2.39.0 会话悬停卡片中展开其余待处理项按钮",
+    "selector": "[data-testid=\"hover-card-see-all-items\"] > span.truncate",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.invalid-embed-with-reason",
+    "source": "Invalid embed: {0} ({1})",
+    "target": "无效的嵌入内容：{0}（{1}）",
+    "context": "Antigravity 2.39.0 生成式界面内嵌内容加载失败提示（含原因）；路径与原因保持原值",
+    "selector": "div.p-2.border.border-red-500.text-red-500.rounded.text-base",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,500}?",
+      "1": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.invalid-embed",
+    "source": "Invalid embed: {0}",
+    "target": "无效的嵌入内容：{0}",
+    "context": "Antigravity 2.39.0 生成式界面内嵌内容地址无效提示；路径保持原值",
+    "selector": "div.p-2.border.border-red-500.text-red-500.rounded.text-base",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{0,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.latex-render-failed",
+    "source": "⚠️ Failed to render LaTeX: {0}",
+    "target": "⚠️ LaTeX 渲染失败：{0}",
+    "context": "Antigravity 2.39.0 数学公式渲染失败错误提示（非受保护区域）；KaTeX 错误原因保持原值",
+    "selector": "span.bg-muted.text-foreground.rounded.text-sm.break-words.whitespace-pre-line",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[\\s\\S]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.pr-state-draft",
+    "source": "Draft",
+    "target": "草稿",
+    "context": "Antigravity 2.39.0 GitHub PR 状态图标旁的屏幕阅读器状态标签",
+    "selector": "svg[data-review-state] + span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.pr-state-merged",
+    "source": "Merged",
+    "target": "已合并",
+    "context": "Antigravity 2.39.0 GitHub PR 状态图标旁的屏幕阅读器状态标签",
+    "selector": "svg[data-review-state] + span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.pr-state-closed",
+    "source": "Closed",
+    "target": "已关闭",
+    "context": "Antigravity 2.39.0 GitHub PR 状态图标旁的屏幕阅读器状态标签",
+    "selector": "svg[data-review-state] + span.sr-only",
+    "selectorMode": "self",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-pin",
+    "source": "Couldn't pin conversation",
+    "target": "无法置顶会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时置顶失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-unpin",
+    "source": "Couldn't unpin conversation",
+    "target": "无法取消置顶会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时取消置顶失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-archive",
+    "source": "Couldn't archive conversation",
+    "target": "无法归档会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时归档失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-restore",
+    "source": "Couldn't restore conversation",
+    "target": "无法恢复会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时恢复失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-unread",
+    "source": "Couldn't mark as unread conversation",
+    "target": "无法将会话标记为未读",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时标记未读失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-move",
+    "source": "Couldn't move conversation",
+    "target": "无法移动会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时移动失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-permissions",
+    "source": "Couldn't set permissions for conversation",
+    "target": "无法设置会话权限",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时设置权限失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-rename",
+    "source": "Couldn't rename conversation",
+    "target": "无法重命名会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时重命名失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-delete",
+    "source": "Couldn't delete conversation",
+    "target": "无法删除会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时删除失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-stop",
+    "source": "Couldn't stop conversation",
+    "target": "无法停止会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时停止失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-respond",
+    "source": "Couldn't respond to conversation",
+    "target": "无法回复会话",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时回复失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-not-found-revert",
+    "source": "Couldn't revert conversation",
+    "target": "无法撤销会话更改",
+    "context": "Antigravity 2.39.0 会话不在磁盘上时撤销失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-not-found\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-error-pin",
+    "source": "Failed to pin conversation",
+    "target": "置顶会话失败",
+    "context": "Antigravity 2.39.0 置顶会话失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-error-unpin",
+    "source": "Failed to unpin conversation",
+    "target": "取消置顶会话失败",
+    "context": "Antigravity 2.39.0 取消置顶会话失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-error-archive",
+    "source": "Failed to archive conversation",
+    "target": "归档会话失败",
+    "context": "Antigravity 2.39.0 归档会话失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-error-restore",
+    "source": "Failed to restore conversation",
+    "target": "恢复会话失败",
+    "context": "Antigravity 2.39.0 恢复会话失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-error-unread",
+    "source": "Failed to mark as unread conversation",
+    "target": "将会话标记为未读失败",
+    "context": "Antigravity 2.39.0 将会话标记为未读失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-error-move",
+    "source": "Failed to move conversation",
+    "target": "移动会话失败",
+    "context": "Antigravity 2.39.0 移动会话失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.convo-error-permissions",
+    "source": "Failed to set permissions for conversation",
+    "target": "设置会话权限失败",
+    "context": "Antigravity 2.39.0 设置会话权限失败的通知标题",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-error\"] .font-medium.leading-normal",
+    "selectorMode": "closest",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.remote-host-not-responding",
+    "source": "{0} is not responding.",
+    "target": "{0} 无响应。",
+    "context": "Antigravity 2.39.0 远程主机无响应时的只读通知说明与发送禁用提示；主机名保持原值",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-read-only\"] span.whitespace-pre-line, [data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal, [role=\"tooltip\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.remote-host-read-only",
+    "source": "{0} is read-only.",
+    "target": "{0} 为只读状态。",
+    "context": "Antigravity 2.39.0 远程主机只读时的通知说明与发送禁用提示；主机名保持原值",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-read-only\"] span.whitespace-pre-line, [data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal, [role=\"tooltip\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.remote-host-offline",
+    "source": "{0} is offline.",
+    "target": "{0} 已离线。",
+    "context": "Antigravity 2.39.0 远程主机离线时的通知说明与发送禁用提示；主机名保持原值",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-read-only\"] span.whitespace-pre-line, [data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal, [role=\"tooltip\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.remote-host-older-version",
+    "source": "{0} runs an older version of Antigravity.",
+    "target": "{0} 运行的是旧版 Antigravity。",
+    "context": "Antigravity 2.39.0 输入框上方远程主机版本过旧横幅提示；主机名保持原值",
+    "selector": "[data-testid=\"location-composer-banner\"] > div.min-w-0.flex-1.text-foreground",
+    "selectorMode": "self",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.remote-host-update-reason",
+    "source": "Update Antigravity on {0} to continue here.",
+    "target": "请在 {0} 上更新 Antigravity 以在此处继续。",
+    "context": "Antigravity 2.39.0 远程主机版本过旧时的只读通知说明与发送禁用提示；主机名保持原值",
+    "selector": "[data-testid=\"toast-notification\"][data-notification-tag$=\"-conversation-read-only\"] span.whitespace-pre-line, [data-testid=\"toast-notification\"][data-notification-tag=\"send-disabled-reason\"] .font-medium.leading-normal, [role=\"tooltip\"]",
+    "selectorMode": "closest",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.github-connect-gh-login",
+    "source": "Connect GitHub: Run gh auth login in a terminal",
+    "target": "连接 GitHub：在终端中运行 gh auth login",
+    "context": "Antigravity 2.39.0 概览面板 GitHub 连接提示行无障碍标签（运行 gh auth login）",
+    "selector": "[data-testid=\"overview-decorator-row\"][data-decoration-id^=\"github-error:\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.github-connect-reason",
+    "source": "Connect GitHub: {0}",
+    "target": "连接 GitHub：{0}",
+    "context": "Antigravity 2.39.0 概览面板 GitHub 连接提示行无障碍标签；服务端详细说明保持原值",
+    "selector": "[data-testid=\"overview-decorator-row\"][data-decoration-id^=\"github-error:\"]",
+    "selectorMode": "self",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-sub-free",
+    "source": "Limited usage at no cost",
+    "target": "有限用量，免费使用",
+    "context": "Antigravity 2.39.0 套餐选择卡片免费版副标题说明（通过 select-plan-row 边界放行）",
+    "selector": "[data-testid=\"select-plan-row\"] span.text-muted-foreground.mt-0\\.5.leading-normal.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"select-plan-row\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-sub-g1-limited",
+    "source": "Limited usage, billed through Google One",
+    "target": "有限用量，通过 Google One 计费",
+    "context": "Antigravity 2.39.0 套餐选择卡片 Google One Plus 版副标题说明（重点校审：计费）",
+    "selector": "[data-testid=\"select-plan-row\"] span.text-muted-foreground.mt-0\\.5.leading-normal.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"select-plan-row\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-sub-g1-higher",
+    "source": "Higher usage limits, billed through Google One",
+    "target": "更高用量限额，通过 Google One 计费",
+    "context": "Antigravity 2.39.0 套餐选择卡片 Google One Pro/Ultra 版副标题说明（重点校审：计费）",
+    "selector": "[data-testid=\"select-plan-row\"] span.text-muted-foreground.mt-0\\.5.leading-normal.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"select-plan-row\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-sub-higher",
+    "source": "Higher usage limits",
+    "target": "更高用量限额",
+    "context": "Antigravity 2.39.0 套餐选择卡片默认高级版副标题说明",
+    "selector": "[data-testid=\"select-plan-row\"] span.text-muted-foreground.mt-0\\.5.leading-normal.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"select-plan-row\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-sub-managed-org",
+    "source": "Managed by your organization",
+    "target": "由你的组织管理",
+    "context": "Antigravity 2.39.0 套餐选择卡片企业套餐副标题（未提供组织名）",
+    "selector": "[data-testid=\"select-plan-row\"] span.text-muted-foreground.mt-0\\.5.leading-normal.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"select-plan-row\"]",
+    "kind": "text",
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-sub-managed-by",
+    "source": "Managed by {0}",
+    "target": "由 {0} 管理",
+    "context": "Antigravity 2.39.0 套餐选择卡片企业套餐副标题；组织名称保持原值",
+    "selector": "[data-testid=\"select-plan-row\"] span.text-muted-foreground.mt-0\\.5.leading-normal.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"select-plan-row\"]",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.plan-sub-location",
+    "source": "Location: {0}",
+    "target": "位置：{0}",
+    "context": "Antigravity 2.39.0 套餐选择卡片项目许可证位置副标题；区域名称保持原值",
+    "selector": "[data-testid=\"select-plan-row\"] span.text-muted-foreground.mt-0\\.5.leading-normal.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"select-plan-row\"]",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,200}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-status-connected",
+    "source": "{0} · Connected",
+    "target": "{0} · 已连接",
+    "context": "Antigravity 2.39.0 远程 MCP 服务器列表项 OAuth 已连接状态后缀；服务器 URL 保持原值",
+    "selector": "[data-testid^=\"user-mcp-server-\"] > div.flex.flex-col > span.text-sm.text-muted-foreground.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"user-mcp-server-\"] > div.flex.flex-col > span.text-sm.text-muted-foreground.truncate",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-status-expired",
+    "source": "{0} · Expired",
+    "target": "{0} · 已过期",
+    "context": "Antigravity 2.39.0 远程 MCP 服务器列表项 OAuth 已过期状态后缀；服务器 URL 保持原值",
+    "selector": "[data-testid^=\"user-mcp-server-\"] > div.flex.flex-col > span.text-sm.text-muted-foreground.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"user-mcp-server-\"] > div.flex.flex-col > span.text-sm.text-muted-foreground.truncate",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.user-mcp-status-not-signed-in",
+    "source": "{0} · Not signed in",
+    "target": "{0} · 未登录",
+    "context": "Antigravity 2.39.0 远程 MCP 服务器列表项 OAuth 未登录状态后缀；服务器 URL 保持原值",
+    "selector": "[data-testid^=\"user-mcp-server-\"] > div.flex.flex-col > span.text-sm.text-muted-foreground.truncate",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid^=\"user-mcp-server-\"] > div.flex.flex-col > span.text-sm.text-muted-foreground.truncate",
+    "kind": "text",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,1000}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.media-preview-video-title-more",
+    "source": "Open video preview {0} of {1}, {2}, {3} more",
+    "target": "打开第 {0}/{1} 个视频预览，{2}，另有 {3} 项",
+    "context": "Antigravity 2.39.0 媒体链接预览瓷砖无障碍标签（视频，含标题与更多数量）；标题保持原值",
+    "selector": "[data-testid=\"media-link-preview-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"user-input-step\"], [data-testid=\"media-link-preview-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+",
+      "2": "[^\\r\\n]{1,500}?",
+      "3": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.media-preview-video-more",
+    "source": "Open video preview {0} of {1}, {2} more",
+    "target": "打开第 {0}/{1} 个视频预览，另有 {2} 项",
+    "context": "Antigravity 2.39.0 媒体链接预览瓷砖无障碍标签（视频，无标题含更多数量）",
+    "selector": "[data-testid=\"media-link-preview-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"user-input-step\"], [data-testid=\"media-link-preview-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+",
+      "2": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.media-preview-video-title",
+    "source": "Open video preview {0} of {1}, {2}",
+    "target": "打开第 {0}/{1} 个视频预览，{2}",
+    "context": "Antigravity 2.39.0 媒体链接预览瓷砖无障碍标签（视频，含标题）；标题保持原值",
+    "selector": "[data-testid=\"media-link-preview-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"user-input-step\"], [data-testid=\"media-link-preview-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+",
+      "2": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.media-preview-video",
+    "source": "Open video preview {0} of {1}",
+    "target": "打开第 {0}/{1} 个视频预览",
+    "context": "Antigravity 2.39.0 媒体链接预览瓷砖无障碍标签（视频）",
+    "selector": "[data-testid=\"media-link-preview-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"user-input-step\"], [data-testid=\"media-link-preview-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.media-preview-image-title-more",
+    "source": "Open image preview {0} of {1}, {2}, {3} more",
+    "target": "打开第 {0}/{1} 张图片预览，{2}，另有 {3} 项",
+    "context": "Antigravity 2.39.0 媒体链接预览瓷砖无障碍标签（图片，含标题与更多数量）；标题保持原值",
+    "selector": "[data-testid=\"media-link-preview-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"user-input-step\"], [data-testid=\"media-link-preview-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+",
+      "2": "[^\\r\\n]{1,500}?",
+      "3": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.media-preview-image-more",
+    "source": "Open image preview {0} of {1}, {2} more",
+    "target": "打开第 {0}/{1} 张图片预览，另有 {2} 项",
+    "context": "Antigravity 2.39.0 媒体链接预览瓷砖无障碍标签（图片，无标题含更多数量）",
+    "selector": "[data-testid=\"media-link-preview-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"user-input-step\"], [data-testid=\"media-link-preview-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+",
+      "2": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.media-preview-image-title",
+    "source": "Open image preview {0} of {1}, {2}",
+    "target": "打开第 {0}/{1} 张图片预览，{2}",
+    "context": "Antigravity 2.39.0 媒体链接预览瓷砖无障碍标签（图片，含标题）；标题保持原值",
+    "selector": "[data-testid=\"media-link-preview-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"user-input-step\"], [data-testid=\"media-link-preview-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+",
+      "2": "[^\\r\\n]{1,500}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.media-preview-image",
+    "source": "Open image preview {0} of {1}",
+    "target": "打开第 {0}/{1} 张图片预览",
+    "context": "Antigravity 2.39.0 媒体链接预览瓷砖无障碍标签（图片）",
+    "selector": "[data-testid=\"media-link-preview-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"user-input-step\"], [data-testid=\"media-link-preview-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "\\d+",
+      "1": "\\d+"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.spotlight-member-blocked",
+    "source": "{0}, Blocked",
+    "target": "{0}，已阻止",
+    "context": "Antigravity 2.39.0 市场精选轮播成员瓷砖无障碍标签：已阻止；插件名保持原值",
+    "selector": "[data-testid=\"featured-carousel-member-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"featured-carousel-member-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.spotlight-member-disabled",
+    "source": "{0}, Disabled",
+    "target": "{0}，已禁用",
+    "context": "Antigravity 2.39.0 市场精选轮播成员瓷砖无障碍标签：已禁用；插件名保持原值",
+    "selector": "[data-testid=\"featured-carousel-member-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"featured-carousel-member-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.spotlight-member-installed",
+    "source": "{0}, Installed",
+    "target": "{0}，已安装",
+    "context": "Antigravity 2.39.0 市场精选轮播成员瓷砖无障碍标签：已安装；插件名保持原值",
+    "selector": "[data-testid=\"featured-carousel-member-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"featured-carousel-member-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  },
+  {
+    "id": "v239.settings.spotlight-member-installing",
+    "source": "{0}, Installing",
+    "target": "{0}，正在安装",
+    "context": "Antigravity 2.39.0 市场精选轮播成员瓷砖无障碍标签：正在安装；插件名保持原值",
+    "selector": "[data-testid=\"featured-carousel-member-tile\"]",
+    "selectorMode": "self",
+    "contentBoundary": "[data-testid=\"featured-carousel-member-tile\"]",
+    "kind": "attribute",
+    "attribute": "aria-label",
+    "template": true,
+    "capturePatterns": {
+      "0": "[^\\r\\n]{1,300}"
+    },
+    "reviewed": true
+  }
+]
